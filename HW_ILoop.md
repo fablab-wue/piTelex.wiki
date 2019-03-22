@@ -106,7 +106,7 @@ This is the first approach with a USB to TTL adapter (middle), a DC/DC converter
 
 This can be used with a Windows-PC, Linux-PC, Mac (not tested) and Raspberry Pi.
 
-Details at [Example_USB](Example_USB.md)
+Details at [Example_USB](Example_USB)
 
 ---
 
@@ -119,7 +119,7 @@ Details at [Example_USB](Example_USB.md)
 
 This is designed for Raspberry Pi but with a CH340-serial-adapter this can be also used with a Windows-PC, Linux-PC, and Mac (not tested).
 
-Details at [Example_RPi](Example_RPi.md)
+Details at [Example_RPi](Example_RPi)
 
 ---
 

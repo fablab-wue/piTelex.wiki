@@ -1,38 +1,38 @@
 ### Hardware
 
-* [Electronic for Current-Loop Interface](HW_ILoop.md)
-* [Electronic for V.10 Interface](HW_V10.md)
-* [Electronic for ED1000 Interface](HW_ED1000.md)
+* [Electronic for Current-Loop Interface](HW_ILoop)
+* [Electronic for V.10 Interface](HW_V10)
+* [Electronic for ED1000 Interface](HW_ED1000)
 
 ### Software
 
-* [Software and Modules](SW.md)
-  * [Controller](SW_DevController.md) | Handling common tasks
-  * [Screen](SW_DevScreen.md) | Type and display on screen
-  * [Log](SW_DevLog.md) | Log to file
-  * [CH340TTY](SW_DevCH340TTY.md) | 
-  * [RPiTTY](SW_DevRPiTTY.md) | 
-  * [ED1000](SW_DevED1000.md) | 
-  * [ITelexClient](SW_DevITelexClient.md) | 
-  * [ITelexSrv](SW_DevITelexSrv.md) | 
-  * [TelnetSrv](SW_DevTelnetSrv.md) | 
-  * [Eliza](SW_DevEliza.md) | 
+* [Software and Modules](SW)
+  * [Controller](SW_DevController) | Handling common tasks
+  * [Screen](SW_DevScreen) | Type and display on screen
+  * [Log](SW_DevLog) | Log to file
+  * [CH340TTY](SW_DevCH340TTY) | 
+  * [RPiTTY](SW_DevRPiTTY) | 
+  * [ED1000](SW_DevED1000) | 
+  * [ITelexClient](SW_DevITelexClient) | 
+  * [ITelexSrv](SW_DevITelexSrv) | 
+  * [TelnetSrv](SW_DevTelnetSrv) | 
+  * [Eliza](SW_DevEliza) | 
 
-* [Software Installation](SW_Install.md)
+* [Software Installation](SW_Install)
 
 ### Protocol / Coding
 
-* [Baudot-Murray-Code = CCITT-2 = ITA2](P_BMC.md)
-* [TW39 / TWM Transmission](P_TW39.md)
-* [ED1000 Transmission](P_ED1000.md)
+* [Baudot-Murray-Code = CCITT-2 = ITA2](P_BMC)
+* [TW39 / TWM Transmission](P_TW39)
+* [ED1000 Transmission](P_ED1000)
 
 ### Examples
 
-* [TW39 Compact USB Interface](Example_USB.md)
-* [Raspberry Pi](Example_RPi.md)
-* [V.10](Example_V10.md)
-* [ED1000](Example_ED1000.md)
+* [TW39 Compact USB Interface](Example_USB)
+* [Raspberry Pi](Example_RPi)
+* [V.10](Example_V10)
+* [ED1000](Example_ED1000)
 
 ### Additional Information
 
-* [Additional Information](A.md)
+* [Additional Information](A)

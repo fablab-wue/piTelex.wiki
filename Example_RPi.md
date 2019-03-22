@@ -22,15 +22,15 @@ Note: For pulse dial in I-loop connect pin 13 (RXD) with pin 31 (DIAL_SW) and co
 
 ## Software
 
-For Installation see [SW_Install](SW_Install.md)
+For Installation see [SW_Install](SW_Install)
 
-This electronic is handles by the software module [RPiTTY](SW_DevRPiTTY.md).
+This electronic is handles by the software module [RPiTTY](SW_DevRPiTTY).
 
 Start the program with arguments -G and -m TW39 on RPi:
     
     telex -G -I 2342
 
-Note: The argument -I is to start the i-Telex [client](SW_DevITelexClient.md) and [server](SW_DevITelexSrv.md) at port 2342.
+Note: The argument -I is to start the i-Telex [client](SW_DevITelexClient) and [server](SW_DevITelexSrv) at port 2342.
 
 ## ???
 
