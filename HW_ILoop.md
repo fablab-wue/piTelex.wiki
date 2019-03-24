@@ -123,7 +123,7 @@ Details at [Example_RPi](Example_RPi)
 
 ---
 
-# Power supply
+# Power supply for TW39
 
 All teletypes (with current loop interface) are designed for a current of 40mA. The receive unit (magnet coil) has a typical voltage drop of 15V. With the voltage drops in the interface circuits a power supply voltage of about 20V should do - in theory.
 
@@ -135,9 +135,21 @@ All teletypes (with current loop interface) are designed for a current of 40mA. 
 
 Working supply voltages with interfaces above:
 
-Lo15, T37, T68 without FSG: 24V
+##### Teletypes without FSG
 
-T100S with integrated FSG: 60V
+| Teletype | Working voltage |
+| --- | --- |
+| Lo15 | 24V
+| T37 | 24V 
+| T68 | 24V
+
+##### Teletypes with FSG
+
+| Teletype | Working voltage | Full Working voltage | 
+| --- | --- | --- |
+| | Can transmit, receive and dial but the ready-for-dial-lamp lits always. | Can transmit, receive and dial with ready-for-dial-lamp working as expected.
+| T37 | 50V | ?
+| T68 | 55V | 85V
+| T100S | 24V | 60V
 
 **TODO** More Details...
-

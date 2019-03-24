@@ -1,5 +1,8 @@
 # Example with ED1000 Compact USB Interface
-TODO...
+
+The teletypes TeKaDe FS200Z have a V.10 interface. The teletypes FS220Z have normally installes a TW39 interface but this can be exchanged to a V.10 interface.
+
+The V.10 interface are deliverd with a 25 pin Sub-D male plug.
 
 ## Hardware
 
@@ -19,13 +22,13 @@ For Installation see [SW_Install](SW_Install)
 
 This electronic is handles by the software module [CH340TTY](SW_DevCH340TTY).
 
-Start the program with arguments -Y TTY and -m V10 on Linux:
+Start the program with arguments -V TTY on Linux:
     
-    telex -Y /dev/ttyUSB0 -m V10 -I 2342
+    telex -V /dev/ttyUSB0 -I 2342
 
-or on Windows
+or on Windows:
     
-    telex -Y COM3 -m V10 -I 2342
+    telex -V COM3 -I 2342
 
 Note: The argument -I is to start the i-Telex [client](SW_DevITelexClient) and [server](SW_DevITelexSrv) at port 2342.
 

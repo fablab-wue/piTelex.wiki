@@ -26,7 +26,7 @@ For Installation see [SW_Install](SW_Install)
 
 This electronic is handles by the software module [RPiTTY](SW_DevRPiTTY).
 
-Start the program with arguments -G and -m TW39 on RPi:
+Start the program with arguments -G on RPi:
     
     telex -G -I 2342
 

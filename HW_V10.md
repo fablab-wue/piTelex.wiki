@@ -2,7 +2,7 @@
 
 <img src="img/V.10.JPG" width="320px">
 
-Some teletypes have an optional V.10 interface like the TeKaDe FS200Z / FS220Z. The V.10 definition is near to V.24 (RS-232) with a voltage limit of -6...6V.
+Some teletypes have an optional V.10 interface like the **TeKaDe FS200Z / FS220Z**. The V.10 definition is near to V.24 (RS-232) with a voltage limit of -6...6V.
 
 Most modern UARTs and serial-adapters do not support 50 baud and/or 5 bits. **BUT!** The USB-to-serial-chip **CH340** does support it!
 
@@ -23,7 +23,7 @@ Note: the gray cables are optional.
 | S2 | 4 | If LIN-button is pressed S2 is set to 5V and line communication is active.
 | M2 | 5 | A rising edge (to 5V) on M2 make a beep sound.
 | ARQ | 17 | This is used to request a saved message from teletype (not used)
-| E* | **7**, **9**, **11**, 12, 13, 14 | Ground
+| E* | 7, 9, 11, (12, 13, 14) | Ground
 
 Optional a LED can be connected to DTR and ground to display an established connection.
 

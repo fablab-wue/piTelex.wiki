@@ -25,13 +25,13 @@ For Installation see [SW_Install](SW_Install)
 
 This electronic is handles by the software module [CH340TTY](SW_DevCH340TTY).
 
-Start the program with arguments -Y TTY and -m TW39 on Linux:
+Start the program with arguments -Y TTY on Linux:
     
-    telex -Y /dev/ttyUSB0 -m TW39 -I 2342
+    telex -W /dev/ttyUSB0 -I 2342
 
-or on Windows
+or on Windows:
     
-    telex -Y COM3 -m TW39 -I 2342
+    telex -W COM3 -I 2342
 
 Note: The argument -I is to start the i-Telex [client](SW_DevITelexClient) and [server](SW_DevITelexSrv) at port 2342.
 

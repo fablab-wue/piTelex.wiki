@@ -1,6 +1,7 @@
 # Device Module "DevED1000"
 
 TODO...
+[Frequency Shift Keying (FSK)](P_ED1000_FSK)
 
 ## Module Information
 
@@ -42,13 +43,18 @@ TODO...
 
 TODO
 
+<img src="img/ED1000FSK2.png" width="780px">
+
+For sending a character the transmitter switches between the corresponding frequency with the giver baud rate.
 
 
 ## Implementation
 
-TODO
-
 > In development:
+> 
+<img src="img/ED1000FSK3.png" width="441px">
+
+TODO
 
 ### Using IIR-Filter
 
