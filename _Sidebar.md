@@ -31,8 +31,10 @@
     i-Telex dial out
   * [ITelexSrv](SW_DevITelexSrv)
     i-Telex dial in
-  * [TelnetSrv](SW_DevTelnetSrv)
-    Telnet server
+  * [News](SW_DevNews)
+    News crowler
+  * [IRC](SW_DevIRC)
+    IRC client
   * [Eliza](SW_DevEliza)
     Fun Therapist
 

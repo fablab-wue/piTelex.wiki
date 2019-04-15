@@ -19,13 +19,14 @@ For more information on single module click on the link in the table.
 | [Controller](SW_DevController) | Handling common tasks | all | RC
 | [Screen](SW_DevScreen) | Type and display on screen | PC-W, PC-L | RC
 | [Log](SW_DevLog) | Log to file | all | RC
-| [CH340TTY](SW_DevCH340TTY) | TODO | all (USB) | BETA
-| [RPiTTY](SW_DevRPiTTY) | TODO | RPi | ALPHA
+| [CH340TTY](SW_DevCH340TTY) | TODO | all (USB) | RC
+| [RPiTTY](SW_DevRPiTTY) | TODO | RPi | RC
 | [ED1000](SW_DevED1000) | TODO | PC-W, PC-L | ALPHA
-| [ITelexClient](SW_DevITelexClient) | TODO | all | BETA
-| [ITelexSrv](SW_DevITelexSrv) | TODO | all | BETA
-| [TelnetSrv](SW_DevTelnetSrv) | TODO | all | BETA
-| [Eliza](SW_DevEliza) | TODO | all | BETA
+| [ITelexClient](SW_DevITelexClient) | Client for i-Telex protocol | all | BETA
+| [ITelexSrv](SW_DevITelexSrv) | Server for i-Telex and Telnet protocol | all | BETA
+| [News](SW_DevNews) | TODO | all | ALPHA
+| [IRC](SW_DevIRC) | TODO | all | planned
+| [Eliza](SW_DevEliza) | TODO | all | RC
 
 ---
 
@@ -41,4 +42,4 @@ The internal states are controlled by escape sequences.
 | A | Connected
 | Z | Disconnected
 | WB | Begin dialing
-| #&lt;number&gt; | Dialing is finished, request IP-address, connecting
+| #&lt;number&gt; | Dialing is finished, request IP-address, connect

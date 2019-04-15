@@ -1,4 +1,4 @@
-# Device Module "ITelexsrv"
+# Device Module "ITelexSrv"
 TODO...
 
 ## Module Information

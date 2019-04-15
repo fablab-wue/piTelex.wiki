@@ -21,12 +21,29 @@ TODO...
 
 ### Command Line Arguments
 
+USB-Serial-Adapter (CH340-chip) with base teletype (without dialing device):
+
     -Y TTY
-    --CH340TTY TTY
+    --tty TTY
 
-Example Windows: telex.py -Y COM3
+USB-Serial-Adapter (CH340-chip) with TW39 teletype (pulse dial):
 
-Example Linux: telex.py -Y /dev/ttyUSB0
+    -W TTY
+    --ttyTW39 TTY
+
+USB-Serial-Adapter (CH340-chip) with TWM teletype (keypad dial):
+
+    -M TTY
+    --ttyTWM TTY
+
+USB-Serial-Adapter (CH340-chip) with V.10 teletype (FS200, FS220):
+
+    -V TTY
+    --ttyV10 TTY
+
+Example Windows: telex.py -W COM3
+
+Example Linux: telex.py -W /dev/ttyUSB0
 
 ### Config File Parameter
 
