@@ -16,7 +16,7 @@ For more information on single module click on the link in the table.
 
 | Module | Description | System | State |
 | :--- | :--- | --- | --- |
-| [Controller](SW_DevController) | Handling common tasks | all | RC
+| [MCP](SW_DevMCP) | Handling common tasks | all | RC
 | [Screen](SW_DevScreen) | Type and display on screen | PC-W, PC-L | RC
 | [Log](SW_DevLog) | Log to file | all | RC
 | [CH340TTY](SW_DevCH340TTY) | TODO | all (USB) | RC

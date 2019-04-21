@@ -15,7 +15,7 @@
 
 * [Software and Modules](SW)
 * Modules:
-  * [Controller](SW_DevController)
+  * [MCP](SW_DevMCP)
     Handling common tasks
   * [Screen](SW_DevScreen)
     Type and display on screen
