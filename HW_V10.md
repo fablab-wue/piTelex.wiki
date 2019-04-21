@@ -10,10 +10,23 @@ In online stores you find an adapter cable USB to RS-232 (not TTL) with a 9-pin 
 
 ### Pinout:
 
-<img src="img/V10Adapter.png" width="250px">
+#### Standard Adapter Schematic
+
+<img src="img/V10Adapter.png" width="252px" align="middle">
 
 Note: the gray cables are optional.
 
+#### Adapter Schematic with Local Echo
+
+If you want to have a local echo (seeing own typed character) than set the FS220 to HDx (half duplex) and use the following schematics:
+
+<img src="img/V10AdapterEcho.png" width="252px" align="middle">
+
+With this change the own typed text is printed in red and the text from the PC/RPi is printed in black.
+
+Optional a LED can be connected to DTR and ground to display an established connection.
+
+#### V.10 Pin Description
 
 | Name | Pin | Description |
 | --- | --- | --- |
@@ -24,8 +37,6 @@ Note: the gray cables are optional.
 | M2 | 5 | A rising edge (to 5V) on M2 make a beep sound.
 | ARQ | 17 | This is used to request a saved message from teletype (not used)
 | E* | 7, 9, 11, (12, 13, 14) | Ground
-
-Optional a LED can be connected to DTR and ground to display an established connection.
 
 ### Platforms
 
