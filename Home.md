@@ -1,6 +1,6 @@
 <img src="img/Header.JPG" width="1024px">
 
-# piTelex
+# <img src="img/piTelexLogo.png" width="42px">- piTelex
 
 **Control a historic Telex device with a Raspberry Pi (or PC) in Python 3.**
 
