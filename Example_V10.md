@@ -20,12 +20,18 @@ For details see [Electronic for V.10](HW_V10).
 
 Below the printer cover are some switches. Set as followed:
 
-* HDx (half duplex)
-* 50 baud (other baud rates can also be used but must be set in config file)
-* CRLF on (return-button implies WR and ZI)
-* ARQ off
+* __=__ to 1. Printer feed control.
+* __<|=__ to on. Return-button implies WR  (CR) and ZI (LF).
+* __Speaker__ as you wish.
+* __+__ (star) to on. ID can be send to other machine.
+* __Abruf__ (request) to on. ID can be requested from other machine.
+* __50__ bd. Other baud rates can also be used but must be set in config file.
+* __ARQ__ to off.
+* __HDx__ (half duplex).
 
 See also FS200 manual to setup the device ID (Kennungsgeber)
+
+With duplex switch set to HDx and using the adapter with diodes the own typed text is printed in red and the text from the other machine is printed in black.
 
 ---
 
@@ -37,22 +43,28 @@ This electronic is handles by the software module [CH340TTY](SW_DevCH340TTY).
 
 Start the program with arguments -V TTY on Linux:
     
-    telex.py -V /dev/ttyUSB0 -I 2342
+    python3 telex.py -V /dev/ttyUSB0
 
 or on Windows:
-    
-    telex.py -V COM3 -I 2342
 
-> Note: The argument -I is to start the i-Telex [client](SW_DevITelexClient) and [server](SW_DevITelexSrv) at port 2342.
+    python3 telex.py -V COM3
 
-### i-Telex
+Adapt the com/tty port name to your PC/RPi setup.
 
-To establish a connection to an other i-Telex device folow this steps:
+### i-Telex Connection
+
+To use the i-Telex communication module start the program with option:
+
+    python3 telex.py -I 2342
+
+The argument -I starts the i-Telex [client](SW_DevITelexClient) and [server](SW_DevITelexSrv) at port 2342.
+
+To establish a connection to an other i-Telex device follow this steps:
 
 * Press LIN-button. The FS200 powers up the printer.
-* Type in the i-Telex-Number on the key pad. If the number is complete and valid a connection is established automatically.
+* Type in the i-Telex-Number on the key board. If the number is complete and valid a connection is established automatically.
 * If a LED is present in the adapter cable this LED is switched on at an established connection.
 * Type your message...
-* To end a connection press LOC-button. The connection is automatically ended by the FS200 if the device is idle for more than a minute.
+* To end a connection press LOK-button. The connection is automatically ended by the FS200 if the device is idle for more than a minute.
 
 TODO

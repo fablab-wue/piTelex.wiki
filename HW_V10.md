@@ -11,6 +11,8 @@ In online stores you find an adapter cable USB to RS-232 (not TTL) with a 9-pin 
 > **Important:**
 > Some adapters are not supported correctly by Linux! The CTS detection does not work. There is no difference in description or device info to the working once. The same adapters work correctly in Windows.
 
+For FS200Z / FS220Z images see https://johanneskok.com/collection_rtty/FS200/examples/gallery-in-page.html
+
 ### Adapter:
 
 #### Standard Adapter Schematic
@@ -25,7 +27,9 @@ If you want to have a local echo (seeing own typed character) than switch the FS
 
 <img src="img/V10AdapterEcho.png" width="252px">
 
-With this change the own typed text is printed in red and the text from the PC/RPi is printed in black.
+With this change and duplex switch set to HDx the own typed text is printed in red and the text from the PC/RPi is printed in black.
+
+> Note: Use Schottky diodes
 
 > Note: A software send/echo back does not work! The machine is designed to get back each bit immediately.
 

@@ -15,7 +15,15 @@ This is the first approach with a USB to TTL adapter (middle), a DC/DC converter
 
 This can be used with a Windows-PC, Linux-PC, Mac (not tested) and Raspberry Pi.
 
-Note: Connect pin RXD with pin CTS on the CH340-board.
+### RTS/CTS Hack for TW39
+
+To decode the TW39 protocol correctly it is necessary to detect a permanent low and high on the RDX pin. The chip (CH340) and drivers can not handle that. The Hack is to use an other input pin (CTS) to detect the states of the line.
+
+__Therefore the pin RXD has to be connected to pin CTS of the CH340 chip.__
+
+Most PCBs with the CH340 chip do not route the CTS pin to a connector. Use a thin wire to connect the pins 3 and 9 directly on the chip.
+
+<img src="img/CH340.png" width="120px">
 
 ---
 
@@ -25,15 +33,15 @@ For Installation see [SW_Install](SW_Install)
 
 This electronic is handles by the software module [CH340TTY](SW_DevCH340TTY).
 
-Start the program with arguments -Y TTY on Linux:
+Start the program with arguments -W TTY on Linux:
     
-    telex -W /dev/ttyUSB0 -I 2342
+    python3 telex.py -W /dev/ttyUSB0
 
 or on Windows:
     
-    telex -W COM3 -I 2342
+    python3 telex.py -W COM3
 
-Note: The argument -I is to start the i-Telex [client](SW_DevITelexClient) and [server](SW_DevITelexSrv) at port 2342.
+Adapt the com/tty port name to your PC/RPi setup.
 
 ## ???
 
