@@ -1,6 +1,6 @@
 <img src="img/Header.JPG" width="1024px">
 
-# <img src="img/piTelexLogo.png" width="42px">- piTelex
+# <img src="img/piTelexLogo80.png" width="40px">- piTelex
 
 **Control a historic Telex device with a Raspberry Pi (or PC) in Python 3.**
 
@@ -10,11 +10,11 @@ One part of the project is the hardware to adapt the [current loop](HW_ILoop) fo
 
 The other part is the Python software to send and receive the serial data (50 baud, 5 data-bits) and decode the "[Baudot-Murray-Code](P_BMC)" character set (also called "CCITT-2" or "ITA2") to ASCII.
 
-With the characters arrived in the PC/RPi the data can be routed to [i-Telex](https://www.i-telex.net), eMail or IRC. The telex can also be (miss-) used as printer or keyboard.
+With the characters arrived in the PC/RPi the data can be routed to [i-Telex](https://www.i-telex.net), eMail or IRC. The teletype can also be (miss-) used as printer or keyboard.
 
 The software supports also a connection to an other [i-Telex](https://www.i-telex.net) device over internet.
 
-As side effect teletypes with [V.10 inteface](HW_V10) (like TeKaDe FS200) can also be connected to USB-adapter and handled by the software.
+As side effect teletypes with [V.10 inteface](HW_V10) (like TeKaDe FS200 / FS220) can also be connected to USB-adapter and handled by the software.
 
 ---
 
@@ -28,24 +28,25 @@ Typical and tested teletype combinations:
 | :--- | :--- | :--- | :--- | :--- |
 | PC-Linux,<br>PC-Windows | CH340 USB-Serial-Adapter TTL<br>+ [I-Loop-Electronic](HW_ILoop) | [TW39](P_TW39) | [CH340TTY](SW_DevCH340TTY) | for mechanical teletypes
 | RPi | CH340 USB-Serial-Adapter TTL<br>+ [I-Loop-Electronic](HW_ILoop) | [TW39](P_TW39) | [CH340TTY](SW_DevCH340TTY) | for mechanical teletypes
-| RPi | GPIO on RPi<br>+ [I-Loop-Electronic](HW_ILoop) | [TW39](P_TW39) | [RPiTTY](SW_DevRPiTTY) | for mechanical teletypes
+| RPi  | GPIO on RPi<br>+ [I-Loop-Electronic](HW_ILoop) | [TW39](P_TW39) | [RPiTTY](SW_DevRPiTTY) | for mechanical teletypes
 | PC-Linux,<br>PC-Windows | CH340 USB-Serial-Adapter V.24<br>+ [V.10-Cable](HW_V10) | V.10 | [CH340TTY](SW_DevCH340TTY) | for TeKaDe FS200 / FS220
-| PC-Linux,<br>PC-Windows | USB-Sound-Card<br>+ [ED1000-Electronic](HW_ED1000) | [ED1000](P_ED1000) | [ED1000](SW_DevED1000) | for modern electronic teletypes
+| PC-Linux,<br>PC-Windows | USB-Sound-Card<br>+ [ED1000-Electronic](HW_ED1000) | [ED1000](P_ED1000) | [ED1000](SW_DevED1000) | for (more) modern electronic teletypes<br>*IN DEVELOPMENT*
 
-RPi: Raspberry Pi (Zero W) with Raspian
+RPi: Raspberry Pi (Zero W) with Raspian image
 
 ### Connection from/to Outer Space
 
 | Type | Protocol | SW-Module | Description |
 | :--- | :--- | :--- | :--- |
-| [i-Telex]( https://www.i-telex.net/) | TCP/IP | [ITelexClient](SW_DevITelexClient)<br>[ITelexSrv](SW_DevITelexSrv) |
-| Telnet | TCP/IP | [TelnetSrv](SW_DevTelnetSrv) | raw TCP
-| Screen | Keyboard + Monitor | [Screen](SW_DevScreen) | for testing
-| IRC | | | planned
+| [i-Telex]( https://www.i-telex.net/) | TCP/IP | [ITelexClient](SW_DevITelexClient)<br>[ITelexSrv](SW_DevITelexSrv) | i-Telex-protocol (baudot) and ASCII
+| Telnet | TCP/IP | [ITelexSrv](SW_DevITelexSrv) | *Now part of i-Telex-Server*
+| Screen | Keyboard + Monitor | [Screen](SW_DevScreen) | for testing and debugging
+| IRC | | [IRC](SW_DevIRC) | *IN DEVELOPMENT*
+| News | File based | [News](SW_DevNews) | *IN DEVELOPMENT*
 
 ---
 
-## Examples
+## Build Examples
 
 ### TW39 Compact USB Interface
 

@@ -1,4 +1,4 @@
-<img src="img/piTelexLogo.png" width="160px">
+<img src="img/piTelexLogo80.png" width="80px">
 
 ### Protocol / Coding
 
@@ -15,7 +15,9 @@
 
 ### Software
 
-* [Software and Modules](SW)
+* [Installation](SW_Install)
+
+* [Overview](SW)
 * Modules:
   * [MCP](SW_DevMCP)
     Handling common tasks
@@ -40,15 +42,13 @@
   * [Eliza](SW_DevEliza)
     Fun Therapist
 
-* [Software Installation](SW_Install)
-
 ### Build Examples
 
-* [TW39 Compact USB](Example_USB)
-* [Raspberry Pi](Example_RPi)
-* [V.10](Example_V10)
+* [TW39 Compact USB](Example_USB) (PC)
+* [TW39 Raspberry Pi](Example_RPi)
+* [V.10 ](Example_V10) (FS200 / FS220)
 * [ED1000](Example_ED1000)
 
-### Additional Information
+##### Additional Information
 
-* [Additional Information](A)
+* [Pinouts](A)
