@@ -1,9 +1,10 @@
 # Example with Raspberry Pi
+
 TODO...
 
 ## Hardware for TW39 High Voltage
 
-<img src="img/RPiPCB.jpg" width="400px">
+<img src="img/RPiPCB.JPG" width="400px">
 
 <img src="img/pyTelexPCBt.png" width="314px">
 <img src="img/pyTelexPCBb.png" width="314px">
@@ -20,7 +21,7 @@ Note: For pulse dial in I-loop connect pin 13 (RXD) with pin 31 (DIAL_SW) and co
 
 ### Hole System in a Case
 
-<img src="img/RPiOrange.jpg" width="400px">
+<img src="img/RPiOrange.JPG" width="400px">
 
 With Raspberry Pi and self-made-PCB in the middle. A DC/DC (Step-Up) for 60 left and a DC/DC (Step-Down) for the RPis 5V at front. It is powered by a wall-power-supply with 12V...24V.
 
