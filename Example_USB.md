@@ -9,11 +9,19 @@ This is the first approach with a USB to TTL adapter (middle), a DC/DC converter
 
 <img src="img/TelexCH340.png" width="504px">
 
+
 ### Schematics
 
 <img src="img/TelexUSB3.png" width="518px">
 
 This can be used with a Windows-PC, Linux-PC, Mac (not tested) and Raspberry Pi.
+
+### Version 2
+
+<img src="img/USBCase.JPG" width="400px">
+
+The actual version uses the base PCB from Rasperry Pi project part which is places in a lasered plywood case with a DC/DC converter 5 to 30V and the CH340 board.
+
 
 ### RTS/CTS Hack for TW39
 

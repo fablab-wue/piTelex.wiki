@@ -3,10 +3,10 @@ TODO...
 
 ## Hardware for TW39 High Voltage
 
+<img src="img/RPiPCB.jpg" width="400px">
+
 <img src="img/pyTelexPCBt.png" width="314px">
 <img src="img/pyTelexPCBb.png" width="314px">
-
-The PCBs are ordered and will be assembled and tested in Feb. 2019
 
 Design files can be found in project folder /PCB/
 
@@ -17,6 +17,14 @@ Design files can be found in project folder /PCB/
 <img src="img/RPiPinout.png" width="300px">
 
 Note: For pulse dial in I-loop connect pin 13 (RXD) with pin 31 (DIAL_SW) and configure GPIO 6 for 'pin_fsg_ns' in software.
+
+### Hole System in a Case
+
+<img src="img/RPiOrange.jpg" width="400px">
+
+With Raspberry Pi and self-made-PCB in the middle. A DC/DC (Step-Up) for 60 left and a DC/DC (Step-Down) for the RPis 5V at front. It is powered by a wall-power-supply with 12V...24V.
+
+This is all you need to connect a teletype (with FSG) to the i-Telex network over internet.
 
 ---
 

@@ -1,3 +1,6 @@
+
+<img src="img/ED1000SC.JPG" width="400px">
+
 IN DEVELOPMENT
 
 TODO
