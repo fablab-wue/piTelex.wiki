@@ -56,8 +56,7 @@ RPi: Raspberry Pi (Zero W) with Raspian image
 
 ### TW39 Raspberry Pi Interface
 
-<img src="img/pyTelexPCBt.png" width="157px">
-<img src="img/pyTelexPCBb.png" width="157px">
+<img src="img/RPiTW39.JPG" width="160px">
 
  * [Example with Raspberry Pi](Example_RPi)
 
@@ -68,5 +67,7 @@ RPi: Raspberry Pi (Zero W) with Raspian image
 * [Example with V.10](Example_V10)
 
 ### ED1000 Interface
+
+<img src="img/ED1000SC.JPG" width="160px">
 
 * [Example with ED1000](Example_ED1000)
