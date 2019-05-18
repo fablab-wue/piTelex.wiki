@@ -10,3 +10,9 @@ BC337, BC546, 2N5551
 <img src="img/TIP41.png" width="30px">
 
 TIP41C, TIP47
+
+---
+
+## i-Telex-Card to Raspberry Pi
+
+<img src="img/RPi2TW39card.png">
