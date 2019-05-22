@@ -24,6 +24,8 @@ To use router and FSG functionality the adapter hardware can be connected direct
 
 ### Historic Current Loop
 
+<img src="img/TelexCurrentSimple.png" width="430px">
+
 ... hand trimmed potentiometer for each line
 
 TODO
