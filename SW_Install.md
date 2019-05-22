@@ -38,7 +38,7 @@
   * Set WIFI access to your local network. Set SSID and key in menu `Network Options` -> `WIFI`
   * Set Localization in menu `Localozation Options` -> `Change Locale`
   * Set Timezone in menu `Localization Options` -> `Timezone`
-  * Disable SPI in menu `Interfacing Options` -> `SPI`
+  * **Disable** SPI in menu `Interfacing Options` -> `SPI`
   * (optional) Enable I2C if needed in menu `Interfacing Options` -> `I2C`
   * (optional) Enable 1-Wire if needed in menu `Interfacing Options` -> `1-Wire`
   
@@ -62,24 +62,32 @@
 
       sudo pip3 install pigpio
 
-* Download piTelex repository from GITHUB with `git clone https://github.com/fablab-wue/piTelex.git`
+* Download piTelex repository from GITHUB with:
+      
+      git clone https://github.com/fablab-wue/piTelex.git
 
-* Make python file executable with `sudo chmod +x /home/pi/piTelex/telex.py`
+* Make python file executable with:
+      
+      sudo chmod +x /home/pi/piTelex/telex.py
 
 * Test if telex program is working:
-  * Start telex with `/home/pi/piTelex/telex.py -G /more args/`
-    > Note: See args chapter below
+  * Start telex with:
+
+         cd ~/piTelex
+         ./telex.py -G
+
+    > Note: See args chapter below for more args
   * Stop with Ctrl-C
 
 * Prepare system to start clock program at startup. This can be done in different ways:
   1. Start with rc.local:
      * Edit rc.local with `sudo nano /etc/rc.local`
-     * Add at end before `exit 0` `sudo /home/pi/piTelex/telex.py &`
+     * Before `exit 0` at end add `sudo /home/pi/piTelex/telex.py &`
 
   1. Start with crontab:
      * Edit system crontab file with `sudo crontab -e`
-     * Add at end `@reboot /home/pi/piTelex/telex.py -G /more args/`
-       > Note: See args chapter below
+     * Add at end `@reboot /home/pi/piTelex/telex.py -G`
+       > Note: See args chapter below for more args
 
 * If all works, make a backup of the MicroSD card
 
@@ -108,26 +116,30 @@
       sudo chmod +x /home/pi/piTelex/telex.py
 
 * Test if telex program is working
-  * Start telex with `/home/pi/piTelex/telex.py <args>`
+  * Start telex with:
+
+        cd ~/piTelex
+        ./telex.py <args>
+
+    > Note: See args chapter below for more args
   * Test ...
   * Stop with Ctrl-C
-    > Note: See args chapter below
 
 * Prepare system to start clock program at startup. This can be done in different ways:
   1. Start with rc.local:
      * Edit rc.local with `sudo nano /etc/rc.local`
-     * Add at end before `exit 0` the line `sudo /home/pi/piTelex/telex.py &`
+     * Before `exit 0` at end add `sudo /home/pi/piTelex/telex.py &`
 
   1. Start with crontab:
      * Edit system crontab file with `sudo crontab -e`
      * Add at end `@reboot /home/pi/piTelex/telex.py <args>`
-       > Note: See args chapter below
+       > Note: See args chapter below for more args
 
 ---
 
 ## PC-Windows
 
-* Install a python 3 interpreter (e.g. Anaconda)
+* Install a Python interpreter with version 3.5 or higher (e.g. [Anaconda](https://www.anaconda.com/))
 
 * Download source from https://github.com/fablab-wue/piTelex.git as zip file
 
@@ -153,7 +165,9 @@
 
 * Start program:
 
-      python3 telex.py <args>
+      python telex.py <args>
+
+> Note: Dependent on your python environment/setup you have to use the programs `python3` nad `pip3` instead.
 
 TODO
 

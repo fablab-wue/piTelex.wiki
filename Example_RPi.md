@@ -4,31 +4,62 @@ TODO...
 
 ## Hardware for TW39 High Voltage
 
+<img src="img/RPiTW39.JPG" width="400px">
+
+Raspberry Pi Zero W with DIY TW39 board
+
 <img src="img/RPiPCB.JPG" width="400px">
 
-<img src="img/RPiTW39.JPG" width="400px">
+Combination with power transistor on heatsink
 
 <img src="img/pyTelexPCBt.png" width="314px">
 <img src="img/pyTelexPCBb.png" width="314px">
 
-Design files can be found in project folder /PCB/
+2-sided PCB. Design files can be found in project folder /PCB/
+
+### Schematics
 
 <img src="img/TelexCurrentTXD3.png" width="476px">
 
+##### Parts
+
+| Part | Description |
+| :--- | :--- |
+| ULN2x03 | Open collector driver with 3.3V TTL input compatibility. ULN2003 has 7 drivers. ULN2803 has 8 drivers
+| TIP47 | Any NPN power transistor with heatsink for 2W power and CE voltage of 120V
+| BCxxx | Any small NPN transistor (e.g. BC546)
+| LTV817 | Any optocoupler with more than 50% (e.g. PC817)
+| 1N400x | Any rectifier diode (e.g. 1N4007)
+| Relay | Small signal print relay 2x UM with 5V (e.g. Finder 30.22.7.005.0010)
+| Potentiometer | 1 or 10 turn with 0.2W. Used for setup the regulated 40mA current loop
+| Resistors | Standard 1/8W
+
+##### Pin Connection for RPi
+
+TXD = Pin 11 (GPIO 17)
+RXD = Pin 13 (GPIO 27)
+CTS = Pin 31 (GPIO 6)
+DTR = Pin 15 (GPIO 22)
+GND = Pin 6 and/or 9, 14, 20, 25, 30, 34, 39
+5V = Pin 2 or 4
+
+> *Note: This are the default pins. Other combinations can be set in `txConfig.json` file.*
+
 ### RPi Pinout
 
-<img src="img/RPiPinout.png" width="300px">
+<img src="img/RPiPinout.png" width="310px">
 
-Note: For pulse dial in I-loop connect pin 13 (RXD) with pin 31 (DIAL_SW) and configure GPIO 6 for 'pin_fsg_ns' in software.
+> *Note: For pulse dial in I-loop connect pin 13 (RXD) with pin 31 (DIAL_SW) and configure GPIO 6 for 'pin_fsg_ns' in `txConfig.json` file.*
 
 ### Hole System in a Box
 
 <img src="img/RPiOrange.JPG" width="400px">
-<img src="img/RPiOrange2.JPG" width="400px">
 
 With a Raspberry Pi and the self-made-PCB in the middle. A DC/DC (Step-Up) for 60V on the left and a DC/DC (Step-Down) for the RPis 5V at front. It is powered by a wall-power-supply with 12V...24V.
 
-This is all you need to connect a teletype (with FSG) to the i-Telex network over internet.
+<img src="img/RPiOrange2.JPG" width="400px">
+
+**This is all you need to connect a teletype (with FSG) to the i-Telex network over internet.**
 
 ---
 
@@ -38,11 +69,11 @@ For Installation see [SW_Install](SW_Install)
 
 This electronic is handles by the software module [RPiTTY](SW_DevRPiTTY).
 
-Start the program with arguments -G on RPi:
+Start the program with arguments `-G` on RPi:
     
     python3 telex.py -G
 
-Note: The argument -I is to start the i-Telex [client](SW_DevITelexClient) and [server](SW_DevITelexSrv) at port 2342.
+> *Note: Add the argument `-I 2342` to start the i-Telex [client](SW_DevITelexClient) and [server](SW_DevITelexSrv) at port 2342.*
 
 ## ???
 
