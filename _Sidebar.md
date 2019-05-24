@@ -10,6 +10,7 @@
 ### Hardware
 
 * [Electronic for Current-Loop](HW_ILoop)
+  * [Power for Current-Loop](HW_ILoop_Power)
 * [Electronic for V.10](HW_V10)
 * [Electronic for ED1000](HW_ED1000)
 

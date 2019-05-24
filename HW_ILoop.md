@@ -30,6 +30,8 @@ To use router and FSG functionality the adapter hardware can be connected direct
 
 TODO
 
+More infos on power suppy see [Power for Current-Loop](HW_ILoop_Power)
+
 ### Current Source and Regulator
 
 To simplify the device an adjustable DC/DC boost converter board (from China) is used to get a voltage of 20...35V. The voltage regulator LM317 is used as a fixed current source to get the 40mA. The LM317 works as a linear regulator and must be mounted on a heat sink.
@@ -122,36 +124,3 @@ Details at [Example_USB](Example_USB)
 This is designed for Raspberry Pi but with a CH340-serial-adapter this can be also used with a Windows-PC, Linux-PC, and Mac (not tested).
 
 Details at [Example_RPi](Example_RPi)
-
----
-
-# Power supply for TW39
-
-All teletypes (with current loop interface) are designed for a current of 40mA. The receive unit (magnet coil) has a typical voltage drop of 15V. With the voltage drops in the interface circuits a power supply voltage of about 20V should do - in theory.
-
-**BUT!** The switching speed of a magnet coil depends directly on intermediate circuit voltage - in this case the power supply voltage. On practical experience a intermediate circuit voltage should be at least 2x of the magnet coil voltage.
-
-**ADDITIONAL BUT!** Most teletypes are used with a FSG (dialing device). This has also a relay in the current loop with an additional voltage drop. Some relay circuits (especially for "Wahlbereitschaft" = ready for dial) needs a very voltage (60V) to work as expected.
-
-### Hands-on tests
-
-Working supply voltages with interfaces above:
-
-##### Teletypes without FSG
-
-| Teletype | Working voltage |
-| --- | --- |
-| Lo15 | 24V
-| T37 | 24V 
-| T68 | 24V
-
-##### Teletypes with FSG
-
-| Teletype | Working voltage | Full Working voltage | 
-| --- | --- | --- |
-| | Can transmit, receive and dial but the ready-for-dial-lamp lits always. | Can transmit, receive and dial with ready-for-dial-lamp working as expected.
-| T37 | 50V | ?
-| T68 | 55V | 85V
-| T100S | 24V | 60V
-
-**TODO** More Details...
