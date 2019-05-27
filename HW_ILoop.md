@@ -32,6 +32,10 @@ TODO
 
 More infos on power suppy see [Power for Current-Loop](HW_ILoop_Power)
 
+### Current Loop with Resistor
+
+<img src="img/TelexCurrentR.png" width="230px">
+
 ### Current Source and Regulator
 
 To simplify the device an adjustable DC/DC boost converter board (from China) is used to get a voltage of 20...35V. The voltage regulator LM317 is used as a fixed current source to get the 40mA. The LM317 works as a linear regulator and must be mounted on a heat sink.
@@ -119,7 +123,7 @@ Details at [Example_USB](Example_USB)
 <img src="img/pyTelexPCBt.png" width="157px">
 <img src="img/pyTelexPCBb.png" width="157px">
 
-<img src="img/TelexCurrentTXD3.png" width="476px">
+<img src="img/TelexCurrentTXD3.png" width="535px">
 
 This is designed for Raspberry Pi but with a CH340-serial-adapter this can be also used with a Windows-PC, Linux-PC, and Mac (not tested).
 
