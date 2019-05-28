@@ -26,15 +26,22 @@ To use router and FSG functionality the adapter hardware can be connected direct
 
 <img src="img/TelexCurrentSimple.png" width="430px">
 
-... hand trimmed potentiometer for each line
+Simplified example of a connection between a teletype and the VST (central office).
 
-TODO
+In old days the VST has a fixed power supply with 120 volt and a potentiometer for each line (end user) which was adjusted to 40 mA by a VST technician.
 
-More infos on power suppy see [Power for Current-Loop](HW_ILoop_Power)
 
 ### Current Loop with Resistor
 
 <img src="img/TelexCurrentR.png" width="230px">
+
+The easiest way to supply the 40 mA is a potentiometer and an ampere meter as in the old days.
+
+The given voltage depends on your teletype hardware and can vary between 20 and 120 volt. For more infos on power supply see page [Power for Current-Loop](HW_ILoop_Power).
+
+> *Note: On voltages below 60 volt the 1 kOhm resistor should be removed*
+
+If anything is changed (teletype, FSG, voltage, ...) the potentiometer has to be adjusted. To avoid permanent adjusting (and other problems) the following schematics use a current regulator.
 
 ### Current Source and Regulator
 
@@ -42,7 +49,9 @@ To simplify the device an adjustable DC/DC boost converter board (from China) is
 
 <img src="img/TelexCurrent.png" width="432px">
 
-Note: The LM317 is designed for a maximal voltage of 35V. A higher voltage can damage the chip.
+> *Note: The LM317 is designed for a maximal voltage of 35V. A higher voltage can damage the chip*
+
+> *Hack: Use 2 or 3 LM317 (with 33 Ohm resistor) in series to split the voltage. Don't forget to isolate the sink areas*
 
 ### Alternative Current Regulator
 
@@ -50,9 +59,9 @@ With 2 Transistors a current regulator is implemented with a voltage tolerance o
 
 <img src="img/TelexCurrent2.png" width="195px">
 
-Note: At a supply voltage of 60V a continuous power of about 2W have to be handled by the TIP47 and its heat sink.
+> *Note: At a supply voltage of 60V a continuous power of about 2W have to be handled by the TIP47 and its heat sink*
 
-Note: The regulator can be combined with the transmitter. See examples below.
+> *Note: The regulator can be combined with the transmitter. See examples below*
 
 ---
 
@@ -106,11 +115,11 @@ To signal the FSG (dialing and switching device) an established connection, the 
 
 ## TW39 Compact USB Interface
 
-<img src="img/USB.JPG" width="160px">
+<img src="img/USB.JPG" width="200px">
 
 This is the first approach with a USB to TTL adapter (middle), a DC/DC converter (bottom) and a self-made-board (top) for current regulator, reading and controlling the loop.
 
-<img src="img/TelexUSB3.png" width="518px">
+<img src="img/TelexUSB3.png" width="300px">
 
 This can be used with a Windows-PC, Linux-PC, Mac (not tested) and Raspberry Pi.
 
@@ -120,10 +129,11 @@ Details at [Example_USB](Example_USB)
 
 ## TW39 High Voltage USB and Raspberry Pi Interface
 
-<img src="img/pyTelexPCBt.png" width="157px">
-<img src="img/pyTelexPCBb.png" width="157px">
+<img src="img/RPiTW39.JPG" width="200px">
 
-<img src="img/TelexCurrentTXD3.png" width="535px">
+For a stand-alone-version a Raspberry Pi Zero W is used with a DIY adapter board.
+
+<img src="img/TelexCurrentTXD3.png" width="300px">
 
 This is designed for Raspberry Pi but with a CH340-serial-adapter this can be also used with a Windows-PC, Linux-PC, and Mac (not tested).
 
