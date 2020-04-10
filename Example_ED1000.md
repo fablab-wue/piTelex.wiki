@@ -20,7 +20,7 @@ The ADo8-cable-plug has a little space to cover the passive electronic component
 
 ### TRRS Adapter Example
 
-<img src="img/ED1000TRRS1.jpg" width="320px"> <img src="img/ED1000TRRS2.jpg" width="320px">
+<img src="img/ED1000TRRS3.jpg" width="320px"> <img src="img/ED1000TRRS1.jpg" width="320px"> <img src="img/ED1000TRRS2.jpg" width="320px">
 
 Same USB-sound-cards are available with a TRRS-plug. The ADo8-wall-plug holds a TRRS-connector and the passive electronic components.
 
@@ -29,6 +29,10 @@ Same USB-sound-cards are available with a TRRS-plug. The ADo8-wall-plug holds a 
 <img src="img/ED1000Case1.jpg" width="320px"> <img src="img/ED1000Case2.jpg" width="320px">
 
 There are Raspberry Pi cases available with extra space for a modified ADo8 plug. It's also space for the USB-sound-card and the passive electronic components.
+
+An other variant with the same case but with a compact USB soundcard:
+
+<img src="img/ED1000CaseB1.jpg" width="320px"> <img src="img/ED1000CaseB2.jpg" width="320px"> <img src="img/ED1000CaseB3.jpg" width="320px">
 
 ---
 
