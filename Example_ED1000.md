@@ -44,6 +44,36 @@ Start the program with arguments -E on RPi:
 
 Note: The argument -I is to start the i-Telex [client](SW_DevITelexClient) and [server](SW_DevITelexSrv) at port 2342.
 
-## ???
+### Settings for FAG200
 
-TODO
+Most ED1000 teletypes interpret no-carrier as 'space' if no connection is active.
+The FAG200 tests the line on power up and signals an error if no carrier is present.
+To send always a carrier (also at idle times) set the flag `zcarrier` in piTelex.json to `true`.
+
+```JSON 
+{
+"devices": {
+    "ED1000": {
+        "type": "ED1000",
+        "enable": true,
+        "zcarrier": true,
+        ...
+```
+
+## Raspberry Pi Audio
+
+The default setting for pcm-audio on a RASPIAN image is not suitable for the ED1000 python module und have to be changed.
+
+    sudo nano /etc/asound.conf
+
+File: `/etc/asound.conf`                           
+```CONF
+pcm.!default {
+type plug
+slave {
+pcm "hw:1,0"
+}
+}
+```
+
+> Note: the USB soundcard have to be pluged in before powering up the RPi. 
