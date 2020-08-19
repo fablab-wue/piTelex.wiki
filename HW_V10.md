@@ -1,39 +1,15 @@
 # Electronic for V.10 Interface
 
+The German company __TeKaDe__ produced teletypes for the German military (Bundeswehr). The gray office version __FS220(Z)__ was delivered with the well known TW39-interface and was powered with 220 volts. The green portable/outdoor version __FS200(Z)__ comes with  __V.10-interface__ and a power connector for a 24 volt truck battery. This teletype was build to work with the control device (FSG) __FAG200__ which converts the V.10 signal to TW39 or ED1000.
+
+Nowadays the teletypes are not longer used by the military ald sold out on eBay and some military shops.
+
+For FS200 / FS220 images see https://johanneskok.com/collection_rtty/FS200/examples/gallery-in-page.html
+
+The __FS200__ (or FS220 with V.10-interface-board) can be connected directly to a PC or Raspberry Pi without any FSG. __Only a USB-serial-adapter and some wires are needed__.
+
 <img src="img/V.10.JPG" width="320px">
 
-Some teletypes have an optional V.10 interface like the **TeKaDe FS200Z / FS220Z**. The V.10 definition is near to V.24 (RS-232) with a voltage limit of -6...6V.
-
-Most modern UARTs and serial-adapters do not support 50 baud and/or 5 bits. **BUT!** The USB-to-serial-chip **CH340** does support it!
-
-In online stores you find an adapter cable USB to RS-232 (not TTL) with a 9-pin Sub-D connector with this **CH340** chip - **not FTDI, not Prolific, not CP210x**. With this adapter you only have to solder an adapter to connect your teletype to your PC.
-
-> **Important:**
-> Some adapters are not supported correctly by Linux! The CTS detection does not work. There is no difference in description or device info to the working once. The same adapters work correctly in Windows.
-
-For FS200Z / FS220Z images see https://johanneskok.com/collection_rtty/FS200/examples/gallery-in-page.html
-
-### Adapter:
-
-#### Standard Adapter Schematic
-
-<img src="img/V10Adapter.png" width="252px">
-
-Note: the gray cables are optional.
-
-#### Adapter Schematic with (Hardware) Local Echo
-
-If you want to have a local echo (seeing own typed character) than switch the FS220/FS200 to HDx (half duplex switch) and use the following schematics:
-
-<img src="img/V10AdapterEcho.png" width="252px">
-
-With this change and duplex switch set to HDx the own typed text is printed in red and the text from the PC/RPi is printed in black.
-
-> Note: Use Schottky diodes
-
-> Note: A software send/echo back does not work! The machine is designed to get back each bit immediately.
-
-Optional a LED can be connected between DTR and ground to display an established connection.
 
 #### V.10 Pin Description
 
@@ -45,10 +21,50 @@ Optional a LED can be connected between DTR and ground to display an established
 | S2 | 4 | If LIN-button (equal to AT-button on FSG) is pressed S2 is set to +5V and line communication is active.
 | M2 | 5 | A rising edge (negative to positive) on M2 make a beep sound. Other dependencies to this pin are not known.
 | ARQ | 17 | This is used to request a saved message from teletype (not used in this project).
-| E* | 7, 9, 11, (12, 13, 14) | Ground
+| E... | 7, 9, 11, (12, 13, 14) | Ground
 
 *) Pins on 25 pin Sub-D male plug.
+
+### Adapter:
+
+The V.10 definition is near to V.24 (RS-232) with a voltage limit of -6...6V. Modern USB-adapters use a voltage range of about -5...5V. So the two 'worls' can be connected without any hardware damage.
+
+Most modern UARTs and serial-adapters do not support 50 baud and/or 5 bits. **BUT!** The USB-to-serial-chip **CH340** does support it!
+
+In online stores you find an adapter cable USB to RS-232 (not TTL) with a 9-pin Sub-D connector with this **CH340** chip - **not FTDI, not Prolific, not CP210x**. With this adapter you only have to solder an adapter to connect your teletype to your PC.
+
+> **Important:**
+> Some adapters are not supported correctly by Linux! The CTS detection does not work. The CTS is used tu detect the teletype going online (LIN-button). There is no difference in description or device info to the working once. The same adapters work correctly in Windows.
+
+#### Standard Adapter Schematic
+
+All you need for communication with the teletype are two connectors and wires:
+
+<img src="img/V10Adapter.png" width="252px">
+
+> Note: the gray cables are optional.
+
+This works with the FS220/FS200 set to FDx (full duplex switch) and echoed characters back by software. 
+
+#### Adapter Schematic with (Hardware) Local Echo
+
+If you want to have a local echo (seeing own typed character) than switch the FS220/FS200 to HDx (half duplex switch) and use the following hack schematics:
+
+<img src="img/V10AdapterEcho.png" width="252px">
+
+Electronic parts:
+ - Diodes: 1N4148
+ - R~Loop~ (near diodes): 2.2 kOhm
+ - R~LED~ : 1 kOhm
+
+With this change and duplex switch set to HDx the own typed text is printed in red and the text from the PC/RPi is printed in black.
+
+Optional a LED can be connected between DTR and ground to display an established connection or whatever the software signals with the DTR line.
+
+> Note: A software send/echo back does not print in red! The machine is designed to get back each bit immediately for this feature.
 
 ### Platforms
 
 With this USB adapter cable the teletype can be connected to a Windows-PC, a Linux-PC, a Mac (not tested) or a Raspberry Pi.
+
+See also [V.10 example](Example_V10)
