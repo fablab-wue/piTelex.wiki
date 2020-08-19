@@ -1,8 +1,8 @@
 # Example with V.10 Compact USB Interface
 
-The teletypes TeKaDe FS200Z typically have a V.10 interface. The teletypes FS220Z have normally installed a TW39 interface (with ADo8 plug) but this can be exchanged to a V.10 interface.
+The teletypes TeKaDe FS200Z typically have a V.10 interface. The teletypes FS220Z have normally installed a TW39 interface (with ADo8 plug) but this can be exchanged by a V.10 interface which is provided by some military shops.
 
-The V.10 interface are delivered with a 25 pin Sub-D male plug.
+The V.10 interface cable is provided with a 25 pin Sub-D male plug.
 
 ## Hardware
 
@@ -14,57 +14,97 @@ All you need is a CH340-USB-adapter with RS232 level and a adapter cable/case as
 
 <img src="img/V10AdapterEcho.png" width="300px">
 
-For details see [Electronic for V.10](HW_V10).
+> __For more electronic details see [Electronic for V.10](HW_V10).__
+
+### Adapter Variants
+
+<img src="img/V10AdapterVar1a.jpg" width="300px"> <img src="img/V10AdapterVar1b.jpg" width="300px"> <img src="img/V10AdapterVar1c.jpg" width="300px"> <img src="img/V10AdapterVar1d.jpg" width="300px">
+
+<img src="img/V10AdapterVar2a.jpg" width="300px"> <img src="img/V10AdapterVar2b.jpg" width="300px">
 
 ### FS200 Settings
 
-Below the printer cover are some switches. Set as followed:
+Below the printer cover are some switches. Set them as followed:
 
-* __=__ to 1. Printer feed control.
-* __<|=__ to on. Return-button implies WR  (CR) and ZI (LF).
+* __≡__ to 1. Printer feed control - line spacing.
+* __❮|≡__ to on. Return-button implies WR  (CR) and ZI (LF).
 * __Speaker__ as you wish.
-* __+__ (star) to on. ID can be send to other machine.
-* __Abruf__ (request) to on. ID can be requested from other machine.
-* __50__ bd. Other baud rates can also be used but must be set in config file.
+* __✦__ to on. ID (Kennungsgeber) can be send to other machines.
+* __Abruf__ (request) to on. The ID (Kennungsgeber) can be requested from other machines.
+* __50__ bd. Other baud rates can also be used but must be set in telex config file.
 * __ARQ__ to off.
-* __HDx__ (half duplex).
+* __HDx/Dx__ to HDx (half duplex).
 
-See also FS200 manual to setup the device ID (Kennungsgeber)
+With duplex switch set to HDx and using the adapter with diodes the own typed text is echoed back (hardware loop) and printed in __red__ and the text from the other machine is printed in __black__.
 
-With duplex switch set to HDx and using the adapter with diodes the own typed text is printed in red and the text from the other machine is printed in black.
+To program the device ID (Kennungsgeber) follow this steps:
+
+* Press `LOK`-key
+* Press `A.../1...`-key
+* Type the text `KENNUNG:` and press the return-key
+  * Red LED in `MAG`-key is on
+* Type your ID like `12345 MYSELF D` (max. 18 characters) and press the return-key
+* Press `MAG`-key
+  * Red LED in `MAG`-key is off
+  * Status is printed
+
+> For more setting details see the FS200 user manual (German language)
 
 ---
 
 ## Software
 
-For Installation see [SW_Install](SW_Install)
+For piTelex installation see [SW_Install](SW_Install)
 
-This electronic is handles by the software module [CH340TTY](SW_DevCH340TTY).
+This adapter is handles by the software module [CH340TTY](SW_DevCH340TTY).
 
-Start the program with arguments -V TTY on Linux:
-    
+Start the program `telex.py` with arguments `-V <TTY>` on Linux:
+
     python3 telex.py -V /dev/ttyUSB0
 
 or on Windows:
 
     python3 telex.py -V COM3
 
-Adapt the com/tty port name to your PC/RPi setup.
+Adapt the COM/tty port name based on your PC/RPi system setup.
 
 ### i-Telex Connection
 
-To use the i-Telex communication module start the program with option:
+To use the i-Telex communication module start the program with the additional `-I` option:
 
-    python3 telex.py -I 2342
+    python3 telex.py -I 2342 -V /dev/ttyUSB0
 
-The argument -I starts the i-Telex [client](SW_DevITelexClient) and [server](SW_DevITelexSrv) at port 2342.
+The argument `-I` starts the i-Telex [client](SW_DevITelexClient) and  the argument `-I <port>` starts client AND the [server](SW_DevITelexSrv) listening to the port.
 
-To establish a connection to an other i-Telex device follow this steps:
+#### Establish a Call to an other i-Telex device
 
-* Press LIN-button. The FS200 powers up the printer.
-* Type in the i-Telex-Number on the key board. If the number is complete and valid a connection is established automatically.
-* If a LED is present in the adapter cable this LED is switched on at an established connection.
+Follow this steps:
+
+* Press `LIN`-key.
+  * The LED in `LIN`-key is on.
+  * The FS200 powers up the printer.
+  * The paper illumination is switched on.
+* Type in the i-Telex-Number on the keyboard.
+  * If the number is complete and valid a connection is established automatically.
+  * If a LED is present in the adapter cable this LED is switched on at an established connection.
 * Type your message...
-* To end a connection press LOK-button. The connection is automatically ended by the FS200 if the device is idle for more than a minute.
+* To end a connection press `LOK`-key and wait.
+  * The connection is automatically ended by the FS200 if the device is idle for more than a minute.
 
-TODO
+> Note: There is no ST-button (stop) on the FS200.
+
+#### Receive a Call from an other i-Telex device
+
+If the FS200 is in idle mode (all LEDs off), it is ready for receiving a call.
+
+On an incoming call the FS200 starts the printer and switches the paper illumination on. Each incoming character is printed immediately.
+
+If you want to write back (chat), you have to press the `LIN`-key first.
+
+The connection is closed by the caller or by FS200 timeout.
+
+> For more info on i-Telex communication see [i-Telex Net](https://www.i-telex.net/) (German language)
+
+<img src="img/FS220.jpg" width="300px">
+
+TODO more text...
