@@ -27,7 +27,7 @@ The __FS200__ (or FS220 with V.10-interface-board) can be connected directly to 
 
 ### V.10 Adapter
 
-The V.10 definition is near to V.24 (RS-232) with a voltage limit of -6...6V. Modern USB-adapters use a voltage range of about -5...5V. So the two 'worls' can be connected without any hardware damage.
+The V.10 definition is near to V.24 (RS-232) with a voltage limit of -6...6V. Modern USB-adapters use a voltage range of about -5...5V. So the two 'worlds' can be connected without any hardware damage.
 
 Most modern UARTs and serial-adapters do not support 50 baud and/or 5 bits. **BUT!** The USB-to-serial-chip **CH340** does support it!
 
@@ -54,8 +54,8 @@ If you want to have a local echo (seeing own typed character) than switch the FS
 
 Electronic parts:
  - Diodes: 1N4148
- - R~Loop~ (near diodes): 2.2 kOhm
- - R~LED~ : 1 kOhm
+ - R<sub>Loop</sub> (near diodes): 2.2 kOhm
+ - R<sub>LED</sub> : 1 kOhm
 
 With this change and duplex switch set to HDx the own typed text is printed in red and the text from the PC/RPi is printed in black.
 
@@ -65,8 +65,8 @@ Optional a LED can be connected between DTR and ground to display an established
 
 > Note: A software send/echo back does not print in red! The machine is designed to get back each bit immediately for this feature.
 
+See also [V.10 example](Example_V10)
+
 ### Platforms
 
 With this USB adapter cable the teletype can be connected to a Windows-PC, a Linux-PC, a Mac (not tested) or a Raspberry Pi.
-
-See also [V.10 example](Example_V10)
