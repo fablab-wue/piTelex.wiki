@@ -26,22 +26,22 @@ All you need is a CH340-USB-adapter with RS232 level and a adapter cable/case as
 
 Below the printer cover are some switches. Set them as followed:
 
-* __≡__ to 1. Printer feed control - line spacing.
-* __❮|≡__ to on. Return-button implies WR  (CR) and ZI (LF).
+* __≡__ to __1__. Printer feed control - line spacing.
+* __❮/≡__ to __⦾__ (on). Return-button implies WR  (CR) and ZI (LF).
 * __Speaker__ as you wish.
-* __✦__ to on. ID (Kennungsgeber) can be send to other machines.
-* __Abruf__ (request) to on. The ID (Kennungsgeber) can be requested from other machines.
+* __✦__ to __⦾__ (on). ID (Kennungsgeber) can be send to other machines.
+* __Abruf__ (request) to __⦾__ (on). The ID (Kennungsgeber) can be requested from other machines.
 * __50__ bd. Other baud rates can also be used but must be set in telex config file.
-* __ARQ__ to off.
-* __HDx/Dx__ to HDx (half duplex).
+* __ARQ__ to __⧂__ (off).
+* __HDx/Dx__ to __HDx__ (half duplex).
 
-With duplex switch set to HDx and using the adapter with diodes the own typed text is echoed back (hardware loop) and printed in __red__ and the text from the other machine is printed in __black__.
+With duplex protocol switch set to __HDx__ and using the adapter with diodes the own typed text is echoed back (hardware loop) and printed in __red__ and the text from the other machine is printed in __black__.
 
-To program the device ID (Kennungsgeber) follow this steps:
+##### Program the device ID (Kennungsgeber)
 
 * Press `LOK`-key
 * Press `A.../1...`-key
-* Type the text `KENNUNG:` and press the return-key
+* Type in the text `KENNUNG:` and press the return-key
   * Red LED in `MAG`-key is on
 * Type your ID like `12345 MYSELF D` (max. 18 characters) and press the return-key
 * Press `MAG`-key
@@ -66,7 +66,7 @@ or on Windows:
 
     python3 telex.py -V COM3
 
-Adapt the COM/tty port name based on your PC/RPi system setup.
+Adapt the COM / tty-port name based on your PC/RPi system setup.
 
 ### i-Telex Connection
 
@@ -88,10 +88,11 @@ Follow this steps:
   * If the number is complete and valid a connection is established automatically.
   * If a LED is present in the adapter cable this LED is switched on at an established connection.
 * Type your message...
-* To end a connection press `LOK`-key and wait.
-  * The connection is automatically ended by the FS200 if the device is idle for more than a minute.
+* To end a connection press `LOK`-key and wait 1 second.
+  * The connection is automatically ended by the FS200.
+  * The LED in the `LOK`-key is turned off after a timeout of about 30 seconds.
 
-> Note: There is no ST-button (stop) on the FS200.
+> Note: There is no explicit ST-button (stop) on the FS200.
 
 #### Receive a Call from an other i-Telex device
 

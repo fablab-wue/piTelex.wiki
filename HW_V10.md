@@ -65,7 +65,7 @@ Optional a LED can be connected between DTR and ground to display an established
 
 > Note: A software send/echo back does not print in red! The machine is designed to get back each bit immediately for this feature.
 
-See also [V.10 example](Example_V10)
+See also implementation example [V.10 example](Example_V10)
 
 ### Platforms
 

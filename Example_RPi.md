@@ -1,4 +1,4 @@
-# Example with Raspberry Pi
+# Example with Raspberry Pi for teletypes with FSG
 
 TODO...
 
@@ -38,18 +38,22 @@ Combination with power transistor on heatsink
 
 TXD = Pin 11 (GPIO 17)
 RXD = Pin 13 (GPIO 27)
-CTS = Pin 31 (GPIO 6)
-DTR = Pin 15 (GPIO 22)
+Number Switch = Pin 31 (GPIO 6) connected to RXD
+Relay = Pin 15 (GPIO 22)
 GND = Pin 6 and/or 9, 14, 20, 25, 30, 34, 39
 5V = Pin 2 or 4
 
-> *Note: This are the default pins. Other combinations can be set in `txConfig.json` file.*
+> *Note: This are the default pins. Other combinations can be set in `telex.json` file.*
 
 ### RPi Pinout
 
 <img src="img/RPiPinout.png" width="310px">
 
 > *Note: For pulse dial in I-loop connect pin 13 (RXD) with pin 31 (DIAL_SW) and configure GPIO 6 for 'pin_fsg_ns' in `txConfig.json` file.*
+
+### Interface Connection
+
+<img src="img/piTelexPCB.png" width="500px">
 
 ### Hole System in a Box
 
@@ -60,6 +64,13 @@ With a Raspberry Pi and the self-made-PCB in the middle. A DC/DC (Step-Up) for 6
 <img src="img/RPiOrange2.JPG" width="400px">
 
 **This is all you need to connect a teletype (with FSG) to the i-Telex network over internet.**
+
+### Hole System in a BIG Box
+
+The same interface as above but with a integrated transformer and an ADo8 plug.
+
+<img src="img/RPiOrangeBig1.jpg" width="500px">
+<img src="img/RPiOrangeBig2.jpg" width="500px">
 
 ---
 
@@ -75,6 +86,5 @@ Start the program with arguments `-G` on RPi:
 
 > *Note: Add the argument `-I 2342` to start the i-Telex [client](SW_DevITelexClient) and [server](SW_DevITelexSrv) at port 2342.*
 
-## ???
 
 TODO

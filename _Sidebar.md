@@ -46,9 +46,10 @@
 ### Build Examples
 
 * [TW39 Compact USB](Example_USB) (PC)
-* [TW39 Raspberry Pi](Example_RPi)
+* [TW39 with Raspberry Pi](Example_RPi)
+* [TW39 in a FSG](Example_FSG)
 * [V.10 ](Example_V10) (FS200 / FS220)
-* [ED1000](Example_ED1000)
+* [ED1000 with Sound Card](Example_ED1000)
 
 ##### Additional Information
 

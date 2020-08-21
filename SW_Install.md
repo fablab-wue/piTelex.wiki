@@ -62,6 +62,14 @@
 
       sudo pip3 install pigpio
 
+* If using software module for CH340 Install additional python libs with:
+
+      sudo pip3 install pyserial
+
+* If using software module for ED1000 Install additional python libs with:
+
+      sudo pip3 install numpy scipy pyaudio
+      
 * Download piTelex repository from GITHUB with:
       
       git clone https://github.com/fablab-wue/piTelex.git
