@@ -19,6 +19,7 @@ For more information on single module click on the link in the table.
 | [MCP](SW_DevMCP) | Handling common tasks | all | RC
 | [Screen](SW_DevScreen) | Type and display on screen | PC-W, PC-L | RC
 | [Log](SW_DevLog) | Log to file | all | RC
+| [Terminal](SW_DevTerminal) | TODO | all (USB, RS232) | RC
 | [CH340TTY](SW_DevCH340TTY) | TODO | all (USB) | RC
 | [RPiTTY](SW_DevRPiTTY) | TODO | RPi | RC
 | [ED1000](SW_DevED1000) | TODO | PC-W, PC-L | ALPHA
