@@ -9,17 +9,17 @@
 
 ### Hardware
 
-* [Electronic for Current-Loop](HW_ILoop)
+* [Electronic for __TW39__ Current-Loop](HW_ILoop)
   * [Power for Current-Loop](HW_ILoop_Power)
-* [Electronic for V.10](HW_V10)
-* [Electronic for ED1000](HW_ED1000)
+* [Electronic for __ED1000__](HW_ED1000)
+* [Electronic for __V.10__](HW_V10)
 
 ### Software
 
 * [Installation](SW_Install)
 
 * [Overview](SW)
-* Modules:
+* __Modules:__
   * [MCP](SW_DevMCP)
     Handling common tasks
   * [Screen](SW_DevScreen)
@@ -27,9 +27,9 @@
   * [Log](SW_DevLog)
     Log to file
   * [CH340TTY](SW_DevCH340TTY)
-    USB interface
+    USB serial interface
   * [RPiTTY](SW_DevRPiTTY)
-    RPi interface
+    RPi GPIO interface
   * [ED1000](SW_DevED1000)
     Sound card interface
   * [ITelexClient](SW_DevITelexClient)
@@ -45,11 +45,15 @@
 
 ### Build Examples
 
-* [TW39 Compact USB](Example_USB) (PC)
-* [TW39 with Raspberry Pi](Example_RPi)
-* [TW39 in a FSG](Example_FSG)
-* [V.10 ](Example_V10) (FS200 / FS220)
-* [ED1000 with Sound Card](Example_ED1000)
+* __TW39__ (current loop)
+  * [as Compact USB](Example_USB) (PC)
+  * [with Raspberry Pi GPIO](Example_RPi)
+  * [in a CCU (FSG) with RPi](Example_FSG)
+* __ED1000__ (FSK modulation)
+  * [with USB sound card](Example_ED1000)
+* __V.10__ (TeKaDe FS200)
+  * [with CH340](Example_V10) (Win.PC)
+  * [with Raspberry Pi GPIO](Example_V10RPi)
 
 ##### Additional Information
 
