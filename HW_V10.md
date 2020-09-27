@@ -6,11 +6,6 @@ Nowadays the teletypes are not longer used by the military and sold out on eBay 
 
 For FS200 / FS220 images see https://johanneskok.com/collection_rtty/FS200/examples/gallery-in-page.html
 
-The __FS200__ (or FS220 with V.10-interface-board) can be connected directly to a PC or Raspberry Pi without any FSG. __Only a USB-serial-adapter and some wires are needed__.
-
-<img src="img/V.10.JPG" width="320px">
-
-
 #### V.10 Pin Description
 
 | Name | Pin* | Description |
@@ -25,16 +20,31 @@ The __FS200__ (or FS220 with V.10-interface-board) can be connected directly to 
 
 *) Pins on 25 pin Sub-D male plug.
 
-### V.10 Adapter
+---
+
+## V.10 Interface with USB-RS232 Adapter
+
+> 
+> **Important:**
+>
+> Some adapters are not supported correctly by **Linux**! The CTS detection does not work. The CTS is used to detect the teletype going online (LIN-button). There is no difference in description or device info to the working once.
+>
+> All adapters - also the newest CH340G - can not handle fast incoming characters with teletype setting on **Linux**.
+>
+> **The same adapters works correctly on Windows-PCs.**
+>
+> As long no Linux-guru can provide a solution for this problem, this interface is for **Windows-PCs only**! (see Raspberry Pi solution in next chapter)
+> 
+
+The __FS200__ (or FS220 with V.10-interface-board) can be connected directly to a PC or Raspberry Pi without any FSG. __Only a USB-serial-adapter and some wires are needed__.
+
+<img src="img/V.10.JPG" width="320px">
 
 The V.10 definition is near to V.24 (RS-232) with a voltage limit of -6...6V. Modern USB-adapters use a voltage range of about -5...5V. So the two 'worlds' can be connected without any hardware damage.
 
 Most modern UARTs and serial-adapters do not support 50 baud and/or 5 bits. **BUT!** The USB-to-serial-chip **CH340** does support it!
 
 In online stores you find an adapter cable USB to RS-232 (not TTL) with a 9-pin Sub-D connector with this **CH340** chip - **not FTDI, not Prolific, not CP210x**. The CH340 is the only chip which supports baudrates of 50, 75, 100 and 200 baud.
-
-> **Important:**
-> Some adapters are not supported correctly by Linux! The CTS detection does not work. The CTS is used tu detect the teletype going online (LIN-button). There is no difference in description or device info to the working once. The same adapters work correctly in Windows.
 
 #### Standard Adapter Schematic
 
@@ -67,6 +77,39 @@ Optional a LED can be connected between DTR and ground to display an established
 
 See also implementation example [V.10 example](Example_V10)
 
-### Platforms
+#### Platforms
 
-With this USB adapter cable the teletype can be connected to a Windows-PC, a Linux-PC, a Mac (not tested) or a Raspberry Pi.
+With this USB adapter cable the teletype can be connected to a Windows-PC.
+
+---
+
+## V.10 Interface with Raspberry Pi over GPIO
+
+#### Adapter Schematic with (Hardware) Local Echo
+
+If you want to have a local echo (seeing own typed character) than switch the FS220/FS200 to HDx (half duplex switch) and use the following hack schematics:
+
+<img src="img/RPi_V10.png" width="500px">
+
+Electronic parts:
+ - Driver: 74HCT00
+ - R<sub>Level</sub> (TTL in/out): 2.2 kOhm
+ - R<sub>LED</sub>: 1 kOhm
+- C: 10µF 10V Low ESR or Tantal
+
+It is important to use a 74HCT00 and not a 74HC00 beause of the input levels. The chip must be powered by 5V.
+The 2.2kOhm resistors are used to limit the current in the supressor diodes.
+
+> <<< UNDER CONSTRUCTION >>>
+
+With this change and duplex switch set to HDx the own typed text is printed in red and the text from the PC/RPi is printed in black.
+
+Optional a LED can be connected between M2 and ground to display an established connection.
+
+See also implementation example [V.10-RPi example](Example_V10RPi)
+
+#### Platforms
+
+Raspberry Pi...
+
+> <<< UNDER CONSTRUCTION >>>
