@@ -4,12 +4,18 @@
 
 <img src="img/ED1000SC.JPG" width="400px">
 
-Base is a 10Euro USB-sound-card connected to a PC or a Raspberry Pi (2, 3B, 3B+, 3A, 4).
-The USB-sound-cards are available in different cases and cable variations - all works.
+Base is a 10€ USB-sound-card connected to a Windows-PC, Linux-PC or a Raspberry Pi (3B, 3B+, 3A, 4).
+The USB-sound-cards are available in different cases and cable variations - all works!
 
-<img src="img/ED1000Schematic.png" width="300px">
+##### For 4-pin-plug (TRRS):
 
-Only 5 passive electronic components are needed to connect the USB-sound-card to the teletype.
+<img src="img/ED1000Schematic.png" width="414px">
+
+##### For dual 3-pin-plugs (TRS):
+
+<img src="img/ED1000Schematic3.png" width="473px">
+
+Only 5 passive electronic components are needed to connect the USB-sound-card to a ED1000 teletype.
 
 ### Compact Cable Example
 
