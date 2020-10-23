@@ -16,7 +16,7 @@ All you need is a Raspberry Pi and a TTL-IC as driver.
 
 > __For more electronic details see [Electronic for V.10](HW_V10).__
 
-It is important to use a 74HCT00 and not a 74HC00 beause of the input levels. The chip must be powered by 5V.
+It is important to use a 74**HCT**00 and not a 74**HC**00 beause of the input levels. The chip must be powered by 5V.
 The 2.2kOhm resistors are used to limit the current in the supressor diodes.
 
 > <<< UNDER CONSTRUCTION >>>
@@ -40,11 +40,11 @@ With duplex protocol switch set to __HDx__ and using the adapter with diodes the
 
 * Press `LOK`-key
 * Press `A.../1...`-key
-* Type in the text `KENNUNG:` and press the return-key
+* Type in the text `KENNUNG:`
   * Red LED in `MAG`-key is on
-* Type your ID like `12345 MYSELF D` (max. 18 characters) and press the return-key
+* Press the return-key and type your ID like `12345 MYSELF D` (max. 18 characters) and press the return-key
 * Press `MAG`-key
-  * Red LED in `MAG`-key is off
+  * Red LED in `MAG`-key turns off
   * Status is printed
 
 > For more setting details see the FS200 user manual (German language)
@@ -61,7 +61,7 @@ The settings in the file `telex.json` has to be adapted:
 
 ```JSON
 ...
-   "RPiTTY_FS200": {
+   "RPiTTY": {
       "type": "RPiTTY",
       "enable": true,
       "mode": "V10",
@@ -69,7 +69,7 @@ The settings in the file `telex.json` has to be adapted:
       "pin_rxd": 27,
       "inv_rxd": false,
       "pin_relay": 22,
-      "inv_relay": true,
+      "inv_relay": false,
       "use_observe_line": true,
       "pin_observe_line": 10,
       "inv_observe_line": true,

@@ -54,11 +54,11 @@ With duplex protocol switch set to __HDx__ and using the adapter with diodes the
 
 * Press `LOK`-key
 * Press `A.../1...`-key
-* Type in the text `KENNUNG:` and press the return-key
+* Type in the text `KENNUNG:`
   * Red LED in `MAG`-key is on
-* Type your ID like `12345 MYSELF D` (max. 18 characters) and press the return-key
+* Press the return-key and type your ID like `12345 MYSELF D` (max. 18 characters) and press the return-key
 * Press `MAG`-key
-  * Red LED in `MAG`-key is off
+  * Red LED in `MAG`-key turns off
   * Status is printed
 
 > For more setting details see the FS200 user manual (German language)
