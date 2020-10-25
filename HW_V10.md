@@ -10,12 +10,13 @@ For FS200 / FS220 images see https://johanneskok.com/collection_rtty/FS200/examp
 
 | Name | Pin* | Description |
 | --- | --- | --- |
-| D1 | 2 | Transmit data (teletype out)
-| D2 | 3 | Receive data (teletype in)
-| Betr.b. | 20 | If Telex is powered up, the "Beriebsbereit" (German for "ready for use") is set to +5V.
-| S2 | 4 | If LIN-button (equal to AT-button on FSG) is pressed S2 is set to +5V and line communication is active.
-| M2 | 5 | A rising edge (negative to positive) on M2 make a beep sound. Other dependencies to this pin are not known.
+| D1 | 2 | Transmit data (teletype out). The levels are  -5...-6V for SPACE and +5...6V for MARK.
+| D2 | 3 | Receive data (teletype in). The levels are  -5...0V for SPACE and +5...6V for MARK. Same V.10-card are not working with 0V for SPACE; they need at least -0.05V.
+| Betr.b. | 20 | If Telex is powered up, the "Beriebsbereit" (German for "ready for use") is set from 0V to +5V.
+| S2 | 4 | If LIN-button (equal to AT-button on FSG) is pressed S2 is set form  -5...-6V to +5...6V and line communication is active.
+| M2 | 5 | A rising edge (negative to positive) on M2 make a short beep sound. Other dependencies to this pin are not known. Some of the V.10-cards starts a permanent beep which can only be stopped ba power off.
 | ARQ | 17 | This is used to request a saved message from teletype (not used in this project).
+| ? | 6 | A wire is connected to pin 6 in Sub-D-connector but not connected inside the V.10-card.
 | E... | 7, 9, 11, (12, 13, 14) | Ground
 
 *) Pins on 25 pin Sub-D male plug.
@@ -27,7 +28,7 @@ For FS200 / FS220 images see https://johanneskok.com/collection_rtty/FS200/examp
 > 
 > **Important:**
 >
-> Some adapters are not supported correctly by **Linux**! The CTS detection does not work. The CTS is used to detect the teletype going online (LIN-button). There is no difference in description or device info to the working once.
+> Some adapters are **not** supported correctly by **Linux**! The CTS detection does not work. The CTS is used to detect the teletype going online (LIN-button). There is no difference in description or device info to the working once.
 >
 > All adapters - also the newest CH340G - can not handle fast incoming characters with teletype setting on **Linux**.
 >
@@ -94,17 +95,18 @@ If you want to have a local echo (seeing own typed character) than switch the FS
 Electronic parts:
  - Driver: 74HCT00
  - R<sub>Level</sub> (TTL in/out): 2.2 kOhm
- - R<sub>LED</sub>: 1 kOhm
+ - R<sub>LED</sub>: 470 Ohm
 - C: 10µF 10V Low ESR or Tantal
 
-It is important to use a 74HCT00 and not a 74HC00 beause of the input levels. The chip must be powered by 5V.
-The 2.2kOhm resistors are used to limit the current in the supressor diodes.
+It is important to use a 74**HCT**00 and not a 74**HC**00. The chip must be powered by 5V. The HCT-family has an input threshold compatible with TTL-3.3V-level.
+
+The 2.2kOhm resistors are used to limit the current in the suppressor diodes. The limit is needed from -5...5V to TTL-5V-level as well as from TTL-5V-level to TTL-3.3V-level. Te resistor between D1 and D2 is a Hack to move the D2-level a little bit to negative to support all V.10-FS200-cards.
 
 > <<< UNDER CONSTRUCTION >>>
 
 With this change and duplex switch set to HDx the own typed text is printed in red and the text from the PC/RPi is printed in black.
 
-Optional a LED can be connected between M2 and ground to display an established connection.
+Optional a LED can be connected between relay-output GPIO and ground to display ready-for-dial and an established connection.
 
 See also implementation example [V.10-RPi example](Example_V10RPi)
 

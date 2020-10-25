@@ -8,7 +8,7 @@ The V.10 interface cable is provided with a 25 pin Sub-D male plug.
 
 > <<< UNDER CONSTRUCTION >>>
 
-All you need is a Raspberry Pi and a TTL-IC as driver.
+All you need is a Raspberry Pi, a TTL-IC as driver and a hand full of resistors.
 
 ### Schematics
 
@@ -16,8 +16,9 @@ All you need is a Raspberry Pi and a TTL-IC as driver.
 
 > __For more electronic details see [Electronic for V.10](HW_V10).__
 
-It is important to use a 74**HCT**00 and not a 74**HC**00 beause of the input levels. The chip must be powered by 5V.
-The 2.2kOhm resistors are used to limit the current in the supressor diodes.
+It is important to use a 74**HCT**00 and not a 74**HC**00. The chip must be powered by 5V. The HCT-family has an input threshold compatible with TTL-3.3V-level.
+
+The 2.2kOhm resistors are used to limit the current in the suppressor diodes. The limit is needed from -5...5V to TTL-5V-level as well as from TTL-5V-level to TTL-3.3V-level. Te resistor between D1 and D2 is a Hack to move the D2-level a little bit to negative to support all V.10-FS200-cards.
 
 > <<< UNDER CONSTRUCTION >>>
 
