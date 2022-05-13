@@ -31,7 +31,7 @@ Combination with power transistor on heatsink
 | LTV817 | Any optocoupler with more than 50% (e.g. PC817)
 | 1N400x | Any rectifier diode (e.g. 1N4007)
 | Relay | Small signal print relay 2x UM with 5V (e.g. Finder 30.22.7.005.0010)
-| Potentiometer | 1 or 10 turn with 0.2W. Used for setup the regulated 40mA current loop
+| Potentiometer | 1 or 10 turn with 0.2W. Used to calibrate the regulated 40mA current loop
 | Resistors | Standard 1/8W
 
 ##### Pin Connection for RPi
@@ -43,7 +43,7 @@ Relay = Pin 15 (GPIO 22)
 GND = Pin 6 and/or 9, 14, 20, 25, 30, 34, 39
 5V = Pin 2 or 4
 
-> *Note: This are the default pins. Other combinations can be set in `telex.json` file.*
+> *Note: These are the default pins. Other combinations can be set in `telex.json` file.*
 
 ### RPi Pinout
 
@@ -55,7 +55,7 @@ GND = Pin 6 and/or 9, 14, 20, 25, 30, 34, 39
 
 <img src="img/piTelexPCB.png" width="500px">
 
-### Hole System in a Box
+### Whole System in a Box
 
 <img src="img/RPiOrange.JPG" width="400px">
 
@@ -65,9 +65,9 @@ With a Raspberry Pi and the self-made-PCB in the middle. A DC/DC (Step-Up) for 6
 
 **This is all you need to connect a teletype (with FSG) to the i-Telex network over internet.**
 
-### Hole System in a BIG Box
+### Whole System in a BIG Box
 
-The same interface as above but with a integrated transformer and an ADo8 plug.
+The same interface as above but with an integrated transformer and an ADo8 plug.
 
 <img src="img/RPiOrangeBig1.jpg" width="500px">
 <img src="img/RPiOrangeBig2.jpg" width="500px">
@@ -78,7 +78,7 @@ The same interface as above but with a integrated transformer and an ADo8 plug.
 
 For Installation see [SW_Install](SW_Install)
 
-This electronic is handles by the software module [RPiTTY](SW_DevRPiTTY).
+This electronic is handled by the software module [RPiTTY](SW_DevRPiTTY).
 
 Start the program with arguments `-G` on RPi:
     
