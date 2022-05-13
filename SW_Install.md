@@ -101,7 +101,7 @@
 
      * Make sure byobu is installed: `sudo apt install byobu`
 
-     * Adapt pitelex.service to configure piTelex path (WorkingDirectory=,ExecStart=) and user (User=), if needed
+     * Adapt pitelex.service (from piTelex's subdirectory "systemd") to configure piTelex path (WorkingDirectory=,ExecStart=) and user (User=), if needed
 
      * Install service file: `sudo cp pitelex.service /lib/systemd/system/`
 
