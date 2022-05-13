@@ -10,11 +10,11 @@ TODO
 
 <img src="img/TelexCurrentSimple.png" width="430px">
 
-All teletypes (with current loop interface) are designed for a current of 40mA. The receive unit (magnet coil) has a typical voltage drop of 15V. With the voltage drops in the interface circuits a power supply voltage of about 20V should do - in theory.
+All teletypes (with current loop interface) are designed for a current of 40mA. The receive unit (magnet coil) has a typical voltage drop of 15V. Taking into account the additional voltage drop in the interface circuits, a power supply voltage of about 20V should do - in theory.
 
-**BUT!** The switching speed of a magnet coil depends directly on intermediate circuit voltage - in this case the power supply voltage. On practical experience a intermediate circuit voltage should be at least 2x of the magnet coil voltage.
+**BUT!** The switching speed of a magnet coil depends directly on the intermediate circuit voltage - in this case the power supply voltage. On practical experience the intermediate circuit voltage should be at least twice the magnet coil voltage.
 
-**ADDITIONAL BUT!** Most teletypes are used with a FSG (dialing device). This has also a relay in the current loop with an additional voltage drop. Some relay circuits (especially for "Wahlbereitschaft" = ready for dial) needs a very voltage (60V) to work as expected.
+**ADDITIONAL BUT!** Most teletypes are used with a FSG (dialing device). This has also a relay in the current loop with an additional voltage drop. Some relay circuits (especially for "Wahlbereitschaft" = ready for dial) need a higher voltage (60V) to work as expected.
 
 ### Hands-on tests
 
@@ -47,21 +47,21 @@ Working supply voltages with interfaces above:
 
 ## Power Supply for TW39 Interface WITHOUT using a FSG
 
-##### Extern Supply
+##### External Supply
 
 <img src="img/TelexPower1.png" width="410px">
 
-##### Transformaer based
+##### Transformer based
 
 <img src="img/TelexPower2.png" width="460px">
 
 ## Power Supply for TW39 Interface WITH using a FSG
 
-##### Extern Supply
+##### External Supply
 
 <img src="img/TelexPower3.png" width="410px">
 
-##### Transformaer based
+##### Transformer based
 
 <img src="img/TelexPower4.png" width="460px">
 
