@@ -1,3 +1,6 @@
+This is a (mostly) complete list of configuration parameters for telex.json, grouped by modules. Entries without module spec are global.
+
+
 Module|Parameter|Default|Type or range|Comment
 ------|---------|-------|-------------|-------
 ||||
