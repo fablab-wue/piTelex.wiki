@@ -6,13 +6,13 @@ Legend:
 | :---: | :--- |
 | AT | User presses the button 'AT' (German: 'Anruf-Taste') on the FSG to start a call
 | ST | User presses the button 'ST' (German: 'Schluß-Taste') on the FSG to end a call
-| N*x* | User dialses the number _x_ with the number switch on the FSG
+| N*x* | User dials the number _x_ with the number switch on the FSG
 | &#x2720; | User presses the key '&#x2720;' (WRU, German: 'Wer da?') to retrieve the ID from the other teletype
 | &#x2726; | User presses the button '&#x2726;' on the teletype or on a &#x2720;-request the teletype sends automatically its ID
 | T | User presses any key on the keyboard to type the message
 | _WB_ | If the central office is ready-for-dialing (after pressing button 'AT'), it sends a pulse to signal this state. Here it is shown with symbol 'WB' (German: 'Wahlbereitschaft')
-| _A_ | If the connection to an other teletype is established, the central office switches polarity to signal the FSG to switch on the power of the teletype
-| _Z_ | If the connection to an other teletype stopped, the central office switches polarity back to signal the FSG to switch off the power of the teletype
+| _A_ | When the connection to the remote teletype is established, the central office switches polarity to signal the FSG to switch on the power of the teletype
+| _Z_ | When the connection to the remote teletype stopped, the central office switches polarity back to signal the FSG to switch off the power of the teletype
 
 > Note: In software the symbols _'WB'_, _'A'_ and _'Z'_ are used as escape sequences to trigger the state.
 
