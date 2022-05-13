@@ -110,20 +110,21 @@
      5. Start service now: `sudo systemctl daemon-reload && sudo systemctl start pitelex.service`
 
      6. Test: 
-        `systemctl status pitelex.service` should say `active (running)`.
 
-        `byobu-screen -list` should show the piTelex session as `detached`.
+        1. `systemctl status pitelex.service` should say _active (running)_.
+
+        1. `byobu-screen -list` should show the piTelex session as _detached_.
 
      If everything worked, piTelex is now running transparently in the background.
      Connect to the console at any time using
 
-     `byobu-screen`
+         `byobu-screen`
 
      Detach using F6, piTelex will continue to run.
 
      Start, restart and stop piTelex using systemd service commands:
 
-     `sudo systemctl <cmd> pitelex.service`
+         `sudo systemctl <cmd> pitelex.service`
 
      Inside byobu, piTelex can also be terminated using `CTRL-C`, `CTRL-C`. The byobu
      session will also quit. systemd will restart everything after 10 s.
@@ -132,8 +133,8 @@
      access on start. On Raspberry Pi with Raspbian 10 (buster), this requires
      enabling the following option in raspi-config additionally:
 
-      - 3 Boot Options
-      - B2 Wait for Network at Boot
+      1. 3 Boot Options
+      1. B2 Wait for Network at Boot
 
 
 * If everything works, make a backup of the MicroSD card 
