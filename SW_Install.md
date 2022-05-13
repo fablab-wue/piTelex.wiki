@@ -9,11 +9,11 @@
 
 * Boot the RPi (can take more than a minute at first time)
 
-* For next steps you need command line on the RPi. Either direct with a monitor or establish a connection between the RPi and your PC with SSH. This can be done by different ways:
+* For the next steps you need access to the command line on the RPi. This can be done in different ways:
 
   1. Use HDMI-monitor and USB-keyboard
 
-  1. Usa a USB to Ethernet adapter:
+  1. Use a USB to Ethernet adapter:
      * Use tools like nmap to find the IP address of the RPi in your local network.
      * Use SSH to connect to this IP
        > Note: On Windows system use program Putty
@@ -175,7 +175,7 @@
 
       python telex.py <args>
 
-> Note: Dependent on your python environment/setup you have to use the programs `python3` nad `pip3` instead.
+> Note: Depending on your python environment/setup you have to use the programs `python3` and `pip3` instead.
 
 TODO
 
