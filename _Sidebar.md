@@ -43,6 +43,7 @@
   * [Eliza](SW_DevEliza)
     Fun Therapist
 
+* [Summary of Config Params](SW_ConfigParams)
 ### Build Examples
 
 * __TW39__ (current loop)
