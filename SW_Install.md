@@ -99,21 +99,21 @@
 
   1. On systems running systemd (tested on Raspbian buster):
 
-     1. Make sure byobu is installed: `sudo apt install byobu`
+     * Make sure byobu is installed: `sudo apt install byobu`
 
-     2. Adapt pitelex.service to configure piTelex path (WorkingDirectory=,ExecStart=) and user (User=), if needed
+     * Adapt pitelex.service to configure piTelex path (WorkingDirectory=,ExecStart=) and user (User=), if needed
 
-     3. Install service file: `sudo cp pitelex.service /lib/systemd/system/`
+     * Install service file: `sudo cp pitelex.service /lib/systemd/system/`
 
-     4. Configure pitelex to be started on boot: `sudo systemctl enable pitelex.service`
+     * Configure pitelex to be started on boot: `sudo systemctl enable pitelex.service`
 
-     5. Start service now: `sudo systemctl daemon-reload && sudo systemctl start pitelex.service`
+     * Start service now: `sudo systemctl daemon-reload && sudo systemctl start pitelex.service`
 
-     6. Test: 
+     * Test: 
 
-        1. `systemctl status pitelex.service` should say _active (running)_.
+        * `systemctl status pitelex.service` should say _active (running)_.
 
-        1. `byobu-screen -list` should show the piTelex session as _detached_.
+        * `byobu-screen -list` should show the piTelex session as _detached_.
 
      If everything worked, piTelex is now running transparently in the background.
      Connect to the console at any time using
@@ -133,8 +133,8 @@
      access on start. On Raspberry Pi with Raspbian 10 (buster), this requires
      enabling the following option in raspi-config additionally:
 
-      1. 3 Boot Options
-      1. B2 Wait for Network at Boot
+      * 3 Boot Options
+      * B2 Wait for Network at Boot
 
 
 * If everything works, make a backup of the MicroSD card 
