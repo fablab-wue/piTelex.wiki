@@ -36,7 +36,7 @@ TW39: The user can dial the destination number with the number switch on the FSG
 
 <img src="img/TW39Call2TWM.png" width="244px">
 
-TWM: The power of the teletype is switched on. The user can dial the destination number with the number-keys on the keyboard. The digits are coded in [Baudot-Murray-Code](P_BMC). On same teletypes the key 'Zi' have to be pressed first.
+TWM: The power of the teletype is switched on. The user can dial the destination number with the numeric keys on the keyboard. The digits are coded in [Baudot-Murray-Code](P_BMC). Some teletypes require the key 'Zi' to be pressed first.
 
 The user dials digit by digit. If the number is complete and valid the central office establishs a connection.
 
@@ -44,17 +44,17 @@ The user dials digit by digit. If the number is complete and valid the central o
 
 <img src="img/TW39Call3.png" width="244px">
 
-If the connection fails (wring number or other teletype is busy), the central office switches polarity to turn on the power of the teletype and after a second switches back for ending the call.
+If the connection fails (wrong number or remote teletype is busy), the central office switches polarity to turn on the power of the teletype and after a second switches back for ending the call.
 
 <img src="img/TW39Call4.png" width="244px">
 
-On success, the central office switches polarity to turn on the power of the teletype. While the hole following connection the current is negative.
+On success, the central office switches polarity to turn on the power of the teletype. During the whole following connection the current is negative.
 
 ### Transmitting Content
 
 <img src="img/TW39Call5.png" width="554px">
 
-The user can now start typing the message. The characters are send as they are typed at a maximum speed of 6.6 characters per second (400 per minute).
+The user can now start typing the message. The characters are sent as they are typed, at a maximum speed of 6.6 characters per second (400 per minute).
 
 <img src="img/TW39Call6.png" width="554px">
 
@@ -68,13 +68,13 @@ If using a punch tape for sending (or typing fast enough) the characters are tra
 
 <img src="img/TW39Call7.png" width="244px">
 
-If the user want to end a call he presses the button 'ST' on the FSG. The FSG reduce the current and switch off the WB-bulb. The central office reacts with a switch polarity again. On that the FSG switches off the power of the teletype. The system is now back in 'idle mode'.
+To end a call, the user presses the button 'ST' on the FSG. The FSG reduces the current and switches off the 'WB'-bulb. The central office reacts by switching back the polarity again. On that the FSG switches off the power of the teletype. The system is now back in 'idle mode'.
 
 ### Ending by Central Office
 
 <img src="img/TW39Call8.png" width="244px">
 
-If the central office wants to end the call it switches  polarity again. The FSG reduce the current and switch off the WB-bulb and switches off the power of the teletype. The system is now back in 'idle mode'
+If the central office wants to end the call it switches polarity again. The FSG reduces the current and switches off the 'WB'-bulb and the power of the teletype. The system is now back in 'idle mode'
 
 ---
 
@@ -84,7 +84,7 @@ If the central office wants to end the call it switches  polarity again. The FSG
 
 The central office signals an incoming call with switching of polarity. The FSG switches on all bulbs and the power of the teletype.
 
-Some (modern) central offices send automatically a date and time string and request the ID with '&#x2720;'.
+Some (modern) central offices send automatically a date and time string and request the ID of the teletype by sending '&#x2720;'.
 
 The user can end the call by pressing the button 'ST' at any time.
 
@@ -96,7 +96,7 @@ The user can end the call by pressing the button 'ST' at any time.
 
 <img src="img/TW39WRU.png" width="554px">
 
-On an established connection every side can send the '&#x2720;' character and the other machine responds automatically with its ID in text form. The ID is coded in [Baudot-Murray-Code](P_BMC).
+On an established connection, every side can send the '&#x2720;' character and the remote machine responds automatically with its ID in text form. The ID is coded in [Baudot-Murray-Code](P_BMC).
 
 The user can press the button '&#x2726;' to send the ID of his own machine.
 
