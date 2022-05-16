@@ -97,7 +97,7 @@
      * Add at end `@reboot /home/pi/piTelex/telex.py -G`
        > Note: See args chapter below for more args
 
-  1. On systems running systemd (tested on Raspbian buster):
+  1. Using byobu on systems running systemd (tested on Raspbian buster):
 
      * Make sure byobu is installed: `sudo apt install byobu`
 
@@ -107,7 +107,7 @@
 
      * Configure pitelex to be started on boot: `sudo systemctl enable pitelex.service`
 
-     * Start service now: `sudo systemctl daemon-reload && sudo systemctl start pitelex.service`
+     * Start pitelex service now: `sudo systemctl daemon-reload && sudo systemctl start pitelex.service`
 
      * Test: 
 
@@ -124,7 +124,7 @@
 
      Start, restart and stop piTelex using systemd service commands:
 
-         `sudo systemctl <cmd> pitelex.service`
+         `sudo systemctl [start|stop|restart|status] pitelex.service`
 
      Inside byobu, piTelex can also be terminated using `CTRL-C`, `CTRL-C`. The byobu
      session will also quit. systemd will restart everything after 10 s.
@@ -183,7 +183,7 @@
      * Add at end `@reboot /home/pi/piTelex/telex.py <args>`
        > Note: See args chapter below for more args
   
-  1. On systems running systemd: see above 
+  1. Using byobu on systems running systemd: see above 
 ---
 
 ## PC-Windows
