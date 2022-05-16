@@ -134,7 +134,7 @@
      enabling the following option in raspi-config additionally:
 
       * 3 Boot Options
-      * B2 Wait for Network at Boot
+          * B2 Wait for Network at Boot
 
 
 * If everything works, make a backup of the MicroSD card 
