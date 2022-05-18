@@ -53,14 +53,14 @@
       sudo apt-get install pigpio
       sudo apt-get install git
 
-* Start pigpio deamon with:
+* Start pigpio daemon with:
 
       sudo systemctl start pigpiod
       sudo systemctl enable pigpiod
 
 * Install additional python libs with:
 
-      sudo pip3 install pigpio
+      sudo pip3 install commentjson
 
 * If using software module for CH340 Install additional python libs with:
 
@@ -146,6 +146,7 @@
 * Install dependencies:
 
       sudo apt-get install python3 python3-pip git
+      sudo pip3 install commentjson
 
   * If using USB-Serial-Adapter (TW39, TWM and V.10) additional install:
 
@@ -157,7 +158,7 @@
 
 * Install telex program:
 
-      sudo git clone https://github.com/fablab-wue/piTelex
+      git clone https://github.com/fablab-wue/piTelex
 
 * Make python file executable with:
 
@@ -198,11 +199,13 @@
 
 * Install python dependencies:
 
-  * If using USB-Serial-Adapter (TW39, TWM and V.10) additional install:
+            pip install commentjson
+
+  * If using USB-Serial-Adapter (TW39, TWM and V.10) additionally install:
 
             pip install pyserial
 
-  * If using USB-Sound-Card (ED1000) additional install:
+  * If using USB-Sound-Card (ED1000) additionally install:
 
             pip install pyaudio numpy scipy
 
