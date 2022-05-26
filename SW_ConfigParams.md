@@ -4,13 +4,13 @@ This is a (mostly) complete list of configuration parameters for telex.json, gro
 Module|Parameter|Default|Type or range|Comment
 ------|---------|-------|-------------|-------
 ||||
--|wru\_id|[none]|string|Software-WRU-ID
--|debug|3|1 .... 5|Debug level (will be deprecated soon)
--|wru\_replace\_always|false|false / true|if true, always replace HW-WRU by $wru\_id
--|continue\_with\_no\_printer|true|false / true|if true, ignore missing / faulty printer device; if false, abort connections if teleprinter fails to start up
--|dial\_timeout|2.0|'+‘ / float (0.0...55.0)|idle time after last dialled digit to start dial process; if  ‚+‘, „plus-dialling“ selected, if ‚0‘, instant dialling is used (see documentation in txDevMCP.md)
--|wru\_fallback|||deprecated (replaced by wru\_replace\_always)
--|devices|{}|dict|Dictionary of device-node-IDs (modules)
+(Global)|wru\_id|[none]|string|Software-WRU-ID
+(Global)|debug|3|1 .... 5|Debug level (will be deprecated soon)
+(Global)|wru\_replace\_always|false|false / true|if true, always replace HW-WRU by $wru\_id
+(Global)|continue\_with\_no\_printer|true|false / true|if true, ignore missing / faulty printer device; if false, abort connections if teleprinter fails to start up
+(Global)|dial\_timeout|2.0|'+‘ / float (0.0...55.0)|idle time after last dialled digit to start dial process; if  ‚+‘, „plus-dialling“ selected, if ‚0‘, instant dialling is used (see documentation in txDevMCP.md)
+(Global)|wru\_fallback|||deprecated (replaced by wru\_replace\_always)
+(Global)|devices|{}|dict|Dictionary of device-node-IDs (modules)
 ||||
 Archive|path|"archive"|string|path to archive directory
 ||||
@@ -116,6 +116,17 @@ Terminal|bytesize|8|number|# of Databits
 Terminal|stopbits|1|1, 1.5, 2|# of stopbits
 Terminal|parity|"NONE"|"NONE" / "ODD" / "EVEN"|parity bit
 Terminal|loc\_echo|true|false / true|if true, echo back all characters
+Terminal|dsrdtr|false|false / true| if true, use DSR/DTR handshake
+Terminal|rtscts|false|false / true| if true, use RTS/CTS handshake
+Terminal|xonxoff|false|false / true| if true, use XON/XOFF handshake
+Terminal|RS485|false|false / true| if true, use RS485 protocol
+Terminal|send_only|false|false / true| if true, receiving is inhibited
+Terminal|auto_CRLF|0|0..N| if >0, insert CR/LF after N characters
+Terminal|replace_char|{}|dict|Translation table for special characters, structure see  "ShellCmd"|
+Terminal|replace_esc|{}|char|Sequence to use as ESC character|
+Terminal|show\_BuZi|true|false / true|If true, show special characters for Bu / Zi on terminal
+Terminal|show\_ctrl|true|false / true|if true, show control sequences on terminal
+Terminal|show\_info|false|false / true|if true, show additional info on terminal
 ||||
 Twitter|consumer\_key|||?
 Twitter|consumer\_secret|||?
