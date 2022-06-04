@@ -37,7 +37,7 @@
   * [ITelexSrv](SW_DevITelexSrv)
     i-Telex dial in
   * [News](SW_DevNews)
-    News crowler
+    News crawler
   * [IRC](SW_DevIRC)
     IRC client
   * [Eliza](SW_DevEliza)
