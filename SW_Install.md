@@ -75,6 +75,7 @@
       git clone https://github.com/fablab-wue/piTelex.git
 
   > If you plan not to use the master branch, select your favourite branch with
+
   > `git clone -b <name_of_the_branch> https://github.com/fablab-wue/piTelex.git`
 
 * Make python file executable with:
