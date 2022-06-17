@@ -111,20 +111,20 @@
   * Stop with Ctrl-C
 
 ### Set up automatic start of telex service at boot:
-If everything is working fine up to here, you might want to start pietelx.service automagically at boot time
+If everything is working fine up to here, you might want to start pitelex.service automagically at boot time. 
 This can be done in different ways:
-  1. Start with rc.local:
+  1. **rc.local**:
      * Edit rc.local with `sudo nano /etc/rc.local`
      * Before `exit 0` at end add `sudo /home/pi/piTelex/telex.py &`
 
-  1. Start with crontab:
+  1. **crontab**:
      * Edit system crontab file with `sudo crontab -e`
      * Add at end `@reboot /home/pi/piTelex/telex.py -G`
        > Note: See args chapter below for more args
 
-  1. Using byobu on systems running systemd (tested on Raspbian buster):
+  1. **byobu** on systems running systemd (tested on Raspbian buster):
 
-     * Make sure byobu is installed: `sudo apt install byobu`
+     * Make sure byobu and screen are installed: `sudo apt install screen byobu`
 
      * Adapt pitelex.service (from piTelex's subdirectory "systemd") to configure piTelex path (WorkingDirectory=,ExecStart=) and user (User=), if needed
 
