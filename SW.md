@@ -13,6 +13,7 @@ The software is built up from modules which serve different tasks. Besides the c
     * [RPiTTY](SW_DevRPiTTY) to connect a TTY using TW39 or V.10 protocol via Raspberry Pi and GPIO lines
     * [ED1000](SW_DevED1000) to connect a TTY using ED1000 protocol
     * [terminal](SW_DevTerminal) to connect POS devices
+
 Each piTelex installation must enable one of these modules in order to communicate with the TTY.
 
 * The second group establishes connections to "the outside world":
@@ -30,6 +31,7 @@ For an i-Telex station, at least `Screen`, `ITelexSrv`, `ITelexClient` are neede
 * Besides the above modules, there are some miscellaneous utility modules:
     * [Log](SW_DevLog) provides logging to a file
     * [Archive](SW_DevArchive) to archive all incoming and outgoing messages in a separate subdirectory
+
 -- TODO
 
 <!--
