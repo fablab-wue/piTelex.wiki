@@ -1,8 +1,7 @@
 # Software Installation
 
-
-
 ## Raspberry Pi Zero (RPi)
+### Setting up the OS
 * Recommended: 
   * Download RASPBIAN image using the download tool `raspberrypi imager`from `raspberry.pi.com/software`; you can configure several options at download time:
      * select the type of image (pi os lite version is sufficient)
@@ -10,6 +9,7 @@
      * activate the ssh server
      * configure WiFi (SSID and credentials)
      * configure timezone, locale
+
 so that after the first boot of your new system you are able to log in to your raspberry immediately via SSH and configure the remaining options below using `sudo raspi-config`
 
      * Use 'sudo raspi-config' to set the following options:
@@ -55,7 +55,8 @@ so that after the first boot of your new system you are able to log in to your r
       * Set Localization in menu `Localization Options` -> `Change Locale`
       * Set Timezone in menu `Localization Options` -> `Timezone`
 
-* Update your RPi system with:
+### Installing required software
+* First, update your RPi system with:
 
       sudo apt-get update
       sudo apt-get upgrade
@@ -104,7 +105,9 @@ so that after the first boot of your new system you are able to log in to your r
     > Note: See args chapter below for more args
   * Stop with Ctrl-C
 
-* Prepare system to start clock program at startup. This can be done in different ways:
+### Set up automatic start of telex service at boot:
+
+* This can be done in different ways:
   1. Start with rc.local:
      * Edit rc.local with `sudo nano /etc/rc.local`
      * Before `exit 0` at end add `sudo /home/pi/piTelex/telex.py &`
@@ -132,7 +135,7 @@ so that after the first boot of your new system you are able to log in to your r
 
         * `byobu-screen -list` should show the piTelex session as _detached_.
 
-     If everything worked, piTelex is now running transparently in the background.
+     If everything is fine up to now, piTelex is now running transparently in the background.
      Connect to the console at any time using
 
          `byobu-screen`
