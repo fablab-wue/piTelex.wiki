@@ -1,6 +1,8 @@
 # Software Installation
 
-## Raspberry Pi Zero (RPi)
+## Raspberry Pi
+> Note: To control a teletype running TW39 or V.10 protocol, a Raspberry Pi Zero W is more than sufficient. If you plan to use the ED1000 protocol, you should better look for a Pi 3b+ or Pi 4, because the needed FFT computation would be too much for a Pi Zero.
+
 ### Setting up the OS
 * **Recommended:** 
   * Download RASPBIAN image using the download tool `raspberrypi imager` from https://raspberry.pi.com/software;
