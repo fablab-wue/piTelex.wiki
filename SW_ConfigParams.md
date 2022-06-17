@@ -4,8 +4,8 @@ This is a (mostly) complete list of configuration parameters for telex.json, gro
 Module|Parameter|Default|Type or range|Comment
 ------|---------|-------|-------------|-------
 ||||
-(Global)|wru\_id|[none]|string|Software-WRU-ID
 (Global)|debug|3|1 .... 5|Debug level (will be deprecated soon)
+(Global)|wru\_id|[none]|string|Software-WRU-ID
 (Global)|wru\_replace\_always|false|false / true|if true, always replace Hardware-WRU by Software-WRU
 (Global)|continue\_with\_no\_printer|true|false / true|if true, ignore missing / faulty printer device; if false, abort connections if teleprinter fails to start up
 (Global)|dial\_timeout|2.0|'+‘ / float (0.0...55.0)|idle time after last dialled digit to start dial process; if  ‚+‘, „plus-dialling“ selected, if ‚0‘, instant dialling is used (see documentation in txDevMCP.md)
