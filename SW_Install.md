@@ -3,7 +3,8 @@
 ## Raspberry Pi Zero (RPi)
 ### Setting up the OS
 * Recommended: 
-  * Download RASPBIAN image using the download tool `raspberrypi imager`from `raspberry.pi.com/software`; you can configure several options at download time:
+  * Download RASPBIAN image using the download tool `raspberrypi imager`from `raspberry.pi.com/software`;
+    here you can configure several needed options at download time:
      * select the type of image (pi os lite version is sufficient)
      * set hostname, username, password
      * activate the ssh server
@@ -12,9 +13,9 @@
 
   * Boot the RPi
 
-  * Log in to your raspberry via SSH (username/password as configured at download time)
-
-  * Use 'sudo raspi-config' to set the following options:
+  * Log in to your RPi via SSH (username/password as configured at download time)
+    > Note: On Windows system use program Putty
+  * Use 'sudo raspi-config' to set the following remaining options:
      * **Disable** SPI in menu `Interfacing Options` -> `SPI`
      * (optional) Enable I2C if needed in menu `Interfacing Options` -> `I2C`
      * (optional) Enable 1-Wire if needed in menu `Interfacing Options` -> `1-Wire`
@@ -58,35 +59,35 @@
       * Set Timezone in menu `Localization Options` -> `Timezone`
 
 ### Installing required software
-* First, update your RPi system with:
+* First, update your RPi system:
 
       sudo apt-get update
       sudo apt-get upgrade
 
-* Install additional programs and libs with:
+* Install additional programs and libs:
 
       sudo apt-get install python3 python3-pip
       sudo apt-get install pigpio
       sudo apt-get install git
 
-* Start pigpio daemon with:
+* Start pigpio daemon:
 
       sudo systemctl start pigpiod
       sudo systemctl enable pigpiod
 
-* Install additional python libs with:
+* Install additional python libs:
 
       sudo pip3 install commentjson
 
-* If using software module for CH340 Install additional python libs with:
+* If using the software module for CH340, install additional python libs:
 
       sudo pip3 install pyserial
 
-* If using software module for ED1000 Install additional python libs with:
+* If using the software module for ED1000, install additional python libs:
 
       sudo pip3 install numpy scipy pyaudio
       
-* Download piTelex repository from GITHUB with:
+* Download piTelex repository from GITHUB:
       
       git clone https://github.com/fablab-wue/piTelex.git
 
@@ -94,7 +95,7 @@
 
   > `git clone -b <name_of_the_branch> https://github.com/fablab-wue/piTelex.git`
 
-* Make python file executable with:
+* Make python file executable:
       
       sudo chmod +x /home/pi/piTelex/telex.py
 
@@ -108,8 +109,8 @@
   * Stop with Ctrl-C
 
 ### Set up automatic start of telex service at boot:
-
-* This can be done in different ways:
+If everything is working fine up to here, you might want to start pietelx.service automagically at boot time
+This can be done in different ways:
   1. Start with rc.local:
      * Edit rc.local with `sudo nano /etc/rc.local`
      * Before `exit 0` at end add `sudo /home/pi/piTelex/telex.py &`
@@ -159,7 +160,7 @@
           * B2 Wait for Network at Boot
 
 
-* If everything works, make a backup of the MicroSD card 
+If everything works, make a backup of the MicroSD card 
 
 ---
 
