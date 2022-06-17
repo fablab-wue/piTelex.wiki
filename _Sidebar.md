@@ -16,10 +16,7 @@
 
 ### Software
 
-
-
-* [Overview](SW)
-<!--
+* [Overview](SW)<!--
 * __Modules:__
   * [MCP](SW_DevMCP)
     Handling common tasks
