@@ -16,7 +16,7 @@
 
 ### Software
 
-* [Installation](SW_Install)
+
 
 * [Overview](SW)
 * __Modules:__
@@ -42,6 +42,8 @@
     IRC client
   * [Eliza](SW_DevEliza)
     Fun Therapist
+
+* [Installation](SW_Install)
 
 * [Summary of Config Params](SW_ConfigParams)
 ### Build Examples
