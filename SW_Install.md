@@ -2,8 +2,8 @@
 
 ## Raspberry Pi Zero (RPi)
 ### Setting up the OS
-* Recommended: 
-  * Download RASPBIAN image using the download tool `raspberrypi imager`from `raspberry.pi.com/software`;
+* **Recommended:** 
+  * Download RASPBIAN image using the download tool `raspberrypi imager` from https://raspberry.pi.com/software;
     here you can configure several needed options at download time:
      * select the type of image (pi os lite version is sufficient)
      * set hostname, username, password
@@ -21,7 +21,7 @@
      * (optional) Enable 1-Wire if needed in menu `Interfacing Options` -> `1-Wire`
 
 
-* alternatively (step by step)
+* **alternatively (step by step)**
 
     * Download RASPBIAN image and flash to MicroSD card (min. 8GB)
       * See: https://www.raspberrypi.org/downloads/
