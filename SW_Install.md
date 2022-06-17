@@ -17,7 +17,7 @@
 
   * Log in to your RPi via SSH (username/password as configured at download time)
     > Note: On Windows system use program Putty
-  * Use 'sudo raspi-config' to set the following remaining options:
+  * Use `sudo raspi-config` to set the following remaining options:
      * **Disable** SPI in menu `Interfacing Options` -> `SPI`
      * (optional) Enable I2C if needed in menu `Interfacing Options` -> `I2C`
      * (optional) Enable 1-Wire if needed in menu `Interfacing Options` -> `1-Wire`
