@@ -10,12 +10,14 @@
      * configure WiFi (SSID and credentials)
      * configure timezone, locale
 
-so that after the first boot of your new system you are able to log in to your raspberry immediately via SSH and configure the remaining options below using `sudo raspi-config`
+  * Boot the RPi
 
-     * Use 'sudo raspi-config' to set the following options:
-        * **Disable** SPI in menu `Interfacing Options` -> `SPI`
-        * (optional) Enable I2C if needed in menu `Interfacing Options` -> `I2C`
-        * (optional) Enable 1-Wire if needed in menu `Interfacing Options` -> `1-Wire`
+  * Log in to your raspberry via SSH (username/password as configured at download time)
+
+  * Use 'sudo raspi-config' to set the following options:
+     * **Disable** SPI in menu `Interfacing Options` -> `SPI`
+     * (optional) Enable I2C if needed in menu `Interfacing Options` -> `I2C`
+     * (optional) Enable 1-Wire if needed in menu `Interfacing Options` -> `1-Wire`
 
 
 * alternatively (step by step)
