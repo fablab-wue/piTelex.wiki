@@ -62,13 +62,13 @@ RPiCtrl|pin\_button\_AT|0|number|GPIO# of button AT (optional) Button connects t
 RPiCtrl|pin\_button\_ST|0|number|GPIO# of button ST (optional) Button connects to GND
 RPiCtrl|pin\_button\_LT|0|number|GPIO# of button LT (optional) Button connects to GND
 RPiCtrl|pin\_button\_U1|0|number|GPIO# of button user1 (optional) Button connects to GND
-RPiCtrl|text\_button\_U1|"RY"|string|cmd associated with button user1
+RPiCtrl|text\_button\_U1|"RY"|string|text to print if button user1 is pressed
 RPiCtrl|pin\_button\_U2|0|number|GPIO# of button user2 (optional) Button connects to GND
-RPiCtrl|text\_button\_U2|"RYRY ... RY"|string|Cmd associated with button user2
+RPiCtrl|text\_button\_U2|"RYRY ... RY"|string|Text associated with button user2
 RPiCtrl|pin\_button\_U3|0|number|GPIO# of button user3 (optional) Button connects to GND
-RPiCtrl|text\_button\_U3|"#" |string|Cmd associated with button user3
+RPiCtrl|text\_button\_U3|"#" |string|Text associated with button user3
 RPiCtrl|pin\_button\_U4|0|number|GPIO# of button user4 (optional) Button connects to GND
-RPiCtrl|text\_button\_U4|"@"|string|Cmd associated with button user4
+RPiCtrl|text\_button\_U4|"@"|string|Text associated with button user4
 RPiCtrl|pin\_LED\_A|0|number|GPIO# of LED indicating state „A“ ; LED connects to GND (1kOhm in series!)
 RPiCtrl|pin\_LED\_WB|0|number|GPIO# of LED indicating state „WB“ ; LED connects to GND  
 RPiCtrl|pin\_LED\_WB\_A|0|number|GPIO# of LED indicating state „WB\_A“  ; LED connects to GND (1kOhm in series!)
