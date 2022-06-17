@@ -5,7 +5,7 @@
 
 ### Setting up the OS
 * **Recommended:** 
-  * Download RASPBIAN image using the download tool `raspberrypi imager` from https://raspberry.pi.com/software;
+  * Download and flash RASPBIAN image to a MicroSD-Card (min. 8GB) using the download tool `raspberrypi imager` from https://raspberry.pi.com/software;
     here you can configure several needed options at download time:
      * select the type of image (pi os lite version is sufficient)
      * set hostname, username, password
@@ -13,7 +13,7 @@
      * configure WiFi (SSID and credentials)
      * configure timezone, locale
 
-  * Boot the RPi
+  * Boot the RPi from this freshly flashed µSD-Card
 
   * Log in to your RPi via SSH (username/password as configured at download time)
     > Note: On Windows system use program Putty
