@@ -7,9 +7,9 @@ Module|Parameter|Default|Type or range|Comment
 (Global)|debug|3|1 .... 5|Debug level (will be deprecated soon)
 (Global)|wru\_id|[none]|string|Software-WRU-ID
 (Global)|wru\_replace\_always|false|false / true|if true, always replace Hardware-WRU by Software-WRU
+(Global)|wru\_fallback|||deprecated (replaced by wru\_replace\_always)
 (Global)|continue\_with\_no\_printer|true|false / true|if true, ignore missing / faulty printer device; if false, abort connections if teleprinter fails to start up
 (Global)|dial\_timeout|2.0|'+‘ / float (0.0...55.0)|idle time after last dialled digit to start dial process; if  ‚+‘, „plus-dialling“ selected, if ‚0‘, instant dialling is used (see documentation in txDevMCP.md)
-(Global)|wru\_fallback|||deprecated (replaced by wru\_replace\_always)
 (Global)|devices|{}|dict|Dictionary of device-node-IDs (modules)
 ||||
 Archive|path|"archive"|string|path to archive directory
