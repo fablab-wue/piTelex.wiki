@@ -17,9 +17,9 @@ The software is built up from modules which serve different tasks. Besides the c
 Each piTelex installation must enable one of these modules in order to communicate with the TTY.
 
 * The second group establishes connections to "the outside world":
-    * [Screen](SW_DevScreen) | Bidirectional typing and control of the TTY from a computer's terminal screen 
-    * [ITelexClient](SW_DevITelexClient) | Client for i-Telex protocol (needed for outgoing i-Telex connections)
-    * [ITelexSrv](SW_DevITelexSrv) | Server for i-Telex and Telnet protocol (for incoming i-Telex connections
+    * [Screen](SW_DevScreen) Allows bidirectional typing and control of the TTY from a computer's terminal screen 
+    * [ITelexClient](SW_DevITelexClient): Client for i-Telex protocol (needed for outgoing i-Telex connections)
+    * [ITelexSrv](SW_DevITelexSrv): Server for i-Telex and Telnet protocol (for incoming i-Telex connections)
     * [News](SW_DevNews) to connect to RSS servers and print selected RSS-feeds
     * [IRC](SW_DevIRC) to connect to IRC servers
     * [Twitter](SW_DevTwitter) to handle twitter channels
