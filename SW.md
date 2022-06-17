@@ -5,9 +5,10 @@ piTelex software is completely written in Python and should therefore run on sev
 
 <img src="img/SW_Modules.png" width="1330px">
 
-The software is built up from modules which serve different tasks. Besides the central management module [MCP](SW_DevMCP) which contains the state machine and coordinates the other selected modules, the are three groups of modules:
+## Modules
+The software is built up from modules which serve different tasks. Besides the central management module [MCP](SW_DevMCP) which contains the state machine and coordinates the other selected modules, there are three groups of modules:
 
-* The first group is needed to connect to the physical typewriter via it's individual tramnsmission protocol. These are:
+* The first group is needed to connect to the physical typewriter via it's individual transmission protocol. These are:
     * [CH340TTY](SW_DevCH340TTY) to connect a TTY using TW39 protocol via USB-Adapter with CH340 chip  
     * [RPiTTY](SW_DevRPiTTY) to connect a TTY using TW39 or V.10 protocol via Raspberry Pi and GPIO lines
     * [ED1000](SW_DevED1000) to connect a TTY using ED1000 protocol
