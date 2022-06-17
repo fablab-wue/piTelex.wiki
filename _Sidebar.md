@@ -46,10 +46,9 @@
 -->
 
 * [Installation](SW_Install)
-
 * [Configuration](SW_Config)
-
 * [Summary of Config Params](SW_ConfigParams)
+
 ### Build Examples
 
 * __TW39__ (current loop)
