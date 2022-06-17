@@ -16,7 +16,8 @@
 
 ### Software
 
-* [Overview](SW)<!--
+* [Overview](SW)
+<!--
 * __Modules:__
   * [MCP](SW_DevMCP)
     Handling common tasks
@@ -39,8 +40,7 @@
   * [IRC](SW_DevIRC)
     IRC client
   * [Eliza](SW_DevEliza)
-    Fun Therapist
--->
+    Fun Therapist -->
 * [Installation](SW_Install)
 * [Configuration](SW_Config)
 * [Summary of Config Params](SW_ConfigParams)
