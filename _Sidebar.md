@@ -44,7 +44,6 @@
   * [Eliza](SW_DevEliza)
     Fun Therapist
 -->
-
 * [Installation](SW_Install)
 * [Configuration](SW_Config)
 * [Summary of Config Params](SW_ConfigParams)
