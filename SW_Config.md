@@ -64,7 +64,7 @@ With the arguments above only a subset of program and module properties can be s
 
 Use args to choose the base type of interface and gateway with default properties. With adding the arg `-s` all (default) properties are written to file `telex.json`.
 
-With entries in this file the args are not longer needed. At next time start the program `telex.py` without any args - unless you want to temporarily add/overwrite a feature. Final configuration should be saved in `telex.json`or whatever name you prefer for the config-file.
+With entries in this file the args are not longer needed. At next time start the program `telex.py` without any args - unless you want to temporarily add/override a feature. Final configuration should be saved in `telex.json`or whatever name you prefer for the config-file.
 
 The properties in file `telex.json` can be changed with any text editor of your choice.
 
