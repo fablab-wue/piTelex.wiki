@@ -2,13 +2,6 @@
 
 ### [PiTelex Wiki Start Page](Home)
 
-### Protocol / Coding
-
-* [Baudot-Murray-Code](P_BMC)
-* [TW39 / TWM Transmission](P_TW39)
-* [ED1000 Transmission](P_ED1000)
-  * [Frequency Shift Keying](P_ED1000_FSK)
-
 ### Hardware
 
 * [Electronic for __TW39__ Current-Loop](HW_ILoop)
@@ -62,3 +55,7 @@
 ##### Additional Information
 
 * [Pinouts](A)
+* [Baudot-Murray-Code](P_BMC)
+* [TW39 / TWM Transmission](P_TW39)
+* [ED1000 Transmission](P_ED1000)
+  * [Frequency Shift Keying](P_ED1000_FSK)
