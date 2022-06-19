@@ -32,7 +32,7 @@ For an i-Telex station, usually at least `Screen`, `ITelexSrv`, `ITelexClient` a
     * [Log](SW_DevLog) provides logging to a file
     * [Archive](SW_DevArchive) to archive all incoming and outgoing messages in a separate subdirectory
 
-
+How to enable or disable modules and configure their properties is described in section [Configuration](SW_Config).
 
 <!--
 
