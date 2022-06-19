@@ -6,7 +6,7 @@ Your final configuration should be represented by this file, so that specifying 
 
 Below is a list of all command line parameters together with a short explanation, as well as a link to further corresponding documentation.
 
-> Please don't get angry if the doc's for your favourite topic isn't yet finished; it's all work in progress, but we are trying to get better
+> Please don't get angry if the doc's for your favourite topic isn't yet finished; it's all work in progress, but we are trying to get better :-)
 
 ### piTelex Arguments 
 
