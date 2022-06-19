@@ -40,7 +40,7 @@
 * [Configuration](SW_Config)
   * [Command line parameters](SW_ConfigCmdLine)
   * [Configuration File](SW_ConfigJSON)
-  * [Summary of Config Params](SW_ConfigParams)
+    * [Summary of Config Params](SW_ConfigParams)
 
 ### Build Examples
 
