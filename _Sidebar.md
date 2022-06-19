@@ -1,6 +1,6 @@
 <img src="img/piTelexLogo80.png" width="80px">
 
-### [PiTelex Wiki Start Page](Home)
+## [PiTelex Wiki Start Page](Home)
 
 ### Hardware
 
@@ -52,7 +52,7 @@
   * [with CH340](Example_V10) (Win.PC)
   * [with Raspberry Pi GPIO](Example_V10RPi)
 
-##### Additional Information
+### Additional Information
 
 * [Pinouts](A)
 * [Baudot-Murray-Code](P_BMC)
