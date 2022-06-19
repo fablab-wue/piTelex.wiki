@@ -4,25 +4,20 @@
 
 **Control a historic Telex device with a Raspberry Pi (or PC) in Python 3.**
 
-The goal is to connect a historic telex device (teletype) with [TW39 protocol](P_TW39) on a [current loop](HW_ILoop) to a modern Windows/Linux-PC (over USB) and/or a Raspberry Pi (over GPIO) with minimal hardware.
+The goal is to connect a historic telex device (teletype) with [TW39 protocol](P_TW39) or [ED1000 protocol](P_ED1000) to a modern Windows/Linux-PC via USB and/or a Raspberry Pi (via GPIO) with minimal hardware.
 
-One part of the project is the hardware to adapt the [current loop](HW_ILoop) for TW39 to modern logic level ports.
+One part of the project is the hardware to adapt the [current loop](HW_ILoop) for TW39 to modern logic level ports; the same for [ED1000](HW_ED1000).
+As side effect teletypes with [V.10 inteface](HW_V10) (like TeKaDe FS200 / FS220) can also be connected via USB-adapter or via Raspberry GPIO and handled by the software.
 
-The other part is the Python software to send and receive the serial data (50 baud, 5 data-bits) and decode the "[Baudot-Murray-Code](P_BMC)" character set (also called "CCITT-2" or "ITA2") to ASCII.
+The other part is the Python [software](SW) to send and receive the serial data (50 baud, 5 data-bits) and decode the "[Baudot-Murray-Code](P_BMC)" character set (also called "CCITT-2" or "ITA2") to ASCII.
 
-With the characters arrived in the PC/RPi the data can be routed to [i-Telex](https://www.i-telex.net), eMail or IRC. The teletype can also be (miss-) used as printer or keyboard.
+Now that the TTY hardware devices can be connected and controlled, it is time to connect the machines to the outer world.
 
-The software supports also a connection to an other [i-Telex](https://www.i-telex.net) device over internet.
-
-As side effect teletypes with [V.10 inteface](HW_V10) (like TeKaDe FS200 / FS220) can also be connected to USB-adapter and handled by the software.
+Several software modules provide connection with other [i-Telex](https://www.i-telex.net) devices, IRC or Twitter Servers as well as local services (local typing and printing, logging, archiving and so on).
 
 ---
 
-## Connection
-
-### Teletype Connection Variations
-
-Typical and tested teletype combinations:
+### Typical and tested teletype combinations:
 
 | Computer | Hardware | Protocol | SW-Module | Description |
 | :--- | :--- | :--- | :--- | :--- |
@@ -32,7 +27,7 @@ Typical and tested teletype combinations:
 | PC-Linux,<br>PC-Windows | CH340 USB-Serial-Adapter V.24<br>+ [V.10-Cable](HW_V10) | V.10 | [CH340TTY](SW_DevCH340TTY) | for TeKaDe FS200 / FS220
 | PC-Linux,<br>PC-Windows | USB-Sound-Card<br>+ [ED1000-Electronic](HW_ED1000) | [ED1000](P_ED1000) | [ED1000](SW_DevED1000) | for (more) modern electronic teletypes<br>*IN DEVELOPMENT*
 
-RPi: Raspberry Pi (Zero W) with Raspian image
+RPi: Raspberry Pi (at least Zero W) with Raspian image
 
 ### Connection from/to Outer Space
 
@@ -41,8 +36,9 @@ RPi: Raspberry Pi (Zero W) with Raspian image
 | [i-Telex]( https://www.i-telex.net/) | TCP/IP | [ITelexClient](SW_DevITelexClient)<br>[ITelexSrv](SW_DevITelexSrv) | i-Telex-protocol (baudot) and ASCII
 | Telnet | TCP/IP | [ITelexSrv](SW_DevITelexSrv) | *Now part of i-Telex-Server*
 | Screen | Keyboard + Monitor | [Screen](SW_DevScreen) | for testing and debugging
-| IRC | | [IRC](SW_DevIRC) | *IN DEVELOPMENT*
-| News | File based | [News](SW_DevNews) | *IN DEVELOPMENT*
+| IRC | | [IRC](SW_DevIRC) | IRC Severs
+| News | File based | [News](SW_DevNews) | RSS Servers
+| Twitter | | [Twitter]/SW_Twitter]| in development
 
 ---
 
