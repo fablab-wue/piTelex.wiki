@@ -52,5 +52,3 @@ GND = Pin 6 and/or 9, 14, 20, 25, 30, 34, 39
 ## Software
 
 See [TW39 Raspberry Pi](Example_RPi)
-
-TODO
