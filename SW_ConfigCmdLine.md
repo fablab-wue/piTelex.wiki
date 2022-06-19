@@ -28,7 +28,7 @@ Below is a list of all command line parameters together with a short explanation
 
 | arg<br>short| arg<br>long       | Description                                                 | default | See also                       |
 |-------------|-------------------|-------------------------------------------------------------|---------|--------------------------------|
-| `-I <port>` | `--iTelex <port>` | enable i-Telex client (and server if `<port>` > 0)          | `-1`    | [iTelexClient](SW_DevITelexClient)<br>[iTelexServer](SW_DevITelexServer) |
+| `-I <port>` | `--iTelex <port>` | enable i-Telex client (and server if `<port>` > 0)          | `-1`    | [iTelexClient](SW_DevITelexClient)<br>[iTelexServer](SW_DevITelexSrv) |
 | `-N <path>` | `--news <path>`   | enable newsticker (news in folder `<path>`)                 | `none`  | [News](SW_DevNews)             |
 | `-T <twa>`  | `--twitter <twa>` | enable twitter client (access details in <twa>, see docs    | `none`  | [Twitter](SW_DevTwitter)       |
 | `-C <chan>` | `--IRC <chan>`    | enable IRC Client with channel `<chan>`                     | `none`  | [IRC](SW_DevIRC)               |
