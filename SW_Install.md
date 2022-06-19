@@ -1,7 +1,7 @@
 # Software Installation
 
 ## Raspberry Pi
-> Note: To control a teletype running TW39 or V.10 protocol, a Raspberry Pi Zero W is more than sufficient. If you plan to use the ED1000 protocol, you should better look for a Pi 3b+ or Pi 4, because the needed [FSK](P_ED1000_FSK) computation would be too much for a Pi Zero.
+> Note: To control a teletype running TW39 or TW39/V.10 protocol, a Raspberry Pi Zero W is more than sufficient. If you plan to use the ED1000 protocol, you should better look for a Pi 3b+ or Pi 4, because the needed [FSK](P_ED1000_FSK) computation would be too much for a Pi Zero.
 
 ### Setting up the OS
 * **Recommended:** 
