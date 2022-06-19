@@ -37,7 +37,7 @@ GND = Pin 6 and/or 9, 14, 20, 25, 30, 34, 39
 
 > *Note: All buttons/switches conneted to GND*
 
-> *Note: This are the default pins. Other combinations can be set in `telex.json` file.*
+> *Note: These are the default pins. Other combinations can be set in `telex.json` file.*
 
 ### RPi Pinout
 
