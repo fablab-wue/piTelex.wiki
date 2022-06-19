@@ -107,7 +107,7 @@
          cd ~/piTelex
          ./telex.py -G
 
-    > Note: See args chapter below for more args
+    > Note: See [here](SW_ConfigCmdLine) for more args
   * Stop with Ctrl-C
 
 ### Set up automatic start of telex service at boot:
@@ -120,7 +120,7 @@ This can be done in different ways:
   1. **crontab**:
      * Edit system crontab file with `sudo crontab -e`
      * Add at end `@reboot /home/pi/piTelex/telex.py -G`
-       > Note: See args chapter below for more args
+       > Note: See [here](SW_ConfigCmdLine) for more args
 
   1. **byobu** on systems running systemd (tested on Raspbian buster):
 
@@ -195,7 +195,8 @@ If everything works, make a backup of the MicroSD card
         cd ~/piTelex
         ./telex.py <args>
 
-    > Note: See args chapter below for more args
+    > Note: See [here](SW_ConfigCmdLine) for more args
+
   * Test ...
   * Stop with Ctrl-C
 
@@ -207,7 +208,7 @@ If everything works, make a backup of the MicroSD card
   1. Start with crontab:
      * Edit system crontab file with `sudo crontab -e`
      * Add at end `@reboot /home/pi/piTelex/telex.py <args>`
-       > Note: See args chapter below for more args
+       > Note: See [here](SW_ConfigCmdLine) for more args
   
   1. Using byobu on systems running systemd: see above 
 ---
