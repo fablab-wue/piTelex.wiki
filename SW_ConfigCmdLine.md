@@ -40,10 +40,10 @@ Below is a list of all command line parameters together with a short explanation
 |-------------|-------------------|-------------------------------------------------------------|---------|--------------------------------|
 | `-Z`        | `--eliza`         | enable Eliza chat bot                                       | `false` | [Eliza](SW_DevEliza)           |
 | `-A`        | `--archive`       | enable archive module                                       | `false` | [Archive](SW_DevAchive)        |
-| `-S`        | `--shellcmd`      | enable dictionary of shellcommands                          | `false` | [ConfigFile](SW_DevJson)       |
+| `-S`        | `--shellcmd`      | enable dictionary of shellcommands                          | `false` | [ConfigFile](SW_DevJSON)       |
 | `-L <file>` | `--log <file>`    | Log all incoming and outgoing characters to `<file>`        | `none`  | |
 | `-d <level>`| `--debug <level>` | turn on debugging at`<level>`                               | `0`     | deprecated                     |
-| `-c <file>` | `--config <file>` | set name of central confguration file                       | `./telex.json` | [ConfigFile](SW_DevJson)|
+| `-c <file>` | `--config <file>` | set name of central confguration file                       | `./telex.json` | [ConfigFile](SW_DevJSON)|
 | `-k <id>`   | `--id <id>`       | set machine id ("Kennungsgeber")<br>leave empty to use Hardware ID| `none`     |                       |
 | ``          | `--id-fallback  ` | use software id (set with `-k`) <br>in case of hardware failure | `false` |                            |
 | ``          | `--errorlogpath <path>`| specify path of errlog directory                           | `./` |       |
@@ -55,7 +55,5 @@ With the arguments above only a subset of program and module properties can be s
 
 Use args to choose the base type of interface and gateway with default properties. With adding the arg `-s` all (default) properties are written to file `telex.json`.
 
-With entries in this file the args are not longer needed. At next time start the program `telex.py` without any args - unless you want to temporarily add/overwrite a feature. Final configuration should be saved in `telex.json`or whatever name you prefer for the config-file.
-
-The properties in file `telex.json` can be changed with any text editor of your choice.
-
+`telex.json` can (and probably must) be fine-tuned by editing it by hand with a text editor of your choice.
+With a fine-tuned config-file the cmdline args are not longer needed. At next time start the program `telex.py` without any args - unless you want to temporarily add/overwrite a feature. Final configuration should be saved in `telex.json`or whatever name you prefer for the config-file.
