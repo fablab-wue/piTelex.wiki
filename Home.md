@@ -7,7 +7,7 @@
 The goal is to connect a historic telex device (teletype) with [TW39 protocol](P_TW39) or [ED1000 protocol](P_ED1000) to a modern Windows/Linux-PC via USB and/or a Raspberry Pi (via GPIO) with minimal hardware.
 
 One part of the project is the hardware to adapt the [current loop](HW_ILoop) for TW39 to modern logic level ports; the same for [ED1000](HW_ED1000).
-As side effect teletypes with [V.10 interface](HW_V10) (like TeKaDe FS200 / FS220) can also be connected via USB-adapter or via Raspberry GPIO and handled by the software.
+As side effect teletypes with [V.10 interface](HW_V10) (like TeKaDe FS200 / FS220) can also be connected via USB-adapter or via Raspberry GPIO.
 
 The other part is the Python [software](SW) to send and receive the serial data (50 baud, 5 data-bits) and decode the "[Baudot-Murray-Code](P_BMC)" character set (also called "CCITT-2" or "ITA2") to ASCII.
 
