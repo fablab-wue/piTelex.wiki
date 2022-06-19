@@ -24,7 +24,7 @@ Both configuration options are discussed in detail below.
 |-------------|------------------|-------------------------------------------------------------|---------|--------------------------------|
 | `-G`        | `--RPiTW39`      | enable GPIO on RPi <br>with TW39 teletype                   | `false` | [RPiTTY](SW_DevRPiTTY)         |
 | `-C`        | `--RPiCtrl`      | enable RPi button controls and LEDs                         | `false` | [RPiCtrl](SW_DevRPiCtrl        |
-| `-X <TTY>`  | `--terminal <TTY>`| set serial terminal device (8-bit ASCII)                    | `none`  | [Terminal](SW_DevTerminal)     |
+| `-X <TTY>`  | `--terminal <TTY>`| use serial terminal device (8-bit ASCII)                    | `none`  | [Terminal](SW_DevTerminal)     |
 | `-Y <TTY>`  | `--tty <TTY>`    | use CH340 USB adapter <TTY> <br> with teletype w/o dialling | `none`  | [CH340TTY](SW_DevCH340TTY)     |
 | `-W <TTY>`  | `--ttyTW39 <TTY>`| use CH340 USB adapter <TTY> <br> with TW39 teletype (pulse dial) | `none`| [CH340TTY](SW_DevCH340TTY)     |
 | `-M <TTY>`  | `--ttyTW39 <TTY>`| use CH340 USB adapter <TTY> <br> with TWM teletype (keypad dial) | `none`| [CH340TTY](SW_DevCH340TTY)     |
