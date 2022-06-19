@@ -50,7 +50,7 @@ Both configuration options are discussed in detail below.
 | `-Z`        | `--eliza`         | enable Eliza chat bot                                       | `false` | [Eliza](SW_DevEliza)           |
 | `-A`        | `--archive`       | enable archive module                                       | `false` | [Archive](SW_DevAchive)        |
 | `-S`        | `--shellcmd`      | enable dictionary of shellcommands                          | `false` | [ConfigFile](SW_DevJson)       |
-| `-L <file>` | `--log <file>`    | Log all incoming and outgoing characters to `<file>`        | `none`  | |
+| `-L <file>` | `--log <file>`    | Log all incoming and outgoing <br>characters to `<file>`        | `none`  | |
 | `-d <level>`| `--debug <level>` | turn on debugging at`<level>`                               | `0`     | deprecated                     |
 | `-c <file>` | `--config <file>` | set name of central confguration file                       | `./telex.json` | [ConfigFile](SW_DevJson)|
 | `-k <id>`   | `--id <id>`<br>`--KG <id>` | set machine id ("Kennungsgeber")<br>leave empty to use Hardware ID| `none`     |                       |
