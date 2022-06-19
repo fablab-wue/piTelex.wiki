@@ -53,8 +53,8 @@ Both configuration options are discussed in detail below.
 | `-L <file>` | `--log <file>`    | Log all incoming and outgoing characters to `<file>`        | `none`  | |
 | `-d <level>`| `--debug <level>` | turn on debugging at`<level>`                               | `0`     | deprecated                     |
 | `-c <file>` | `--config <file>` | set name of central confguration file                       | `./telex.json` | [ConfigFile](SW_DevJson)|
-| `-k <id>`   | `--id <id>`       | set machine id ("Kennungsgeber")<br>leave empty to use Hardware ID| `none`     |                       |
-| ``          | `--id-fallback  ` | use software id (set with `-k`) <br>in case of hardware failure | `false` |                            |
+| `-k <id>`   | `--id <id>`<br>`--KG <id>` | set machine id ("Kennungsgeber")<br>leave empty to use Hardware ID| `none`     |                       |
+| ``          | `--id-replace-always` | use software id (set with `-k`) <br>if hardware id not available or<br>teleprinter has no answerback unit | `false` |                            |
 | ``          | `--errorlogpath <path>`| specify path of errlog directory                           | `./` |       |
 | `-q`        | `--quiet`         | disable status messages to stdout                           | `true` |          |
 | `-s`        | `--save`          | write actual config to configfile                           | `false` |          |
