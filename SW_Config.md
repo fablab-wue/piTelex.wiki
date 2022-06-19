@@ -7,19 +7,29 @@ To start piTelex, change to this directory and run the main routine `telex.py`:
     cd  ~/piTelex
     ./telex.py [args]
 
-¸telex.py¸has several command line args, which can be used to control a coarse subset of the possible configuration options. Fine grained configuration is done via the central configuration file, which defaults to 
+`telex.py` has several command line args, which can be used to control a coarse subset of the possible configuration options. Fine grained configuration is done via the central configuration file, which defaults to 
 
     ./telex.json
 
-If neither the configuration file is existent nor command line parameters are given, piTelex tries to use some built in defaults (good luck...)
+All arguments are optional. If the settings in `telex.json` are correct and sufficient, no additional command line args are necessary. 
+If neither the configuration file is existent (or cannot be accessed/read) nor command line parameters are given, piTelex tries to use some built in defaults (good luck wit this ...)
 
 Both configuration options are discussed in detail below.
 
 
-### piTelex Arguments (args)
+### piTelex Arguments 
 
 ##### Teletype interfaces
 
+    | arg (short form) | arg (long form) | Description                                        | default | See also                       |
+    |------------------|-----------------|----------------------------------------------------|---------|--------------------------------|
+    |        -G        | --RPiTW39       | enable GPIO on RPi with TW39 teletype              | false   | [RPiTTY](SW_DevRPiTTY)         |
+    |        -C        | --RPiCtrl       | enable RPi button controls and LEDs                | false   | [RPiCtrl](SW_DevRPiCtrl        |
+    |        -X        | --terminal
+    [R
+    
+
+|
 | Environment / Hardware | args | args (long) | Documentation |
 | --- | --- | --- | --- |
 | RPi with piTelex-board | `-G` | `--RPi-TW39` | [RPiTTY](SW_DevRPiTTY)
