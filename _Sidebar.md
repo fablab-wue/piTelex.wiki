@@ -45,7 +45,7 @@
 * __TW39__ (current loop)
   * [as Compact USB](Example_USB) (PC)
   * [with Raspberry Pi GPIO](Example_RPi)
-  * [in a CCU (FSG) with RPi](Example_FSG)
+      * [in a CCU (FSG) with RPi](Example_FSG)
 * __ED1000__ (FSK modulation)
   * [with USB sound card](Example_ED1000)
 * __V.10__ (TeKaDe FS200)
