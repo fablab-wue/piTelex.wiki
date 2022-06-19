@@ -25,7 +25,7 @@ Each piTelex installation must enable one of these modules in order to communica
     * [Twitter](SW_DevTwitter) to handle twitter channels
 
 At least one of them must be enabled; depending on your needs you may enable additional modules.  
-For an i-Telex station, at least `Screen`, `ITelexSrv`, `ITelexClient` are needed
+For an i-Telex station, usually at least `Screen`, `ITelexSrv`, `ITelexClient` are needed
 
 * Besides the above modules, there are some miscellaneous utility modules:
     * [Eliza](SW_DevEliza) a fun therapist which poses questions and handles answers in a funny(?) manner
