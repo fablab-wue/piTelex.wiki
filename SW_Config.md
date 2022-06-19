@@ -1,12 +1,24 @@
 ## Software configuration
 
--- TO BE DONE....
+In general, the software has to be started from the directory it lives in. On Unix'ish systems, this is usually `$HOME/piTelex` (with `$HOME as the home directory of the logged in user).
+
+To start piTelex, change to this directory and run the main routine `telex.py`:
+
+    cd  ~/piTelex
+    ./telex.py [args]
+
+¸telex.py¸has several command line args, which can be used to control a coarse subset of the possible configuration options. Fine grained configuration is done via the central configuration file, which defaults to 
+
+    ./telex.json
+
+If neither the configuration file is existent nor command line parameters are given, piTelex tries to use some built in defaults (good luck...)
+
+Both configuration options are discussed in detail below.
 
 
+### piTelex Arguments (args)
 
-## piTelex Arguments (args)
-
-##### Interface to Teletype
+##### Teletype interfaces
 
 | Environment / Hardware | args | args (long) | Documentation |
 | --- | --- | --- | --- |
