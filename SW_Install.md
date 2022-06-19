@@ -149,7 +149,7 @@ This can be done in different ways:
 
      Start, restart and stop piTelex using systemd service commands:
 
-         `sudo systemctl [start|stop|restart|status] pitelex.service`
+         sudo systemctl [start|stop|restart|status] pitelex.service
 
      Inside byobu, piTelex can also be terminated using `CTRL-C`, `CTRL-C`. The byobu
      session will also quit. systemd will restart everything after 10 s.
@@ -246,9 +246,7 @@ If everything works, make a backup of the MicroSD card
 
 > Note: Depending on your python environment/setup you have to use the programs `python3` and `pip3` instead.
 
-TODO
 
----
 
 ## piTelex Arguments (args)
 
