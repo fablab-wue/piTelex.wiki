@@ -39,7 +39,7 @@ Both configuration options are discussed in detail below.
 |-------------|-------------------|-------------------------------------------------------------|---------|--------------------------------|
 | `-I <port>` | `--iTelex <port>` | enable i-Telex client (and server if `<port>` > 0)          | `-1`    | [RPiTTY](SW_DevRPiTTY)         |
 | `-N <path>` | `--news <path>`   | enable newsticker (news in folder `<path>`)                 | `none`  | [News](SW_DevNews)             |
-| `-T <twa>`  | `--twitter <twa>` | enable twitter client (access details in '<twa>', see docs  | `none`  | [Twitter](SW_DevTwitter)       |
+| `-T <twa>`  | `--twitter <twa>` | enable twitter client (access details in `<twa>`, see docs  | `none`  | [Twitter](SW_DevTwitter)       |
 | `-C <chan>` | `--IRC <chan>`    | enable IRC Client with channel `<chan>`                     | `none`  | [IRC](SW_DevIRC)               |
 | `-R <templ>`| `--REST <templ>`  | enable REST client with Template `<templ>`                  | `none`  | [REST](SW_DevREST)             |
 
