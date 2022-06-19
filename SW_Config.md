@@ -35,35 +35,36 @@ Both configuration options are discussed in detail below.
 
 #### Gateways to the Outside World
 
-| arg<br>short| arg<br>long      | Description                                                 | default | See also                       |
-|-------------|------------------|-------------------------------------------------------------|---------|--------------------------------|
-| `-I <port>` | `--iTelex <port>`| enable i-Telex client (and server if <port> > 0)            | `-1`    | [RPiTTY](SW_DevRPiTTY)         |
+| arg<br>short| arg<br>long       | Description                                                 | default | See also                       |
+|-------------|-------------------|-------------------------------------------------------------|---------|--------------------------------|
+| `-I <port>` | `--iTelex <port>` | enable i-Telex client (and server if `<port>` > 0)          | `-1`    | [RPiTTY](SW_DevRPiTTY)         |
+| `-N <path>` | `--news <path>`   | enable newsticker (news in folder `<path>`)                 | `none`  | [News](SW_DevNews)             |
+| `-T <twa>`  | `--twitter <twa>` | enable twitter client (access details in <twa>, see docs    | `none`  | [Twitter](SW_DevTwitter)       |
+| `-C <chan>` | `--IRC <chan>`    | enable IRC Client with channel `<chan>`                     | `none`  | [IRC](SW_DevIRC)               |
+| `-R <templ>`| `--REST <templ>`  | enable REST client with Template `<templ>`                  | `none`  | [REST](SW_DevREST)             |
 
-| Gateway | args | args (long) | Comments |
-| --- | --- | --- | --- |
-| i-Telex | `-I PORT` <br>`-I 0` | `--i-Telex PORT`<br>`--i-Telex 0` | for [Client](SW_DevITelexClient) and [Server](SW_DevITelexSrv) at port *PORT*<br>for [Client](SW_DevITelexClient) only
-| Telnet | - | - | *Now part of i-Telex-Server in ASCII mode*
-| IRC | `-C` | `-IRC` | TODO [IRC](SW_DevIRC)
-| News | `-N FOLDER` | - | TODO [News](SW_DevNews)
-| Eliza Chat Bot | `-Z` | `--eliza` | [Eliza](SW_DevEliza) - for demonstration and fun
+#### Further options
 
-##### More Args
+| arg<br>short| arg<br>long       | Description                                                 | default | See also                       |
+|-------------|-------------------|-------------------------------------------------------------|---------|--------------------------------|
+| `-Z`        | `--eliza`         | enable Eliza chat bot                                       | `false` | [Eliza](SW_DevEliza)           |
+| `-A`        | `--archive`       | enable archive module                                       | `false` | [Archive](SW_DevAchive)        |
+| `-S`        | `--shellcmd`      | enable dictionary of shellcommands                          | `false` | [ConfigFile](SW_DevJson)       |
+| `-L <file>` | `--log <file>`    | Log all incoming and outgoing characters to `<file>`        | `none`  | |
+| `-d <level>`| `--debug <level>` | turn on debugging at`<level>`                               | `0`     | deprecated                     |
+| `-c <file>` | `--config <file>` | set name of central confguration file                       | `./telex.json` | [ConfigFile](SW_DevJson)|
+| `-k <id>`   | `--id <id>`       | set machine id ("Kennungsgeber")<br>leave empty to use Hardware ID| `none`     |                       |
+| ``          | `--id-fallback  ` | use software id (set with `-k`) <br>in case of hardware failure | `false` |                            |
+| ``          | `--errorlogpath <path>`| specify path of errlog directory                           | `./` |       |
+| `-q`        | `--quiet`         | disable status messages to stdout                           | `true` |          |
+| `-s`        | `--save`          | write actual config to configfile                           | `false` |          |
 
-| Option | args | args (long) | Comments |
-| --- | --- | --- | --- |
-| ID | `-k ID` | `--idID`<br>`--KG ID` | If your teletype has no ID-generator ('Kennungsgeber') you can add  this option to respond a given ID on WRU requests.
-| Log to file | `-L FILE` | `--log FILE` | If you want to log all incoming and outgoing characters you can add this option.
-| Save args | `-s` | `--save` | To save all args to txConfig.json file you can add this option. After that you don't have to type args at telex start.
-
-##### Properties
 
 With the arguments above only a subset of program and module properties can be set!
 
-Use args to choose the base type of interface and gateway with default properties. With adding the arg `-s` all (default) properties are written to file `txConfig.json`.
+Use args to choose the base type of interface and gateway with default properties. With adding the arg `-s` all (default) properties are written to file `telex.json`.
 
-With entries in this file the args are not longer needed. At next time start the program `telex.py` without any args - unless you want to add/overwrite a feature.
+With entries in this file the args are not longer needed. At next time start the program `telex.py` without any args - unless you want to temporarily add/overwrite a feature. Final configuration should be saved in `telex.json`or whatever name you prefer for the config-file.
 
-The properties in file `txConfig.json` can be changed with an editor of your choice.
+The properties in file `telex.json` can be changed with any text editor of your choice.
 
-
-TODO
