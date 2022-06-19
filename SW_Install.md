@@ -143,7 +143,7 @@ This can be done in different ways:
      If everything is fine up to now, piTelex is now running transparently in the background.
      Connect to the console at any time using
 
-         `byobu-screen`
+         byobu-screen
 
      Detach using F6, piTelex will continue to run.
 
