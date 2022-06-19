@@ -19,27 +19,25 @@ Both configuration options are discussed in detail below.
 
 ### piTelex Arguments 
 
-##### Teletype interfaces
+#### Teletype interfaces
+| arg <br>    | arg <br>         | Description                                                 | default | See also                       |
+|-------------|------------------|-------------------------------------------------------------|---------|--------------------------------|
+| `-G`        | `--RPiTW39`      | enable GPIO on RPi with TW39 teletype                       | `false` | [RPiTTY](SW_DevRPiTTY)         |
+| `-C`        | `--RPiCtrl`      | enable RPi button controls and LEDs                         | `false` | [RPiCtrl](SW_DevRPiCtrl        |
+| `-X`        | `--terminal`     | set serial terminal device (8-bit ASCII)                    | ` `     | [Terminal](SW_DevTerminal)     |
+| `-Y <TTY>`  | `--tty <TTY>`    | use CH340 USB adapter <TTY> with teletype w/o dialling      | ` `     | [CH340TTY](SW_DevCH340TTY)     |
+| `-W <TTY>`  | `--ttyTW39 <TTY>`| use CH340 USB adapter <TTY> with TW39 teletype (pulse dial) | ` `     | [CH340TTY](SW_DevCH340TTY)     |
+| `-M <TTY>`  | `--ttyTW39 <TTY>`| use CH340 USB adapter <TTY> with TWM teletype (keypad dial) | ` `     | [CH340TTY](SW_DevCH340TTY)     |
+| `-V <TTY>`  | `--ttyV10 <TTY>` | use CH340 USB adapter <TTY> with V.10 teletype (FS220,FS200)| ` `     | [CH340TTY](SW_DevCH340TTY)     |
+| `-E`        | `--audioED1000`  | enable USB sound card with ED1000 teletype                  | `false` | [ED1000](SW_DevED1000)         |
+|             | `--noscreen`     | disable screen I/O                                          | `true`  | [Screen](SW_DevScreen)         |
 
-    | arg (short form) | arg (long form) | Description                                        | default | See also                       |
-    |------------------|-----------------|----------------------------------------------------|---------|--------------------------------|
-    |        -G        | --RPiTW39       | enable GPIO on RPi with TW39 teletype              | false   | [RPiTTY](SW_DevRPiTTY)         |
-    |        -C        | --RPiCtrl       | enable RPi button controls and LEDs                | false   | [RPiCtrl](SW_DevRPiCtrl        |
-    |        -X        | --terminal
-    [R
-    
 
-|
-| Environment / Hardware | args | args (long) | Documentation |
-| --- | --- | --- | --- |
-| RPi with piTelex-board | `-G` | `--RPi-TW39` | [RPiTTY](SW_DevRPiTTY)
-| with USB-Serial-Adapter (without dialing) | `-Y TTY` | `--tty TTY` | [CH340TTY](SW_DevCH340TTY)
-| with USB-Serial-Adapter to TW39 (pulse dial) | `-W TTY` | `--tty-TW39 TTY` | [CH340TTY](SW_DevCH340TTY)
-| with USB-Serial-Adapter to TWM (keypad dial) | `-M TTY` | `--tty-TWM TTY` | [CH340TTY](SW_DevCH340TTY)
-| with USB-Serial-Adapter to V.10 | `-V TTY` | `--tty-V10 TTY` | [CH340TTY](SW_DevCH340TTY)
-| with USB-Sound-Card to ED1000 | `-E` | `--audio-ED1000` | [ED1000](SW_DevED1000)
+#### Gateways to the Outside World
 
-##### Gateway to Outside World
+| arg <br>    | arg <br>         | Description                                                 | default | See also                       |
+|-------------|------------------|-------------------------------------------------------------|---------|--------------------------------|
+| `-I <port>` | `--iTelex <port>`| enable i-Telex client (and server if <port> > 0)            | `-1`    | [RPiTTY](SW_DevRPiTTY)         |
 
 | Gateway | args | args (long) | Comments |
 | --- | --- | --- | --- |
