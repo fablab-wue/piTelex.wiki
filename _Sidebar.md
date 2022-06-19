@@ -38,7 +38,9 @@
     Fun Therapist -->
 * [Installation](SW_Install)
 * [Configuration](SW_Config)
-* [Summary of Config Params](SW_ConfigParams)
+  * [Command line parameters](SW_ConfigCmdLine)
+  * [Configuration File](SW_ConfigJSON)
+  * [Summary of Config Params](SW_ConfigParams)
 
 ### Build Examples
 
