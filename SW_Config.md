@@ -20,22 +20,22 @@ Both configuration options are discussed in detail below.
 ### piTelex Arguments 
 
 #### Teletype interfaces
-| arg <br>    | arg <br>         | Description                                                 | default | See also                       |
+| arg<br>short| arg<br>long      | Description                                                 | default | See also                       |
 |-------------|------------------|-------------------------------------------------------------|---------|--------------------------------|
-| `-G`        | `--RPiTW39`      | enable GPIO on RPi with TW39 teletype                       | `false` | [RPiTTY](SW_DevRPiTTY)         |
+| `-G`        | `--RPiTW39`      | enable GPIO on RPi <br>with TW39 teletype                   | `false` | [RPiTTY](SW_DevRPiTTY)         |
 | `-C`        | `--RPiCtrl`      | enable RPi button controls and LEDs                         | `false` | [RPiCtrl](SW_DevRPiCtrl        |
-| `-X`        | `--terminal`     | set serial terminal device (8-bit ASCII)                    | ` `     | [Terminal](SW_DevTerminal)     |
-| `-Y <TTY>`  | `--tty <TTY>`    | use CH340 USB adapter <TTY> with teletype w/o dialling      | ` `     | [CH340TTY](SW_DevCH340TTY)     |
-| `-W <TTY>`  | `--ttyTW39 <TTY>`| use CH340 USB adapter <TTY> with TW39 teletype (pulse dial) | ` `     | [CH340TTY](SW_DevCH340TTY)     |
-| `-M <TTY>`  | `--ttyTW39 <TTY>`| use CH340 USB adapter <TTY> with TWM teletype (keypad dial) | ` `     | [CH340TTY](SW_DevCH340TTY)     |
-| `-V <TTY>`  | `--ttyV10 <TTY>` | use CH340 USB adapter <TTY> with V.10 teletype (FS220,FS200)| ` `     | [CH340TTY](SW_DevCH340TTY)     |
-| `-E`        | `--audioED1000`  | enable USB sound card with ED1000 teletype                  | `false` | [ED1000](SW_DevED1000)         |
+| `-X`        | `--terminal`     | set serial terminal device (8-bit ASCII)                    | `none`  | [Terminal](SW_DevTerminal)     |
+| `-Y <TTY>`  | `--tty <TTY>`    | use CH340 USB adapter <TTY> <br> with teletype w/o dialling | `none`  | [CH340TTY](SW_DevCH340TTY)     |
+| `-W <TTY>`  | `--ttyTW39 <TTY>`| use CH340 USB adapter <TTY> <br> with TW39 teletype (pulse dial) | `none`| [CH340TTY](SW_DevCH340TTY)     |
+| `-M <TTY>`  | `--ttyTW39 <TTY>`| use CH340 USB adapter <TTY> <br> with TWM teletype (keypad dial) | `none`| [CH340TTY](SW_DevCH340TTY)     |
+| `-V <TTY>`  | `--ttyV10 <TTY>` | use CH340 USB adapter <TTY> <br> with V.10 teletype (FS220,FS200)| `none`| [CH340TTY](SW_DevCH340TTY)     |
+| `-E`        | `--audioED1000`  | enable USB sound card <br> with ED1000 teletype             | `false` | [ED1000](SW_DevED1000)         |
 |             | `--noscreen`     | disable screen I/O                                          | `true`  | [Screen](SW_DevScreen)         |
 
 
 #### Gateways to the Outside World
 
-| arg <br>    | arg <br>         | Description                                                 | default | See also                       |
+| arg<br>short| arg<br>long      | Description                                                 | default | See also                       |
 |-------------|------------------|-------------------------------------------------------------|---------|--------------------------------|
 | `-I <port>` | `--iTelex <port>`| enable i-Telex client (and server if <port> > 0)            | `-1`    | [RPiTTY](SW_DevRPiTTY)         |
 
