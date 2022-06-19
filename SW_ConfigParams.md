@@ -5,7 +5,7 @@ Module|Parameter|Default|Type or range|Comment
 ------|---------|-------|-------------|-------
 ||||
 (Global)|debug|3|1 .... 5|Debug level (will be deprecated soon)
-(Global)|error_log_path|error_log|string|Directory path for Error log
+(Global)|errorlog_path|error_log|string|Directory path for Error log
 (Global)|wru\_id|[none]|string|Software-WRU-ID
 (Global)|wru\_replace\_always|false|false / true|if true, always replace Hardware-WRU by Software-WRU
 (Global)|wru\_fallback|||deprecated (replaced by wru\_replace\_always)
