@@ -45,7 +45,7 @@ show\_line|true|false / true|if true, show vertical border line „\|“ on scre
 
 #### Quick keys for console operation:
 
-| Key | <ESC>-Sequence | function | description|
+| Key | '<ESC>'-Sequence | function | description|
 |-----|----------------|----------|------------|
 | `<Insert>` | `<ESC>`at`<enter>` | AT | start outgoing call ("**A**nruf-**T**aste") |
 | `<Del>` | `<ESC>`st`<enter>` | ST | end an (outgoing) call ("**S**chluss-**T**aste") |
