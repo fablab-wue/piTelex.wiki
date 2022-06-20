@@ -37,7 +37,15 @@ none
 
 ## Description
 
-TODO
+#### Quick keys for console operation:
+
+| Key | <ESC>-Sequence | function | description|
+|-----|----------------|----------|------------|
+| <Insert> | <ESC>at<enter> | AT | start outgoing call ("**A**nruf-**T**aste") |
+| <Del> | <ESC>st<enter> | ST | end an (outgoing) call ("**S**chluss-**T**aste") |
+| <Home> | <ESC>lt<enter> | LT | enter local mode ("**L**okal-**T**aste")  |
+| @ | | WRU| Request id ("Kennungsgeber") of remote machine|
+| # | | ID | Send own machine id ("Kennungsgeber") |
 
 ## Implementation
 
