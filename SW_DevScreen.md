@@ -50,8 +50,8 @@ show\_line|true|false / true|if true, show vertical border line „\|“ on scre
 | `<Insert>` | `<ESC>`at`<enter>` | AT | start outgoing call ("**A**nruf-**T**aste") |
 | `<Del>` | `<ESC>`st`<enter>` | ST | end an (outgoing) call ("**S**chluss-**T**aste") |
 | `<Home>` | `<ESC>`lt`<enter>` | LT | enter local mode ("**L**okal-**T**aste")  |
-| @ | | WRU| Request id ("Kennungsgeber") of remote machine|
-| # | | ID | Send own machine id ("Kennungsgeber") |
+| @ | | WRU| Request answerback ("Kennungsgeber") from remote machine|
+| # | | ID | Send local answerback ("Kennungsgeber") |
 | _ | | ZV<br>LF| Line Feed |
 | $ | | | Expands to "The quick brown fox jumps over the lazy dog." |
 | `<backspace>` | |  | Expand to "e e e" |
