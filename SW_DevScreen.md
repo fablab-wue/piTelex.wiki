@@ -33,7 +33,13 @@ Use this argument to **disable** the screen
 
 ### Config File Parameter
 
-none
+| Param | Default | Values | Description |
+| :--- | --- | --- | :--- |
+show\_BuZi|true|false / true|If true, show special characters for Bu / Zi on Screen
+show\_capital|false|false / true|if true, use capital letters on screen
+show\_ctrl|true|false / true|if true, show control sequences on screen
+show\_info|false|false / true|if true, show additional info on screen
+show\_line|true|false / true|if true, show vertical border line „\|“ on screen
 
 ## Description
 
