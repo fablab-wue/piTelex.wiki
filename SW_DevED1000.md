@@ -1,7 +1,6 @@
 # Device Module "DevED1000"
 
 TODO...
-[Frequency Shift Keying (FSK)](P_ED1000_FSK)
 
 ## Module Information
 
@@ -43,9 +42,6 @@ TODO...
 
 TODO
 
-<img src="img/ED1000FSK2.png" width="780px">
-
-For sending a character the transmitter switches between the corresponding frequency with the giver baud rate.
 
 #### Hints (from Björn):
 
@@ -55,6 +51,10 @@ Dann gibt es noch unres_threshold -- das ist die Reaktionszeit der Hardware auf 
 Dann gibt's noch eine Möglichkeit, ALSA zum beidseitigen Mithören des Audiosignals bei laufendem piTelex aufzusetzen. Ggf. auch gut zur Fehlersuche.
 
 ## Implementation
+
+<img src="img/ED1000FSK2.png" width="780px">
+
+For sending a character the transmitter switches between the corresponding frequency with the giver baud rate.
 
 > In development:
 > 
@@ -77,6 +77,7 @@ TODO
 
  ### Using FFT...
 
-TODO...
+See also [Frequency Shift Keying (FSK)](P_ED1000_FSK)
+
 
  ...
