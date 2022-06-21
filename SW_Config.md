@@ -7,14 +7,16 @@ To start piTelex, change to this directory and run the main routine `telex.py`:
     cd  ~/piTelex
     ./telex.py [args]
 
-`telex.py` has several command line args, which can be used to control a coarse subset of the possible configuration options. Fine grained configuration is done via the central [configuration file](SW_ConfigJSON), which defaults to 
+`telex.py` has several [command line args](SW_ConfigCmdLine), which can be used to control a coarse subset of the possible configuration options. Fine grained configuration is done via the central [configuration file](SW_ConfigJSON), which defaults to 
 
     ./telex.json
 
 All arguments are optional. If the settings in `telex.json` are correct and sufficient, no additional command line args are necessary. 
 If neither the configuration file is existent (or cannot be accessed/read) nor command line parameters are given, piTelex tries to use some built in defaults (good luck with this ...)
+<!--
+Both configuration options are discussed in detail in the sections below:
 
-Both configuration options are discussed in detail below.
+Configuring piTelex by [command line parameters](SW_ConfigCmdLine) and by [configuration file](SW_ConfigJSON)
 
 
 ### piTelex Arguments 
@@ -68,3 +70,4 @@ With entries in this file the args are not longer needed. At next time start the
 
 The properties in file `telex.json` can be changed with any text editor of your choice.
 
+-->
