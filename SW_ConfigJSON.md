@@ -50,16 +50,16 @@ If `commentjson` is installed, the file may contain comments according to `comme
 
 ### Minimalistic example
 
-Let's say we just want to connect a Teletype over GPIO pins of a Raspberry Pi and 'chat' with it using the computers screen, we need two modules, [`screen`](SW_DevScreen) and [`RPiTTY`](SW_DevRPiTTY). Our first `telex.json` might look like this:
+Let's say we just want to connect a Teletype over GPIO pins of a Raspberry Pi and 'chat' with it using the computers screen and keyboard, we need two modules, [`screen`](SW_DevScreen) and [`RPiTTY`](SW_DevRPiTTY). Our first `telex.json` might look like this:
 
     {
       # devices section
       "devices": {
-        "screen": {
+        "Computerscreen": {
           "type": "screen",
           "enable": true
         },`
-        "myTeleprinter": {
+        "Teleprinter": {
           "type": "RPiTTY",       # Module name
           "enable": true,         # switch it on
           "pin_txd": 17,          # GPIO# for transmitted data
@@ -67,7 +67,7 @@ Let's say we just want to connect a Teletype over GPIO pins of a Raspberry Pi an
           "baudrate": 50,         # speed
           "coding": 0             # Teleprinter uses ITA code
         },
-        "log": {
+        "messages": {
           "type": "log",         # logfile is available
           "enable": false,       # but disabled at the moment, maybe useful later...
           "filename": "test.log"
