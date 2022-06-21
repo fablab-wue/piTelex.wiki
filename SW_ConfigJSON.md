@@ -8,10 +8,10 @@ The file consists of a dictionary of devices which are under control of piTelex,
 
 Each device definition herein is again a named JSON object; the device names can be chosen freely, e.g. `myFavouriteTeletype`or whatever name you prefer. Furthermore, there are two mandatory properties for each device:
 
-   * `type : <ModuleName>` points to the corresponding [software module](SW_Modules) for the device
+   * `type : <ModuleName>` points to the corresponding [software module](SW) for the device
    * `enabled : true | false` determines wether piTelex recognizes the device entry or not
 
-followed by module-specific configuration parameters as explained in the [Summary of Config Params](SW_ConfigParams) and the respective [module descripion](SW_Modules).
+followed by module-specific configuration parameters as explained in the [Summary of Config Params](SW_ConfigParams) and the respective [module description](SW).
 
 
 
