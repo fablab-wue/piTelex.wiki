@@ -53,6 +53,7 @@ If `commentjson` is installed, the file may contain comments according to `comme
 Let's say we just want to connect a Teletype over GPIO pins of a Raspberry Pi and 'chat' with it using the computers screen, we need two modules, [`screen`](SW_DevScreen) and [`RPiTTY`](SW_DevRPiTTY). Our first `telex.json` might look like this:
 
     {
+      # devices section
       "devices": {
         "screen": {
           "type": "screen",
@@ -71,6 +72,7 @@ Let's say we just want to connect a Teletype over GPIO pins of a Raspberry Pi an
           "enable": false,       # but disabled at the moment, maybe useful later...
           "filename": "test.log"
         },
+      # global directives
       "errorlog_path" : local_errlog,
       }
     }
