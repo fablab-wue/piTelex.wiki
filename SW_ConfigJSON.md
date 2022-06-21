@@ -5,7 +5,7 @@ It's default name is `telex.json`and it is by default located in the piTelex dir
 Path and file name can be overriden by [command line parameter](SW_ConfigCmdLine) `-c` / `--config`.
 
 
-### Devices
+### Devices section
 
 The file consists of a mandatory dictionary of devices which are under control of piTelex, followed by an (optional) global section containing some steering variables / settings. The device dictionary object has the name `devices{}`. 
 
