@@ -71,4 +71,6 @@ Let's say we just want to connect a Teletype over GPIO pins of a Raspberry Pi an
           "enable": false,       # but disabled at the moment, maybe useful later...
           "filename": "test.log"
         },
+      "errorlog_path" : local_errlog,
+      }
     }
