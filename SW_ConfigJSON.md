@@ -1,6 +1,6 @@
 ## Configuration file
 
-piTelex main configuratuon tool is a text file in [JSON](https://www.json.org) format, editable by any text editor of your choice.
+piTelex main configuration tool is a text file in [JSON](https://www.json.org) format, editable by any text editor of your choice.
 It's default name is `telex.json`and it is by default located in the piTelex directory.
 Path and file name can be overriden by [command line parameter](SW_ConfigCmdLine) `-c` / `--config`.
 
