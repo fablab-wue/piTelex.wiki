@@ -36,7 +36,4 @@ The global section that follows the device definitions consists of the following
 >     4. Dialling is cancelled if a connection attempt in 3. failed or if nothing further is dialled for 15 seconds.
 >
 > - **Plus dialling** simply waits for digits, cumulates them and dials after '+' has been entered.
->
->    - The condition "five digits minimum" is fulfilled in `txDevITelexClient`.
->    - change holds the return value of `dial_change.wait`: False if returning by timeout, True otherwise
->    - Number empty or not in dial mode -- wait for next change and recheck afterwards.
+
