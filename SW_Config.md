@@ -11,7 +11,7 @@ To start piTelex, change to this directory and run the main routine `telex.py`:
 
     ./telex.json
 
-All arguments are optional. If the settings in `telex.json` are correct and sufficient, no additional command line args are necessary. 
+All command line arguments are optional. If the settings in `telex.json` are correct and sufficient, no additional command line args are necessary. 
 If neither the configuration file is existent (or cannot be accessed/read) nor command line parameters are given, piTelex tries to use some built in defaults (good luck with this ...)
 Both configuration options are discussed in detail in the sections below:
 
