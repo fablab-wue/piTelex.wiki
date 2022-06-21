@@ -25,4 +25,18 @@ The global section that follows the device definitions consists of the following
 |continue\_with\_no\_printer|true|false / true|if true, ignore missing / faulty printer device; if false, abort connections if teleprinter fails to start up
 |dial\_timeout|2.0|'+‘ / float (0.0...55.0)|idle time after last dialled digit to start dial process; if  ‚+‘, „plus-dialling“ selected, if ‚0‘, instant dialling is used (see documentation in txDevMCP.md)
 
+> - **Instant dialling** is the classic dial method used in older piTelex versions. It's selected if the configured timeout is 0. In contrast > to the other methods, dialling is tried after every entered digit, i.e. incrementally.
+>
+> - **Timeout dialling** behaviour is based on i-Telex r874 (as documented in the comments at trunk/iTelex/iTelex. :4586) and simplified:
+>
+>     1. After each digit, the local user list is searched in i-Telex. In piTelex, we don't, because in the current architecture it would 
+> complicate things quite a bit.
+>     2. TNS server is queried if at least five digits have been dialled and no further digit is dialled for two seconds.
+>     3. If there is a positive result from a local or TNS query, try to establish a connection.
+>     4. Dialling is cancelled if a connection attempt in 3. failed or if nothing further is dialled for 15 seconds.
 
+- **Plus dialling** simply waits for digits, cumulates them and dials after '+' has been entered.
+
+    - The condition "five digits minimum" is fulfilled in `txDevITelexClient`.
+    - change holds the return value of `dial_change.wait`: False if returning by timeout, True otherwise
+    - Number empty or not in dial mode -- wait for next change and recheck afterwards.
