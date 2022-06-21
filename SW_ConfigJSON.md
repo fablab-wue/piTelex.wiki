@@ -37,3 +37,4 @@ The global section that follows the device definitions consists of the following
 >
 > - **Plus dialling** simply waits for digits, cumulates them and dials after '+' has been entered.
 
+All parameters are optional. Missing parameters will be substituted by their defaults, as listed above and in the respective module description.
