@@ -57,7 +57,7 @@ Let's say we just want to connect a Teletype over GPIO pins of a Raspberry Pi an
       "devices": {
         "screen": {
           "type": "screen",
-          "enable": true,
+          "enable": true
         },`
         "myTeleprinter": {
           "type": "RPiTTY",       # Module name
@@ -65,7 +65,7 @@ Let's say we just want to connect a Teletype over GPIO pins of a Raspberry Pi an
           "pin_txd": 17,          # GPIO# for transmitted data
           "pin_rxd": 18,          # GPIO# for received data
           "baudrate": 50,         # speed
-          "coding": 0,            # Teleprinter uses ITA code
+          "coding": 0             # Teleprinter uses ITA code
         },
         "log": {
           "type": "log",         # logfile is available
@@ -74,5 +74,5 @@ Let's say we just want to connect a Teletype over GPIO pins of a Raspberry Pi an
         },
       }
       # global directives
-      "errorlog_path" : local_errlog,
+      "errorlog_path" : local_errlog
     }
