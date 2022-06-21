@@ -4,9 +4,10 @@ piTelex main configuratuon tool is a text file in [JSON](https://www.json.org) f
 It's default name is `telex.json`and it is by default located in the piTelex directory.
 Path and file name can be overriden by [command line parameter](SW_ConfigCmdLine) `-c` / `--config`.
 
+
 ### Devices
 
-The file consists of a dictionary of devices which are under control of piTelex, followed by a global section containing some steering variables / settings. The device dictionary object has the name `devices{}`. 
+The file consists of a mandatory dictionary of devices which are under control of piTelex, followed by an (optional) global section containing some steering variables / settings. The device dictionary object has the name `devices{}`. 
 
 Each device definition herein is again a named JSON object; the device names can be chosen freely, e.g. `myFavouriteTeletype`or whatever name you prefer. Furthermore, there are two mandatory properties for each device:
 
@@ -41,4 +42,4 @@ The global section that follows the device definitions consists of the following
 >
 > - **Plus dialling** simply waits for digits, cumulates them and dials after '+' has been entered.
 
-All parameters are optional. Missing parameters will be substituted by their defaults, as listed above and in the respective module description.
+**All configuration entries are optional. Missing parameters will be substituted by their defaults, as listed above and in the respective module description.**
