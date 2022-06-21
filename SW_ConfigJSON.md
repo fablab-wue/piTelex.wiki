@@ -43,3 +43,32 @@ The global section that follows the device definitions consists of the following
 > - **Plus dialling** simply waits for digits, cumulates them and dials after '+' has been entered.
 
 **All configuration entries are optional. Missing parameters will be substituted by their defaults, as listed above and in the respective module description.**
+
+If `commentjson` is installed, the file may contain comments according to `commentjson`-rules; otherwise, an error will be thrown when pitelex starts up.
+
+
+
+### Minimalistic example
+
+Let's say we just want to connect a Teletype over GPIO pins of a Raspberry Pi and 'chat' with it using the computers screen, we need two modules, [`screen`](SW_DevScreen) and [`RPiTTY`](SW_DevRPiTTY). Our first `telex.json` might look like this:
+
+`{`
+  `"devices": {`
+    `"screen": {`
+      `"type": "screen",`
+      `"enable": true,`
+    `},`
+    `"myTTY": {`
+      `"type": "RPiTTY",       # Module name`
+      `"enable": true,         # switch it on`
+      `"pin_txd": 17,          # GPIO# for transmitted data`
+      `"pin_rxd": 18,          # GPIO# for received data`
+      `"baudrate": 50,         # speed`
+      `"coding": 0,            # TTY uses ITA code`
+    `},`
+    `"log": {`
+      `"type": "log",         # logfile is available`
+      `"enable": false,       # but disabled at the moment, maybe useful later...`
+      `"filename": "test.log"`
+    `},`
+`}`
