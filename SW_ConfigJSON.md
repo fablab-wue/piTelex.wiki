@@ -23,7 +23,7 @@ The global section that follows the device definitions consists of the following
 |wru\_replace\_always|false|false / true|if true, always replace Hardware-WRU by Software-WRU
 |wru\_fallback|||deprecated (replaced by wru\_replace\_always)
 |continue\_with\_no\_printer|true|false / true|if true, ignore missing / faulty printer device; if false, abort connections if teleprinter fails to start up
-|dial\_timeout|2.0|'+‘ / float (0.0...55.0)|idle time after last dialled digit to start dial process; if  ‚+‘, „plus-dialling“ selected, if ‚0‘, instant dialling is used (see note below)
+|dial\_timeout|2.0|'+‘ / float (0.0...55.0)|idle time after last dialled digit to start dial process; <br>if  ‚+‘, „plus-dialling“ selected, <br>if ‚0‘, instant dialling is used (see note below)
 
 
 > - **Instant dialling** is the classic dial method used in older piTelex versions. It's selected if the configured timeout is 0. In contrast > to the other methods, dialling is tried after every entered digit, i.e. incrementally.
