@@ -15,5 +15,6 @@ The following modules are available. The links in the table lead to a more detai
   | [ITelexSrv](SW_DevITelexSrv) | Server for i-Telex and Telnet protocol | all | BETA
   | [News](SW_DevNews) | TODO | all | ALPHA
   | [IRC](SW_DevIRC) | TODO | all | planned
+  | [Twitter](SW_DevTwitter) | connect to Twitter ||
   | [Eliza](SW_DevEliza) | TODO | all | RC
   | [Archive](SW_DevARchive) | | all |RC
