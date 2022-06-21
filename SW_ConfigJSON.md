@@ -13,4 +13,16 @@ Each device definition herein is again a named JSON object; the device names can
 
 followed by module-specific configuration parameters as explained in the [Summary of Config Params](SW_ConfigParams) and the respective [module description](SW).
 
+The global section that follows the device definitions consists of the following directives:
+
+| Parameter | Default | Values | Description|
+|-----------|---------|--------|------------|
+|debug|3|1 .... 5|Debug level (will be deprecated soon)
+|errorlog_path|error_log|string|Directory path for Error log
+|wru\_id|[none]|string|Software-WRU-ID
+|wru\_replace\_always|false|false / true|if true, always replace Hardware-WRU by Software-WRU
+|wru\_fallback|||deprecated (replaced by wru\_replace\_always)
+|continue\_with\_no\_printer|true|false / true|if true, ignore missing / faulty printer device; if false, abort connections if teleprinter fails to start up
+|dial\_timeout|2.0|'+‘ / float (0.0...55.0)|idle time after last dialled digit to start dial process; if  ‚+‘, „plus-dialling“ selected, if ‚0‘, instant dialling is used (see documentation in txDevMCP.md)
+
 
