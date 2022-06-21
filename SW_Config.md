@@ -7,7 +7,7 @@ To start piTelex, change to this directory and run the main routine `telex.py`:
     cd  ~/piTelex
     ./telex.py [args]
 
-`telex.py` has several command line args, which can be used to control a coarse subset of the possible configuration options. Fine grained configuration is done via the central configuration file, which defaults to 
+`telex.py` has several command line args, which can be used to control a coarse subset of the possible configuration options. Fine grained configuration is done via the central [configuration file](SW_ConfigJSON), which defaults to 
 
     ./telex.json
 
