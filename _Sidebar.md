@@ -12,35 +12,12 @@
 ### Software
 
 * [Overview](SW)
-<!--
-* __Modules:__
-  * [MCP](SW_DevMCP)
-    Handling common tasks
-  * [Screen](SW_DevScreen)
-    Type and display on screen
-  * [Log](SW_DevLog)
-    Log to file
-  * [CH340TTY](SW_DevCH340TTY)
-    USB serial interface
-  * [RPiTTY](SW_DevRPiTTY)
-    RPi GPIO interface
-  * [ED1000](SW_DevED1000)
-    Sound card interface
-  * [ITelexClient](SW_DevITelexClient)
-    i-Telex dial out
-  * [ITelexSrv](SW_DevITelexSrv)
-    i-Telex dial in
-  * [News](SW_DevNews)
-    News crawler
-  * [IRC](SW_DevIRC)
-    IRC client
-  * [Eliza](SW_DevEliza)
-    Fun Therapist -->
 * [Installation](SW_Install)
 * [Configuration](SW_Config)
   * [Command line parameters](SW_ConfigCmdLine)
   * [Configuration File](SW_ConfigJSON)
-    * [Summary of Config Params](SW_ConfigParams)
+  * [Modules](SW_Modules)
+  * [Summary of Config Params](SW_ConfigParams)
 
 ### Build Examples
 
