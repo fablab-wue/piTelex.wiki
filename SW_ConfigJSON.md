@@ -14,5 +14,3 @@ Each device definition herein is again a named JSON object; the device names can
 followed by module-specific configuration parameters as explained in the [Summary of Config Params](SW_ConfigParams) and the respective [module description](SW).
 
 
-
--- To be done....
