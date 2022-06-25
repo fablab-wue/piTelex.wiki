@@ -42,6 +42,10 @@ show\_info|false|false / true|if true, show additional info on screen
 show\_line|true|false / true|if true, show vertical border line „\|“ on screen
 
 ## Description
+The screen module lets you communicate with the connected teletype over ASCII-Terminal and Keyboard of the computer running piTelex.
+It can be accessed by the computer's display and keyboard connector or via ssh (Windows: PuTTY). Starting piTelex in foreground (from the shell) will lead you immediately to this interface, if configured. If piTelex is running in background, you can connect to the screnn aoutput by means of `screen` or `byobu`. See [Software installation](SW_Install) for details.
+
+This way the output of the TTY can be monitored and keystrokes can to the printer, which may consist of simple text or of commands to control the teletype:
 
 #### Quick keys for console operation:
 
