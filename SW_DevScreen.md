@@ -53,6 +53,7 @@ show\_line|true|false / true|if true, show vertical border line „\|“ on scre
 | @ | | WRU| Request answerback ("Kennungsgeber") from remote machine|
 | # | | ID | Send local answerback ("Kennungsgeber") |
 | _ | | ZV<br>LF| Line Feed |
+| % | | Bell |
 | $ | | | Expands to "The quick brown fox jumps over the lazy dog." |
 | `<backspace>` | |  | Expand to "e e e" |
 
