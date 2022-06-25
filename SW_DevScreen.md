@@ -42,12 +42,8 @@ show\_info|false|false / true|if true, show additional info on screen
 show\_line|true|false / true|if true, show vertical border line „\|“ on screen
 
 ## Description
-The screen module lets you communicate with the connected teletype over ASCII-Terminal and Keyboard of the computer running piTelex.
-It can be accessed by the computer's display and keyboard connector or via ssh (Windows: PuTTY). In most application cases, this module should be enabled.
-
-Starting piTelex in foreground (from the shell) will lead you immediately to this interface, if enabled. 
-
-If piTelex is running in background, you can connect to it's screen output by means of `screen` or `byobu`. See [Software installation](SW_Install) for details. 
+The screen module lets you communicate with the connected teletype over ASCII-terminal and keyboard of the computer running piTelex.
+It can be accessed directly over the computer's display and keyboard connectors or via ssh (Windows: PuTTY). In most application cases, this module should be enabled.
 
 This way the output of the TTY can be monitored and keystrokes can be sent to the printer. These keystrokes may consist of simple text, but may also contain commands to control the teletype:
 
@@ -105,6 +101,10 @@ Typing `<esc>`cli`<Enter>` gives access to a tiny command line interface. It pro
 | uptime | prints uptime since last reboot
 | w | lists logged in users
 
+
+> Note: Starting piTelex in foreground (from the shell) will lead you immediately to this interface, if enabled. 
+> 
+> If piTelex is running in background, you can connect to it's screen output by means of `screen` or `byobu`. See [Software installation (SW_Install) for details
 
 > Note: Most of these commands are not directly provided by device `Screen`, but because they will in most cases be used from the screen interface, they are described here for convenience.
 
