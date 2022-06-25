@@ -61,7 +61,7 @@ The RPi's built in UART cannot cope with 50 baud transmission speed. But, the co
 
 The module can operate together with a CCU (Fernschaltgerät, FSG); in this case, `pin_relay` is used to drive the relay which alters polarity depending on the connection state in TW39 mode. 
 
-The module can also be used to connect a teletype with V10 interface or 40mA current loop directly (CAUTION: DO NOT APPLY FULL LINE VOLTAGE TO THE TELETYPE. 24 Volts will be sufficient to feed the reulated current loop, see (HW_ILoop). A polarity relay is not applicable in this case; but when operating the machine e.g. as i-Telex-client, `pin_relay` drives a relay to switch on mains supply for the teletype on incoming/outgoing connections. This operation mode requires some additional features from [RPiCtrl-module](SW_Dev_RPiCtrl), especially `pin_button_lt` to achieve a "local" mode for the teletype.
+The module can also be used to connect a teletype with V10 interface or 40mA current loop directly (CAUTION: DO NOT APPLY FULL LINE VOLTAGE TO THE TELETYPE. 24 Volts will be sufficient to feed the reulated current loop, see [Hardware for ILoop](HW_ILoop). A polarity relay is not applicable in this case; but when operating the machine e.g. as i-Telex-client, `pin_relay` drives a relay to switch on mains supply for the teletype on incoming/outgoing connections. This operation mode requires some additional features from [RPiCtrl-module](SW_Dev_RPiCtrl), especially `pin_button_lt` to achieve a "local" mode for the teletype.
 
 ## Implementation
 
