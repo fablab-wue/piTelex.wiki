@@ -25,23 +25,6 @@ TODO...
 
 ### Config File Parameter
 
-| Param | Default | Description |
-| :--- | --- | :--- |
-| baudrate | 50 |
-| bytesize | 5 |
-| stopbits | 1.5 |
-| pin_txd | 17 |
-| pin_rxd | 27 |
-| pin_fsg_ns | 6 | connected to rxd
-| pin_rel | 22 |
-| pin_dir | 11 |
-| pin_oin | 10 |
-| pin_opt | 9 |
-| pin_sta | 12 |
-| inv_rxd | False |
-| inv_txd | False | not implemented yet
-| uscoding | False |
-| loopback | True |
 
 |Parameter| Default | Type/Range | Description|
 |---------|---------|------------|------------|
@@ -73,9 +56,9 @@ TODO...
 
 ## Description
 
-The build in UART of the RPi can’t handle 50 baud.
+This module is used to control TW39/V10 machines when connected via the corresponding [TW39](HW_ILoop) or [V.10](HW_V10) hardware  to the GPIO-Interface of a Raspberry Pi running Raspbian OS. It is not suitable for standard computers running Windows, MAC OS or Linux.
 
-The correct timing can be formed jitter-free with the library “PiGPIO”. Receiving can be handled by asynchronous callbacks implemented in this library. With this also a Linux based computer like the RPi can handle precise and reliable timings.
+The build in UART of the RPi can’t handle 50 baud. The correct timing can be formed jitter-free with the library “PiGPIO”. Receiving can be handled by asynchronous callbacks implemented in this library. This enables a Linux based computer like the RPi to handle precise and reliable timings.
 
 ## Implementation
 
