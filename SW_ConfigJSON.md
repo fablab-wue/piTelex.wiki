@@ -74,5 +74,7 @@ Let's say we just want to connect a Teletype over GPIO pins of a Raspberry Pi an
         },
       }
       # global directives
-      "errorlog_path" : local_errlog
+      "errorlog_path" : "local_errlog_dir"
     }
+
+Notice that the is a third device which configures and provides logging to a file. Logging can be simply switched on or off by altering the "enable"-parameter. This shows that you can have many more device entries in the configuration file, but piTelex will use only the "enabled" ones. A full blown example with further comments and explanations ban be found in the distribution.
