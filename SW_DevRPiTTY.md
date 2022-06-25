@@ -59,9 +59,9 @@ This module is used to control TW39/V10 machines connected via the corresponding
 
 The RPi's built in UART cannot cope with 50 baud transmission speed. But, the correct timing can be formed jitter-free with the library “PiGPIO”. Receiving can be handled by asynchronous callbacks implemented in this library. This enables a Linux based computer like the RPi to handle precise and reliable timings.
 
-The module can operate together with a CCU (Fernschaltgerät, FSG); in this case, `pin_relay` is used to drive the relay which alters polarity depending on the connection state in TW39 mode. 
+In TW39 mode, the module can operate together with a CCU (Fernschaltgerät, FSG); in this case, `pin_relay` is used to drive the relay which alters polarity depending on the connection state. 
 
-The module can also be used to connect a teletype with V10 interface or 40mA current loop directly (CAUTION: DO NOT APPLY FULL LINE VOLTAGE TO THE TELETYPE. 24 Volts will be sufficient to feed the reulated current loop, see [Hardware for ILoop](HW_ILoop). A polarity relay is not applicable in this case; but when operating the machine e.g. as i-Telex-client, `pin_relay` drives a relay to switch on mains supply for the teletype on incoming/outgoing connections. This operation mode requires some additional features from [RPiCtrl-module](SW_Dev_RPiCtrl), especially `pin_button_lt` to achieve a "local" mode for the teletype.
+The module can also be used to connect a teletype with V10 interface or 40mA current loop directly (CAUTION: DO NOT APPLY FULL LINE VOLTAGE TO THE TELETYPE directly. 24 Volts will be sufficient to feed the coil via regulated current loop, see [Hardware for ILoop](HW_ILoop). A polarity relay is not applicable in this case; but when operating the machine e.g. as i-Telex-client, `pin_relay` may be used to drive a relay to switch on mains supply for the teletype on incoming/outgoing connections. This operation mode requires some additional features from [RPiCtrl-module](SW_Dev_RPiCtrl), especially `pin_button_lt` to achieve a "local" mode for the teletype.
 
 ## Implementation
 
