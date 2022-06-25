@@ -88,8 +88,8 @@ Typing `<esc>CLI`Enter>` lets you enter a small command line interface to the co
 | port | prints configured i-telex port |
 | dev | prints the names of the enabled devices and the associated software modules |
 | exit | prints "bye" and leaves the cmdline interface |
-|------|-----------------------------------------|
-|      | Linux only commands |
+|||
+|      | ##### Linux only commands |
 | ipx | prints IP information
 | cpu | prints cpu load
 | mem | prints memory usage
