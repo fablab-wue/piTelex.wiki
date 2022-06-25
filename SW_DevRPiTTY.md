@@ -1,5 +1,4 @@
 # Device Module "RPiTTY"
-TODO...
 
 ## Module Information
 
