@@ -53,12 +53,12 @@ show\_line|true|false / true|if true, show vertical border line „\|“ on scre
 | @ | | WRU| Request answerback ("Kennungsgeber") from remote machine|
 | # | | ID | Send local answerback ("Kennungsgeber") |
 | _ | | ZV<br>LF| Line Feed |
-| % | | Bell |
+| % | | Bell | ring the bell of the connected teletype|
 | $ | | | Expands to "The quick brown fox jumps over the lazy dog." |
 | `<backspace>` | |  | Expand to "e e e" |
 
 #### More short commands
-As already described above, the following `<cmd>`s can be used, embedded between `<ESC>`and `<Enter>`:
+The following `<cmd>`s can be used, embedded between `<ESC>`and `<Enter>`:
 
 | cmd | Description|
 |-----|------------|
@@ -70,6 +70,32 @@ As already described above, the following `<cmd>`s can be used, embedded between
 | lorem | print 7 lines of blind text ("lorem·ipsum·dolor·sit·amet,·consectetur·adipisici·elit,..."
 | logo | print piTelex logo as Baudot Art (takes 8 lines) 
 | test | print 6 lines of ".-=x=-.-=x=-. ...."
+| date | print DateTime String|
+| cli | enter cmdline interface, see below
+
+
+#### Command line interface
+
+Typing `<esc>CLI`Enter>` lets you enter a small command line interface to the computer. It provides the following commands:
+
+| cmd | Description|
+|-----|------------|
+| whoami | prints "pitelex-cli"
+| wru | prints software answerback, if configured |
+| debug | prints configured debug level (deprecated)|
+| ping | :-) |
+| ip | prints IPV4-address and hostname |
+| port | prints configured i-telex port |
+| dev | prints the names of the enabled devices and the associated software modules |
+| exit | prints "bye" and leaves the cmdline interface |
+|------|-----------------------------------------|
+|      | Linux only commands |
+| ipx | prints IP information
+| cpu | prints cpu load
+| mem | prints memory usage
+| disk | prnts disk usage
+| uptime | prints uptime since last reboot
+| w | lists logged in users
 
 
 
