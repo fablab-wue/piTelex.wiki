@@ -57,6 +57,24 @@ show\_line|true|false / true|if true, show vertical border line „\|“ on scre
 | $ | | | Expands to "The quick brown fox jumps over the lazy dog." |
 | `<backspace>` | |  | Expand to "e e e" |
 
+#### More short commands
+As already described above, the following `<cmd>`s can be used, embedded between `<ESC>`and `<Enter>`:
+
+| cmd | Description|
+|-----|------------|
+| ry  | print 1 row of "ryryryry...."
+| fox | print "the quick brown fox jumps over the lazy dog"
+| pelze | print "kaufen sie jede woche vier gute bequeme pelze xy 1234567890"
+| abc | print "abc...xyz 12...90 .,-+=/()?'%"
+| a1 | print "a1b2c3d4....x4y5z%"
+| lorem | print 7 lines of blind text ("lorem·ipsum·dolor·sit·amet,·consectetur·adipisici·elit,..."
+| logo | print piTelex logo as Baudot Art (takes 8 lines) 
+| test | print 6 lines of ".-=x=-.-=x=-. ...."
+
+
+
+
+
 ## Implementation
 
 TODO
