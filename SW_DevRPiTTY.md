@@ -8,9 +8,9 @@ TODO...
 | System | Comments |
 | --- | --- |
 | RPi | All boards with Raspian
-| PC Linux | -
-| PC Windows | -
-| Mac | -
+| PC Linux | n/a
+| PC Windows | n/a
+| Mac | n/a
 
 ### Dependencies
 
@@ -56,9 +56,9 @@ TODO...
 
 ## Description
 
-This module is used to control TW39/V10 machines when connected via the corresponding [TW39](HW_ILoop) or [V.10](HW_V10) hardware  to the GPIO-Interface of a Raspberry Pi running Raspbian OS. It is not suitable for standard computers running Windows, MAC OS or Linux.
+This module is used to control TW39/V10 machines connected via the corresponding [TW39](HW_ILoop) or [V.10](HW_V10) hardware  to the GPIO-interface of a Raspberry Pi running Raspbian OS. It is not suitable for standard computers running Windows, MAC OS or Linux.
 
-The build in UART of the RPi can’t handle 50 baud. The correct timing can be formed jitter-free with the library “PiGPIO”. Receiving can be handled by asynchronous callbacks implemented in this library. This enables a Linux based computer like the RPi to handle precise and reliable timings.
+The RPi's built in UART cannot cope with 50 baud transmission speed. But, the correct timing can be formed jitter-free with the library “PiGPIO”. Receiving can be handled by asynchronous callbacks implemented in this library. This enables a Linux based computer like the RPi to handle precise and reliable timings.
 
 ## Implementation
 
