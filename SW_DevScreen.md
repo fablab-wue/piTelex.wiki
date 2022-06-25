@@ -105,7 +105,7 @@ Typing `<esc>`cli`<Enter>` gives access to a tiny command line interface. It pro
 
 > Note: Starting piTelex in foreground (from the shell) will lead you immediately to this interface, if enabled. 
 > 
-> If piTelex is running in background, you can connect to it's screen output by means of `screen` or `byobu`. See [Software installation (SW_Install) for details
+> If piTelex is running in background, you can connect to it's screen output by means of `screen` or `byobu`. See [Software installation](SW_Install) for details
 
 > Note: Most of these commands are not directly provided by device `Screen`, but because they will in most cases be used from the screen interface, they are described here for convenience.
 
