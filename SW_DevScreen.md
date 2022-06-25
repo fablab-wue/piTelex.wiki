@@ -76,7 +76,7 @@ The following `<cmd>`s can be used, embedded between `<ESC>`and `<Enter>`:
 
 #### Command line interface
 
-Typing `<esc>CLI`Enter>` lets you enter a small command line interface to the computer. It provides the following commands:
+Typing `<esc>CLI`Enter>` gives access to a tiny command line interface. It provides the following commands:
 
 | cmd | Description|
 |-----|------------|
@@ -89,7 +89,7 @@ Typing `<esc>CLI`Enter>` lets you enter a small command line interface to the co
 | dev | prints the names of the enabled devices and the associated software modules |
 | exit | prints "bye" and leaves the cmdline interface |
 |||
-|      | ##### Linux only commands |
+|      | **Linux only commands** |
 | ipx | prints IP information
 | cpu | prints cpu load
 | mem | prints memory usage
