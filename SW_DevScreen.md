@@ -76,7 +76,7 @@ The following `<cmd>`s can be used, embedded between `<ESC>`and `<Enter>`:
 
 #### Command line interface
 
-Typing `<esc>CLI`<Enter>` gives access to a tiny command line interface. It provides the following commands:
+Typing `<esc>`cli`<Enter>` gives access to a tiny command line interface. It provides the following commands:
 
 | cmd | Description|
 |-----|------------|
