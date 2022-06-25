@@ -1,5 +1,5 @@
 # Device Module "Screen"
-TODO...
+
 
 ## Module Information
 
@@ -98,7 +98,7 @@ Typing `<esc>`cli`<Enter>` gives access to a tiny command line interface. It pro
 | w | lists logged in users
 
 
-
+> Note: Most of these commands are not directly provided by device `Screen`, but because they will in most cases be used from the screen interface, they are described here for convenience.
 
 
 ## Implementation
