@@ -11,10 +11,10 @@ For FS200 / FS220 images see https://johanneskok.com/collection_rtty/FS200/examp
 | Name | Pin* | Description |
 | --- | --- | --- |
 | D1 | 2 | Transmit data (teletype out). The levels are  -5...-6V for SPACE and +5...6V for MARK.
-| D2 | 3 | Receive data (teletype in). The levels are  -5...0V for SPACE and +5...6V for MARK. Same V.10-card are not working with 0V for SPACE; they need at least -0.05V.
+| D2 | 3 | Receive data (teletype in). The levels are  -5...0V for SPACE and +5...6V for MARK. Some V.10-cards are not working with 0V for SPACE; they need at least -0.05V.
 | Betr.b. | 20 | If Telex is powered up, the "Beriebsbereit" (German for "ready for use") is set from 0V to +5V.
 | S2 | 4 | If LIN-button (equal to AT-button on FSG) is pressed S2 is set form  -5...-6V to +5...6V and line communication is active.
-| M2 | 5 | A rising edge (negative to positive) on M2 make a short beep sound. Other dependencies to this pin are not known. Some of the V.10-cards starts a permanent beep which can only be stopped ba power off.
+| M2 | 5 | A rising edge (negative to positive) on M2 makes a short beep sound. Other dependencies to this pin are not known. Some of the V.10-cards starts a permanent beep which can only be stopped by power off.
 | ARQ | 17 | This is used to request a saved message from teletype (not used in this project).
 | ? | 6 | A wire is connected to pin 6 in Sub-D-connector but not connected inside the V.10-card.
 | E... | 7, 9, 11, (12, 13, 14) | Ground

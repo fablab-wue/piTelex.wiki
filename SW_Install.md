@@ -122,7 +122,7 @@ This can be done in different ways:
      * Add at end `@reboot /home/pi/piTelex/telex.py -G`
        > Note: See [here](SW_ConfigCmdLine) for more args
 
-  1. **byobu** on systems running systemd (tested on Raspbian buster):
+  1. **systemd** with byobu (tested on Raspbian buster):
 
      * Make sure byobu and screen are installed: `sudo apt install screen byobu`
 

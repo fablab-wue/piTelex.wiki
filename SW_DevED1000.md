@@ -19,7 +19,7 @@ TODO...
 | --- | --- | --- |
 | pyaudio | pip install pyaudio | conda install pyaudio
 | numpy | ? | -included-
-| scypy | ? | -included-
+| scipy | ? | -included-
 
 ### Command Line Arguments
 

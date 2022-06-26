@@ -109,7 +109,7 @@ Screen|show\_ctrl|true|false / true|if true, show control sequences on screen
 Screen|show\_info|false|false / true|if true, show additional info on screen
 Screen|show\_line|true|false / true|if true, show vertical border line „\|“ on screen
 ||||
-ShellCmd|LUT|{}|dict|List of user defined commands to be executed in response to piTelex ESC commands; form: {„key1“: „cmd1“, „key2“: „cmd2“,..,..}. „cmd1“ will be executed after typing <ESC>key1<ENTER> a.s.o.. example: {„quick“: „echo the quick brown fox jumps“}; <ESC>quick<ENTER> gives the output „the quick brown fox jumps“; can be used for predefined commands like TP0/TP1 (turn off/on power for teleprinter)
+ShellCmd|LUT|{}|dict|Look-up table of user defined commands to be executed in response to piTelex ESC commands; form: {„key1“: „cmd1“, „key2“: „cmd2“,..,..}. „cmd1“ will be executed after typing <ESC>key1<ENTER> a.s.o.. example: {„quick“: „echo the quick brown fox jumps“}; <ESC>quick<ENTER> gives the output „the quick brown fox jumps“; can be used for predefined commands like TP0/TP1 (turn off/on power for teleprinter)
 ||||
 Terminal|portname|"/dev/ttyUSB0"|string|serial port used
 Terminal|baudrate|300|number|Baud rate

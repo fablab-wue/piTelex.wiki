@@ -18,7 +18,7 @@ Legend:
 
 ## Outgoing Call
 
-If the system is in standby ('idle mode') the FSG reduces the line current by switching a resistor serial to the teletype. A typical current is +5...7mA.
+If the system is in standby ('idle mode') the FSG reduces the line current by switching a resistor in series to the teletype. A typical current is +5...7mA.
 
 > Note: In the software this is detected as permanent low.
 

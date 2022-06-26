@@ -60,7 +60,7 @@ This adapter is handled by the software module [RPiTTY](SW_DevRPiTTY).
 
 The settings in the file `telex.json` have to be adapted:
 
-```JSON
+```JSONC
 ...
    "RPiTTY": {
       "type": "RPiTTY",

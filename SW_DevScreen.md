@@ -57,6 +57,7 @@ This way the output of the TTY can be monitored and keystrokes can be sent to th
 | @ | | WRU| Request answerback ("Kennungsgeber") from remote machine|
 | # | | ID | Send local answerback ("Kennungsgeber") |
 | _ | | ZV<br>LF| Line Feed |
+| \ | | WR<br>CR| Carriage Return |
 | % | | Bell | ring the bell of the connected teletype|
 | $ | | | Expands to "The quick brown fox jumps over the lazy dog." |
 | `<backspace>` | |  | Expand to "e e e" |

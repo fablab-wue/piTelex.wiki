@@ -60,7 +60,7 @@ Most ED1000 teletypes interpret no-carrier as 'space' if no connection is active
 The FAG200 tests the line on power up and signals an error if no carrier is present.
 To send always a carrier (also at idle times) set the flag `zcarrier` in piTelex.json to `true`.
 
-```JSON 
+```JSONC
 {
 "devices": {
     "ED1000": {

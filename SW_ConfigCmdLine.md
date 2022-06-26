@@ -2,11 +2,11 @@
 
 `telex.py` as the main routine of piTelex can be called with a bunch of cmdline parameters.
 These are primarily meant for temporary overriding or generation of the main configuration file, which defaults to `telex.json`.
-Your final configuration should be represented by this file, so that specifying command line arguments should be obsolete, except perhaps `-c`to specify the correct config file (this could be necessary e.g. if you plan to run more than one instance of pitelex from the same account).
+Your final configuration should be represented by this file, so that specifying command line arguments should be obsolete, except perhaps `-c` to specify the correct config file (this could be necessary e.g. if you plan to run more than one instance of pitelex from the same account).
 
 Below is a list of all command line parameters together with a short explanation, as well as a link to further corresponding documentation.
 
-> Please don't get angry if the doc's for your favourite topic isn't yet finished; it's all work in progress, but we are trying to get better :-)
+> Please don't get angry if the docs for your favourite topic aren't yet finished; it's all work in progress, but we are trying to get better :-)
 
 ### piTelex Arguments 
 

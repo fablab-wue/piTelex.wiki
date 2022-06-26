@@ -39,7 +39,7 @@ Working supply voltages with interfaces above:
 
 **TODO** More Details...
 
-## Test and Maintanace Power Supply
+## Test and Maintenance Power Supply
 
 <img src="img/TelexPowerTest.png" width="730px">
 

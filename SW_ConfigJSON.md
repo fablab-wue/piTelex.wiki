@@ -55,7 +55,7 @@ If `commentjson` is installed, the file may contain comments according to `comme
 ### Minimalistic example
 
 Let's say we just want to connect a Teletype over GPIO pins of a Raspberry Pi and 'chat' with it using the computers screen and keyboard, we need two modules, [`screen`](SW_DevScreen) and [`RPiTTY`](SW_DevRPiTTY). Our first `telex.json` might look like this:
-```JSON
+```JSONC
 ...
     {
       # devices section

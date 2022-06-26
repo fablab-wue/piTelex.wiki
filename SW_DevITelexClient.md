@@ -27,7 +27,6 @@ Use 0 for PORT to disable the server
 
 | Param | Default | Description |
 | :--- | --- | :--- |
-| tns_host | 'sonnibs.no-ip.org'
 | tns_port | 11811
 | userlist | 'userlist.csv'
 
