@@ -81,8 +81,6 @@ The following `<cmd>`s can be used, embedded between `<ESC>`and `<Enter>`:
 
 
 #### Command line interface
-(provided by Module MCP)
-
 Typing `<esc>`cli`<Enter>` gives access to a tiny command line interface. It provides the following commands:
 
 | cmd | Description|
@@ -104,7 +102,17 @@ Typing `<esc>`cli`<Enter>` gives access to a tiny command line interface. It pro
 | uptime | prints uptime since last reboot
 | w | lists logged in users
 
+#### Reading files
+`read <file>` allows for reading and inserting the contents of a file.
 
+The following file types are recognized:
+| Extension | Description|
+|-|-|
+.txt | ASCII Text in UTF-8 encoding
+.pix |
+.pox |
+.bin | 
+...To be continued...
 
 > Note: Starting piTelex in foreground (from the shell) will lead you immediately to this interface, if enabled. 
 > 
