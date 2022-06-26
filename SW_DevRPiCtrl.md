@@ -75,7 +75,7 @@ To make use of its functions, create a device entry in the config file (Default:
    * WB_A - LED lit in states A and WB
 
 
-* `pin_LED_status_[R|G]` are meant to connect to a dual LED (red/green) which can give more detailed information of piTelex' states by combination of different brightness levels of the two LED colors. 
+* `pin_LED_status_[R|G]` are meant to connect to a dual LED (red/green) which delivers more detailed information about piTelex' states by combination of different brightness levels of the two LED colors. 
 
 > Hint: All LED's must have a resistor of 500-1000 ohms in series, depending on the LED type.
 
