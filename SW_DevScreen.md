@@ -112,6 +112,7 @@ The following file types are recognized:
 .pix |
 .pox |
 .bin | 
+.ls  |
 ...To be continued...
 
 > Note: Starting piTelex in foreground (from the shell) will lead you immediately to this interface, if enabled. 
