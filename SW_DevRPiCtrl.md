@@ -58,13 +58,13 @@ To make use of its functions, create a device entry in the config file (Default:
 
 Especially when using piTelex without a CCU, its functions (and UI) must be replicated by piTelex.
 
-* `pin_button_[AT|ST|LT]`: Pressing pushbuttons connected from these pins to ground will put piTelex in the respective state:
+* `pin_button_[AT|ST|LT]`: Pressing pushbuttons connected from these pins to ground will switch piTelex to the corresponding state:
   AT to start an outgoing call, ST to end a connection, LT to enter local mode.
 
 * If dialing with number switch, it can be connected to `pin_number_switch`.
   > Hint: Set `pin_number_switch` of module RPiTTY to -1 in this case.
 
-* button_1T is a special variation of the above buttons. Pressing it repeatedly will cycle through the states AT,ST,LT,off
+* `button_1T` is a special variation of the above buttons. Pressing it repeatedly will cycle through the states AT,ST,LT,off
 
 * `pin_LED_[WB|A|WB_A]` allow to connect LED's for signalisation of the respective states 
 
@@ -72,8 +72,12 @@ Especially when using piTelex without a CCU, its functions (and UI) must be repl
    * A  - Active (Connected or in local mode)
    * WB_A - LED lit in states A and WB
 
-  > Hint: The LED's must have a resistor of 500-1000 ohms in series, depending on the LED type.
 
+* `pin_LED_status_[R|G]` are meant to connect to a dual LED (red/green) which can give more detailed information of piTelex states by combination of different brightness of the two LED colors. 
+
+> Hint: All LED's must have a resistor of 500-1000 ohms in series, depending on the LED type.
+
+* `pin_button_U[1..4]: Pressing pushbuttons connected from these pins to ground will output the corresponding text defined in `text_button_U[1..4].
 
 
 
