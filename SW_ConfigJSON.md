@@ -11,7 +11,7 @@ The file consists of a mandatory dictionary of devices which are under control o
 
 Each device definition herein is again a named JSON object; the device names can be chosen freely, e.g. `myFavouriteTeletype`or whatever name you prefer. 
 
-> Note: It is common to give the devices the names of the corresponding modules, as long as there is no conflict with other definitions.
+> Note: It is common practice to give the devices the names of the corresponding modules, as long as there is no conflict with other definitions.
 
 Furthermore, there are two mandatory properties for each device:
 
