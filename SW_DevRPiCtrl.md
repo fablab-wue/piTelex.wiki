@@ -54,9 +54,11 @@ None.
 ## Description
 
 This module is only useful when running PiTelex on  a RPi, and contains no hardware driver like RPiTTY; in fact, it enables the use of several GPIO-pins of the RPi for extended control.
+
+Especially when using piTelex without a CCU, its functions (and UI) must be replicated by piTelex. This module provides you with the required features.
+
 To make use of its functions, create a device entry in the config file (Default: RPiCtrl) that points to this module and enable it.
 
-Especially when using piTelex without a CCU, its functions (and UI) must be replicated by piTelex.
 
 * `pin_button_[AT|ST|LT]`: Pressing pushbuttons connected from these pins to ground will switch piTelex to the corresponding state:
   AT to start an outgoing call, ST to end a connection, LT to enter local mode.
