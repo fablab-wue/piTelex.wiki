@@ -75,7 +75,7 @@ The following `<cmd>`s can be used, embedded between `<ESC>`and `<Enter>`:
 | logo | print piTelex logo as Baudot Art (takes 8 lines) 
 | test | print 6 lines of ".-=x=-.-=x=-. ...."
 | date | print DateTime String|
-| font | In font mode, all entered characters  are recoded and can be <br>punched to tape in a human-readable baudot-art representation
+| font | enter font mode. In font mode, all entered characters  are recoded so that they can be <br>punched to tape in a human-readable baudot-art representation
 | cli | enter cmdline interface, see below
 
 
