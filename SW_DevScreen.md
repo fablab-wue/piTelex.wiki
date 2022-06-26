@@ -76,10 +76,12 @@ The following `<cmd>`s can be used, embedded between `<ESC>`and `<Enter>`:
 | test | print 6 lines of ".-=x=-.-=x=-. ...."
 | date | print DateTime String|
 | font | enter font mode. In font mode, all entered characters  are recoded so that they can be <br>punched to tape in a human-readable baudot-art representation
+| read <file> | read, if necessary convert, and print the contents of <file>, see below
 | cli | enter cmdline interface, see below
 
 
 #### Command line interface
+(provided by Module MCP)
 
 Typing `<esc>`cli`<Enter>` gives access to a tiny command line interface. It provides the following commands:
 
@@ -101,6 +103,7 @@ Typing `<esc>`cli`<Enter>` gives access to a tiny command line interface. It pro
 | disk | prnts disk usage
 | uptime | prints uptime since last reboot
 | w | lists logged in users
+
 
 
 > Note: Starting piTelex in foreground (from the shell) will lead you immediately to this interface, if enabled. 
