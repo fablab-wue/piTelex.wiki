@@ -9,7 +9,11 @@ Path and file name can be overriden by [command line parameter](SW_ConfigCmdLine
 
 The file consists of a mandatory dictionary of devices which are under control of piTelex, followed by an (optional) global section containing some steering variables / settings. The device dictionary object has the name `devices{}`. 
 
-Each device definition herein is again a named JSON object; the device names can be chosen freely, e.g. `myFavouriteTeletype`or whatever name you prefer. Furthermore, there are two mandatory properties for each device:
+Each device definition herein is again a named JSON object; the device names can be chosen freely, e.g. `myFavouriteTeletype`or whatever name you prefer. 
+
+> Note: It is common to give the devices the names of the corresponding modules, as long as there is no conflict with other definitions.
+
+Furthermore, there are two mandatory properties for each device:
 
    * `type : <ModuleName>` points to the corresponding [software module](SW) for the device
    * `enabled : true | false` determines wether piTelex recognizes the device entry or not
@@ -51,7 +55,8 @@ If `commentjson` is installed, the file may contain comments according to `comme
 ### Minimalistic example
 
 Let's say we just want to connect a Teletype over GPIO pins of a Raspberry Pi and 'chat' with it using the computers screen and keyboard, we need two modules, [`screen`](SW_DevScreen) and [`RPiTTY`](SW_DevRPiTTY). Our first `telex.json` might look like this:
-
+```JSON
+...
     {
       # devices section
       "devices": {
@@ -76,5 +81,6 @@ Let's say we just want to connect a Teletype over GPIO pins of a Raspberry Pi an
       # global directives
       "errorlog_path" : "local_errlog_dir"
     }
-
-Te third device `messages` configures and provides logging to a file. Logging can be simply switched on or off by altering the "enable"-parameter. This shows that you can have many more device entries in the configuration file, but piTelex will use only the "enabled" ones. A full blown example with further comments and explanations can be found in the code repository.
+...
+```
+The third device `messages` configures and provides logging to a file. Logging can be simply switched on or off by altering the "enable"-parameter. This shows that you can have many more device entries in the configuration file, but piTelex will use only the "enabled" ones. A full blown example with further comments and explanations can be found in the code repository.
