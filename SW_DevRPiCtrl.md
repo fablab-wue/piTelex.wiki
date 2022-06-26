@@ -33,8 +33,6 @@ None.
 |pin\_button\_LT|0|number|GPIO# of button LT (optional) Button connects to GND
 |pin\_button\_1T|0|number|GPIO# of Single button (optional), press button 1T repeatedly to cycle through states Offline,  Active, WB
 |||||
-|pin\_button\_U1|0|number|GPIO# of button user1 (optional) Button connects to GND
-|||||
 |pin\_LED\_A|0|number|GPIO# of LED indicating state „A“ ; LED connects to GND (1kOhm in series!)
 |pin\_LED\_WB|0|number|GPIO# of LED indicating state „WB“ ; LED connects to GND  
 |pin\_LED\_WB\_A|0|number|GPIO# of LED indicating state „WB\_A“  ; LED connects to GND (1kOhm in series!)
@@ -44,6 +42,7 @@ None.
 |pin\_power|0|number|GPIO# of pin used to switch off teletype power for power saving
 |inv\_power|false|false / true|If true, use inverted signal on pin
 |||||
+|pin\_button\_U1|0|number|GPIO# of button user1 (optional) Button connects to GND
 |text\_button\_U1|"RY"|string|text to print if button user1 is pressed
 |pin\_button\_U2|0|number|GPIO# of button user2 (optional) Button connects to GND
 |text\_button\_U2|"RYRY ... RY"|string|Text associated with button user2
@@ -58,11 +57,24 @@ This module is only useful when running PiTelex on  a RPi, and contains no hardw
 To make use of its functions, create a device entry in the config file (Default: RPiCtrl) that points to this module and enable it.
 
 Especially when using piTelex without a CCU, its functions (and UI) must be replicated by piTelex.
-To the `pin_button_[AT|ST|LT]` you can connect pushbuttons (to ground of the RPi). Pressing them will put piTelex in the respective state:
-AT to start an outgoing call, ST to end a connection, LT to enter local mode.
-If dialing with number switch, it can be connected to `pin_number_switch`.
-> Hint: Set `pin_number_switch`of module RPiTTY to -1 in this case.
-button_1T is a special variation f the above buttons. Pressing it repeatedly will switch through the states AT,ST,LT,off
+
+* `pin_button_[AT|ST|LT]`: Pressing pushbuttons connected from these pins to ground will put piTelex in the respective state:
+  AT to start an outgoing call, ST to end a connection, LT to enter local mode.
+
+* If dialing with number switch, it can be connected to `pin_number_switch`.
+  > Hint: Set `pin_number_switch` of module RPiTTY to -1 in this case.
+
+* button_1T is a special variation of the above buttons. Pressing it repeatedly will cycle through the states AT,ST,LT,off
+
+* `pin_LED_[WB|A|WB_A]` allow to connect LED's for signalisation of the respective states 
+
+   * WB - ready to dial ("Wählbereitschaft")
+   * A  - Active (Connected or in local mode)
+   * WB_A - LED lit in states A and WB
+
+  > Hint: The LED's must have a resistor of 500-1000 ohms in series, depending on the LED type.
+
+
 
 
 
