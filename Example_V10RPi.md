@@ -1,6 +1,6 @@
 # Example with V.10 at Raspberry Pi
 
-The teletypes TeKaDe FS200Z typically have a V.10 interface. The teletypes FS220Z have normally installed a TW39 interface (with ADo8 plug) but this can be exchanged by a V.10 interface which is provided by some military shops.
+The teletypes TeKaDe FS200Z typically have a V.10 interface. The teletypes FS220Z are normally equipped with a TW39 interface (with ADo8 plug) but this can be exchanged by a V.10 interface which is provided by some military shops.
 
 The V.10 interface cable is provided with a 25 pin Sub-D male plug.
 
@@ -56,9 +56,9 @@ With duplex protocol switch set to __HDx__ and using the adapter with diodes the
 
 For piTelex installation see [SW_Install](SW_Install)
 
-This adapter is handles by the software module [RPiTTY](SW_DevRPiTTY).
+This adapter is handled by the software module [RPiTTY](SW_DevRPiTTY).
 
-The settings in the file `telex.json` has to be adapted:
+The settings in the file `telex.json` have to be adapted:
 
 ```JSON
 ...
@@ -87,7 +87,7 @@ Start the program `telex.py` with no arguments on RPi-Linux:
 
 ### i-Telex Connection
 
-To use the i-Telex communication module start the program with the additional `-I` option:
+To use the i-Telex communication module start the program with the additional `-I` option (or enable in config file):
 
     python3 telex.py -I 2342
 
