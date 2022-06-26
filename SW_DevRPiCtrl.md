@@ -77,7 +77,7 @@ Especially when using piTelex without a CCU, its functions (and UI) must be repl
 
 > Hint: All LED's must have a resistor of 500-1000 ohms in series, depending on the LED type.
 
-* `pin_button_U[1..4]`: Pressing pushbuttons connected from these pins to ground will output the corresponding text defined in `text_button_U[1..4]`.
+* `pin_button_U[1..4]` Allow you to create hardware shortcut buttons. Pressing pushbuttons connected from these pins to ground will output the corresponding text defined in `text_button_U[1..4]`.
 
 
 
