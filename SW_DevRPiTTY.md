@@ -59,7 +59,7 @@ This module is used to control TW39/V10 machines connected via the corresponding
 
 The RPi's built in UART cannot cope with 50 baud transmission speed. But, the correct timing can be formed jitter-free with the library “PiGPIO”. Receiving can be handled by asynchronous callbacks implemented in this library. This enables a Linux based computer like the RPi to handle precise and reliable timings.
 
-In TW39 mode, the module can operate together with a CCU (Fernschaltgerät, FSG); in this case, `pin_relay` drives a relay which alters polarity depending on the connection state (see [HW_ILoop](HW_ILoop). 
+In TW39 mode, the module can operate together with a CCU (Fernschaltgerät, FSG); in this case, `pin_relay` drives a relay which alters polarity depending on the connection state (see [HW_ILoop](HW_ILoop)). 
 
 The module can also be used to connect a teletype with 40mA current loop directly (CAUTION: DO NOT APPLY FULL LINE VOLTAGE TO THE TELETYPE! 24 Volts will be sufficient to feed the coil via regulated current loop, see [HW_ILoop](HW_ILoop). A polarity relay is not applicable in this case; but when operating the machine e.g. as i-Telex-client, `pin_relay` may be used to drive a relay to switch on mains supply for the teletype on incoming connections and outgoing connections dialled via number switch. This operation mode requires some additional features from [RPiCtrl-module](SW_Dev_RPiCtrl), especially `pin_number_switch`, `pin_button_at`, `pin_button_st` and `pin_button_lt` (see there).
 
