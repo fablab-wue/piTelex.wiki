@@ -52,8 +52,7 @@ Start the program with arguments -E on RPi:
     
     telex.py -E -I 2342
 
-> Note: The argument -I is to start the i-Telex [client](SW_DevITelexClient) and [server](SW_DevITelexSrv) at port 2342.
-> For more args see[SW_ConfigCmdLine](SW_ConfigCmdLine).
+> Note: The argument -I is to start the i-Telex [client](SW_DevITelexClient) and [server](SW_DevITelexSrv) at port 2342.  For more args see[SW_ConfigCmdLine](SW_ConfigCmdLine).
 
 ### Settings for FAG200
 
