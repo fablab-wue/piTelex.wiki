@@ -14,7 +14,7 @@ Below is a list of all command line parameters together with a short explanation
 | arg<br>short| arg<br>long      | Description                                                 | default | See also                       |
 |-------------|------------------|-------------------------------------------------------------|---------|--------------------------------|
 | `-G`        | `--RPiTW39`      | enable GPIO on RPi <br>with TW39 teletype                   | `false` | [RPiTTY](SW_DevRPiTTY)         |
-| `-C`        | `--RPiCtrl`      | enable RPi button controls and LEDs                         | `false` | [RPiCtrl](SW_DevRPiCtrl        |
+| `-C`        | `--RPiCtrl`      | enable RPi button controls and LEDs                         | `false` | [RPiCtrl](SW_DevRPiCtrl)        |
 | `-X`        | `--terminal`     | set serial terminal device (8-bit ASCII)                    | `none`  | [Terminal](SW_DevTerminal)     |
 | `-Y <TTY>`  | `--tty <TTY>`    | use CH340 USB adapter <TTY> <br> with teletype w/o dialling | `none`  | [CH340TTY](SW_DevCH340TTY)     |
 | `-W <TTY>`  | `--ttyTW39 <TTY>`| use CH340 USB adapter <TTY> <br> with TW39 teletype (pulse dial) | `none`| [CH340TTY](SW_DevCH340TTY)     |
