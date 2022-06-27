@@ -54,7 +54,7 @@ This way the output of the teletype can be monitored and keystrokes can be sent 
 | `<Insert>` | `<ESC>`at`<enter>` | AT | start outgoing call ("**A**nruf-**T**aste") |
 | `<Del>` | `<ESC>`st`<enter>` | ST | end an (outgoing) call ("**S**chluss-**T**aste") |
 | `<Home>` | `<ESC>`lt`<enter>` | LT | enter local mode ("**L**okal-**T**aste")  |
-| `Ctrl-C``Ctrl-C` | `<ESC>`exit`<enter>` |   Stop piTelex | |
+| `Ctrl-C` | `<ESC>`exit`<enter>` |   Stop piTelex | |
 | @ | | WRU| Request answerback ("Kennungsgeber") from remote machine|
 | # | | ID | Send local answerback ("Kennungsgeber") |
 | _ | | ZV<br>LF| Line Feed |
