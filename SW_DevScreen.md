@@ -100,7 +100,7 @@ Typing `<esc>`cli`<Enter>` gives access to a tiny command line interface. It pro
 | ipx | prints IP information
 | cpu | prints cpu load
 | mem | prints memory usage
-| disk | prnts disk usage
+| disk | prints disk usage
 | uptime | prints uptime since last reboot
 | w | lists logged in users
 
