@@ -45,7 +45,7 @@ show\_line|true|false / true|if true, show vertical border line „\|“ on scre
 The screen module lets you communicate with the connected teletype over ASCII-terminal and keyboard of the computer running piTelex.
 It can be accessed directly over the computer's display and keyboard connectors or via ssh (Windows: PuTTY). In most application cases, this module should be enabled.
 
-This way the output of the TTY can be monitored and keystrokes can be sent to the printer. These keystrokes may consist of simple text, but may also contain commands to control the teletype:
+This way the output of the teletype can be monitored and keystrokes can be sent to the printer. These keystrokes may consist of simple text, but may also contain commands to control the teletype:
 
 #### Quick keys for console operation:
 
@@ -54,6 +54,7 @@ This way the output of the TTY can be monitored and keystrokes can be sent to th
 | `<Insert>` | `<ESC>`at`<enter>` | AT | start outgoing call ("**A**nruf-**T**aste") |
 | `<Del>` | `<ESC>`st`<enter>` | ST | end an (outgoing) call ("**S**chluss-**T**aste") |
 | `<Home>` | `<ESC>`lt`<enter>` | LT | enter local mode ("**L**okal-**T**aste")  |
+|     | `<ESC>`exit`<enter>` |   Stop piTelex |(same as `Ctrl-C` `Ctrl-C`|
 | @ | | WRU| Request answerback ("Kennungsgeber") from remote machine|
 | # | | ID | Send local answerback ("Kennungsgeber") |
 | _ | | ZV<br>LF| Line Feed |
