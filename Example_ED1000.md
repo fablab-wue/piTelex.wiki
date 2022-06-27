@@ -21,8 +21,8 @@ Only 5 passive electronic components are needed to connect the USB-sound-card to
 
 <img src="img/ED1000Cable1.jpg" width="320px"> <img src="img/ED1000Cable2.jpg" width="320px">
 
-The USB-sound-card with cable was cutted off and soldered direct to the electronic components.
-The ADo8-cable-plug has a little space to cover the passive electronic components.
+The USB-sound-card with cable was cutted off and soldered directly to the electronic components.
+The ADo8-cable-plug has a little room to cover the passive electronic components.
 
 ### TRRS Adapter Example
 
@@ -34,9 +34,9 @@ Same USB-sound-cards are available with a TRRS-plug. The ADo8-wall-plug holds a 
 
 <img src="img/ED1000Case1.jpg" width="320px"> <img src="img/ED1000Case2.jpg" width="320px">
 
-There are Raspberry Pi cases available with extra space for a modified ADo8 plug. It's also space for the USB-sound-card and the passive electronic components.
+There are Raspberry Pi cases available with extra space for a modified ADo8 plug. There is room for the USB-sound-card and the passive electronic components, too.
 
-An other variant with the same case but with a compact USB soundcard:
+Another variant with the same case but with a compact USB soundcard:
 
 <img src="img/ED1000CaseB1.jpg" width="320px"> <img src="img/ED1000CaseB2.jpg" width="320px"> <img src="img/ED1000CaseB3.jpg" width="320px">
 
@@ -46,7 +46,7 @@ An other variant with the same case but with a compact USB soundcard:
 
 For Installation see [SW_Install](SW_Install)
 
-This electronic is handles by the software module [ED1000](SW_DevED1000).
+This electronic is handled by the software module [ED1000](SW_DevED1000).
 
 Start the program with arguments -E on RPi:
     
