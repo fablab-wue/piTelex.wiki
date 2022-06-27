@@ -78,7 +78,7 @@ The following `<cmd>`s can be used, embedded between `<ESC>`and `<Enter>`:
 | test | print 6 lines of ".-=x=-.-=x=-. ...."
 | date | print DateTime String|
 | font | enter font mode. In font mode, all entered characters  are recoded so that they can be <br>punched to tape in a human-readable baudot-art representation
-| read <file> | read, if necessary convert, and print the contents of <file>, see below
+| read <file> | read, if necessary convert, and print the contents of `<file>`, see below
 | cli | enter cmdline interface, see below
 
 
