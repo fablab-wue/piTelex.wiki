@@ -42,7 +42,7 @@ TODO...
 |zcarrier|false|false / true|If true, piTelex will send continous A level in idle state. Most teleprinters don‘t need this.
 
 ## Description
-This module is used for more modern teletypes which use the [ED1000 protocol](P_ED1000). It makes use of a sound card (either built in PC soundcard or some cheap usb cards available for about 10$ to set up the freqency driven connection to the ED100 printer.
+This module is needed to connect to more modern teletypes which use the [ED1000 protocol](P_ED1000). It makes use of a sound card (either built in PC soundcard or some cheap usb cards available for about 10$ to set up the freqency driven connection to the ED100 printer.
 
 It is essential to identify the correct device index of your sound card. To find it out, there is a small helper script in the ED1000 subdirectory of piTelex. The output of
 
