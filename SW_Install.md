@@ -88,6 +88,12 @@
 * If using the software module for ED1000, install additional python libs:
 
       sudo pip3 install numpy scipy pyaudio
+
+      * Detect your soundcard (must be plugged in...):
+        sudo python3 ~/piTelex/ED1000/audiotest.py
+        should yield the ID of the soundcard. 
+      
+      * Enable ED1000 module in the config file and set the appropriate `device_id` of your soundcard
       
 * Download piTelex repository from GITHUB:
       
