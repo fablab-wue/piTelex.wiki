@@ -27,21 +27,30 @@ TODO...
     --ED1000
 
 ### Config File Parameter
-
-| Param | Default | Description |
-| :--- | --- | :--- |
-| devindex | None |
-| baudrate | 50 |
-| send_f0 | 500 |
-| send_f1 | 700 |
-| recv_f0 | 2250 |
-| recv_f1 | 3150 |
-| zcarrier | False |
+| Param | Default | Range / Type | Description|
+|-------|---------|--------------|------------|
+|recv\_squelch|100|positive integer|Defines the power threshold below which the filter output for A/Z level is ignored; if needed, can be determined experimentally using helper script ED1000/squelch\_check.py (see docstring inside).
+|recv\_debug|false|false / true|If true, output recv\_debug.log file inside which the repective filter power output levels for every sample are recorded. Use only for debugging (file will grow quickly).
+|send\_WB\_pulse|false|false / true|If true, send pulse to signal ready-to-dial condition like with the current interface.
+|unres\_threshold|100|positive integer|Duration in ms that piTelex waits for the teleprinter, after it started sending Z level, until the teleprinter returns the Z level to signal readiness state. Raise if the teleprinter needs more time to start up for special setups, e.g. when switching mains using ESC-TP0/TP1 commands.
+|recv\_f0|2250|number|RX frequency 0 in Hz (A level)
+|recv\_f1|3150|number|RX frequency 1 in Hz (Z level)
+|devindex|null|null or positive integer (0 included)|pyaudio‘s device index for the intended audio device; use ED1000/audiotest.py to list currently available devices.
+|baudrate|50|50, 75, 100|Baud rate
+|send\_f0|500|number|TX frequency 0 in Hz (A level)
+|send\_f1|700|number|TX frequency 1 in Hz (Z level)
+|zcarrier|false|false / true|If true, piTelex will send continous A level in idle state. Most teleprinters don‘t need this.
 
 ## Description
 
 TODO
+   * Detect your soundcard (must be plugged in...):
 
+        sudo python3 ~/piTelex/ED1000/audiotest.py
+
+     should yield the ID of the soundcard. 
+      
+      * Enable ED1000 module in the config file and set the appropriate `device_id` of your soundcard
 
 #### Hints (from Björn):
 
