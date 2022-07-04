@@ -8,8 +8,8 @@ TODO...
 
 | System | Comments |
 | --- | --- |
-| RPi | unknown
-| PC Linux | unknown
+| RPi | ok
+| PC Linux | ok
 | PC Windows | BETA working
 | Mac | unknown
 
