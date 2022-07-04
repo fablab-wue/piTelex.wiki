@@ -18,8 +18,8 @@ TODO...
 | Python<br>Module | Install | Anaconda |
 | --- | --- | --- |
 | pyaudio | pip install pyaudio | conda install pyaudio
-| numpy | ? | -included-
-| scipy | ? | -included-
+| numpy | pip install numpy | -included-
+| scipy | pip install scipy | -included-
 
 ### Command Line Arguments
 
@@ -42,22 +42,18 @@ TODO...
 |zcarrier|false|false / true|If true, piTelex will send continous A level in idle state. Most teleprinters don‘t need this.
 
 ## Description
+This module is used for more modern teletypes which use the [ED1000 protocol](P_ED1000). It makes use of a sound card (either built in PC soundcard or some cheap usb cards available for about 10$ to set up the freqency driven connection to the ED100 printer.
 
-TODO
-   * Detect your soundcard (must be plugged in...):
+It is essential to identify the correct device index of your sound card. To find it out, there is a small helper script in the ED1000 subdirectory of piTelex. The output of
 
         sudo python3 ~/piTelex/ED1000/audiotest.py
 
-     should yield the ID of the soundcard. 
-      
-      * Enable ED1000 module in the config file and set the appropriate `device_id` of your soundcard
+should yield the ID of the soundcard. In the configuration file, enable the module ED1000 and set `devindex` to the ID of your sound card.
 
-#### Hints (from Björn):
+Furthermore, it is essential that the volume of the sound card is set to an appropriate level (can be done under linux via `alsamixer`) as well as sufficient input sensitivity of the recording channel (also check wether the correct channel has been selected).
 
-Bei ED1000 am PC muss ggf. noch die richtige Audioquelle ermittelt und konfiguriert werden. Dazu gibt es das Hilfsskript `ED1000/audiotest.py`, damit kann man ermitteln, ob pyaudio funktioniert und man bekommt eine Liste aller für pyaudio sichtbaren Audiogeräte. 
-Weiterhin wichtig ist, dass das Gerät im Mixer laut genug eingestellt ist (z.B. mit alsamixer, F6 zum Auswählen des Geräts) und als Aufnahmequelle der entsprechende Kanal ausgewählt und laut genug ist. Automatischer Krimskrams wie "auto gain control" sollten aus sein. Meist funktioniert es dann direkt, falls nicht gibt es noch ein Hilfsskript, mit dem man gute Werte für die Rauschunterdrückung (recv_squelch) schätzen kann.
-Dann gibt es noch unres_threshold -- das ist die Reaktionszeit der Hardware auf den Online-Befehl. Das muss typischerweise dann erhöht werden, wenn du eine "Sparschaltung" benutzt. Am PC wohl eher unwahrscheinlich.
-Dann gibt's noch eine Möglichkeit, ALSA zum beidseitigen Mithören des Audiosignals bei laufendem piTelex aufzusetzen. Ggf. auch gut zur Fehlersuche.
+For fine tuning, there is another helper script `recv_squelch` which allows for alignment of noise suppression.
+
 
 ## Implementation
 
