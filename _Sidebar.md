@@ -18,6 +18,7 @@
   * [Configuration File](SW_ConfigJSON)
   * [Modules](SW_Modules)
   * [Summary of Config Params](SW_ConfigParams)
+* [Debugging/Logging](SW_DebugLog)
 
 ### Build Examples
 
