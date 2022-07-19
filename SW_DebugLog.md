@@ -18,10 +18,10 @@ Really useless, in fact. No more function nowhere in the program code. Should be
 Useful for debugging. Can be configured by parameter `errorlog_path`. Specifies the directory where piTelex will put its logging output.
 Verbosity can be enlarged by editing the main file `telex.py` and changing the value of `ERRLOG_LEVEL` e.g. from `INFO` to `DEBUG` by uncommenting the relevant line:
 
-   # Default log level for all modules
+   `# Default log level for all modules
    ERRLOG_LEVEL = logging.INFO
    #ERRLOG_LEVEL = logging.DEBUG
-
+   `
 
 Bzgl. der Logtiefe, hier gibt's drei Informationsquellen:
 
