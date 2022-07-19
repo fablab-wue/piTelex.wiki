@@ -1,6 +1,6 @@
 ## Debugging and Logging Options
 
-If something doesn't work as expected, there are a few options that can help to identify the problem.
+If something doesn't work as expected, there are a few options that can help identify the problem.
 
 ### Relevant Parameters
 
@@ -45,3 +45,5 @@ If enabled, this module can be equipped with more verbosity by setting `show_ctr
 
 #### Miscellaneous
 Furthermore, `wireshark` is a useful tool for debugging at network level. piTelex' subdirectory `tshark`contains some suitable cli scripts; the output can be visualized by wireshark's GUI.
+
+### Good luck!
