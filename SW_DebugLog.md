@@ -10,31 +10,35 @@ Module|Parameter|Default|Type or range|Comment
 ||||
 (Global)|debug|3|1 .... 5|Debug level (will be deprecated soon)
 (Global)|errorlog_path|error_log|string|Directory path for Error log
-
-#### debug:
+||||
+Log|filename|"log.txt"|string|path to logfile
+||||
+ED1000SC|recv\_debug|false|false / true|If true, output recv\_debug.log file inside which the respective filter power output levels for every sample are recorded. Use only for debugging (file will grow quickly).
+||||
+Screen|show\_ctrl|true|false / true|if true, show control sequences on screen
+Screen|show\_info|false|false / true|if true, show additional info on screen
+#### Global parameter `debug`:
 Really useless, in fact. No more function nowhere in the program code. Should be removed ASAP :-)
 
-#### errorlog_path:
+#### Global parameter `errorlog_path`:
 Useful for debugging. Can be configured by parameter `errorlog_path`. Specifies the directory where piTelex will put its logging output.
-Verbosity can be enlarged by editing the main file `telex.py` and changing the value of `ERRLOG_LEVEL` e.g. from `INFO` to `DEBUG` by uncommenting the relevant line:
+Verbosity can be increased by editing the main file `telex.py` and changing the value of `ERRLOG_LEVEL` e.g. from `INFO` to `DEBUG` by uncommenting the relevant line:
 
 ```python
 # Default log level for all modules
-ERRLOG_LEVEL = logging.INFO
-#ERRLOG_LEVEL = logging.DEBUG
+# ERRLOG_LEVEL = logging.INFO
+ERRLOG_LEVEL = logging.DEBUG
 ```
+Be careful with this: Depending on the selected modules the error log can grow rapidly! Keep an eye on your logfile :-)
 
-Bzgl. der Logtiefe, hier gibt's drei Informationsquellen:
+#### Module `log`:
+Include and enable the `log` module and specify the filename of the log file. 
+`filename`may be an absolute file path, and if given as a relative path, it is based upon piTelex' home directory. 
 
-    Zur Fehlersuche ist der schon gezeigte Error-Log gut. Die Module, an denen ich meine Finger hatte, haben i.d.R. eine gute Logtiefe und aus der Meldung kann man auf die Codestelle rückschließen, die dort wichtigen Parameter sollten in der Meldung eingebettet sein. Wenn man's genauer wissen will, kann man folgendes tun: In telex.py den Abschnitt
+This file logs all data and commands (`ESC`-*) that run through the central loop, in correct order. 
 
-    Code: [Alles auswählen](https://www.telexforum.de/viewtopic.php?t=1813&start=200#)
+#### Module ED1000:
+To help identify problems with ED1000 devices, enabling `recv_debug` gives you a **very** verbose log file `recv_debug.log` of filter power output levels for every sample.
 
-    # Default log level for all modules
-    ERRLOG_LEVEL = logging.INFO
-    #ERRLOG_LEVEL = logging.DEBUG
 
-    suchen und das Doppelkreuz am Anfang der logging.DEBUG-Zeile entfernen. Achtung, der Error-Log kann dann je nach verwendeten Modulen relativ schnell wachsen.
-    Die Trace-Datei mit dem Log-Modul aktivieren, also in telex.json den Abschnitt mit "type": "log" finden und aktivieren ("enable" = true). Die Trace-Datei enthält alle Daten und Kommandos (ESC-*), die durch die zentrale Schleife laufen, in der richtigen Reihenfolge. Insbesondere lässt sich hier der Zeitablauf des FS-Anlaufs nachvollziehen.
-    Bei ED1000-Problemen lässt sich [recv_debug.log](https://github.com/fablab-wue/piTelex/wiki/SW_DevED1000) aktivieren, dort werden die erkannten Signalpegel mitgeschrieben (die man dann auswerten kann, siehe Unterverzeichnis ED1000). Achtung, Datei wächst sehr schnell, nur zur Fehlersuche!
-    Auf Netzwerkebene lässt sich mit Wireshark gut arbeiten, Hilfsskripte dazu sind im Verzeichnis tshark (textbasierte Variante für Ferneinsatz, die erzeugten Dateien lassen sich mit der GUI anzeigen). Da ist auch ein Skript dabei, um alles 24/7 aufzuzeichnen.
+Furthermore, `wireshark` is a useful tool for debugging at network level. piTelex' subdirectory `tshark`contains some suitable cli scripts; the output can be visualized by wireshark's GUI.
