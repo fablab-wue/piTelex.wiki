@@ -18,7 +18,7 @@ Screen|show\_ctrl|true|false / true|if true, show control sequences on screen
 Screen|show\_info|false|false / true|if true, show additional info on screen
 
 #### Global parameter `debug`:
-Really useless, in fact. No more function nowhere in the program code. Should be removed ASAP :-)
+Really useless, in fact. No more function nowhere in the program code AFAIK. Should be removed ASAP :-)
 
 #### Global parameter `errorlog_path`:
 Useful for debugging. Can be configured by parameter `errorlog_path`. Specifies the directory where piTelex will put its logging output.
