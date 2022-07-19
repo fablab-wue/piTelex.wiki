@@ -33,7 +33,7 @@ Be careful with this: Depending on the selected modules the error log can grow r
 
 #### Module `log`:
 Include and enable the `log` module and specify the filename of the log file. 
-`filename`may be an absolute file path: if given as a relative path, it is based upon piTelex' home directory. 
+`filename`may be an absolute file path: if given as a relative path, it is related to piTelex' home directory. 
 
 This file logs all data and commands (`ESC`-*) that run through the central loop, in correct order. 
 
