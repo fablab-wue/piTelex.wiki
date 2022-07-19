@@ -1,9 +1,8 @@
 ## Debugging and Logging Options
 
 If something doesn't work as expected, there are a few options that can help to identify the problem.
-ErrorLog / ErrLogLevel
-Transcript file
-Screen info
+
+### Relevant Parameters
 
 Module|Parameter|Default|Type or range|Comment
 ------|---------|-------|-------------|-------
@@ -17,6 +16,7 @@ ED1000SC|recv\_debug|false|false / true|If true, output recv\_debug.log file ins
 ||||
 Screen|show\_ctrl|true|false / true|if true, show control sequences on screen
 Screen|show\_info|false|false / true|if true, show additional info on screen
+
 #### Global parameter `debug`:
 Really useless, in fact. No more function nowhere in the program code. Should be removed ASAP :-)
 
@@ -40,5 +40,8 @@ This file logs all data and commands (`ESC`-*) that run through the central loop
 #### Module ED1000:
 To help identify problems with ED1000 devices, enabling `recv_debug` gives you a **very** verbose log file `recv_debug.log` of filter power output levels for every sample.
 
+#### Module `screen`:
+If enabled, this module can be equipped with more verbosity by enabling `show_ctrl` and `show_info`.
 
+#### Miscellaneous
 Furthermore, `wireshark` is a useful tool for debugging at network level. piTelex' subdirectory `tshark`contains some suitable cli scripts; the output can be visualized by wireshark's GUI.
