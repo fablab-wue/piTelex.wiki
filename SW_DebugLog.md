@@ -11,12 +11,12 @@ Module|Parameter|Default|Type or range|Comment
 (Global)|debug|3|1 .... 5|Debug level (will be deprecated soon)
 (Global)|errorlog_path|error_log|string|Directory path for Error log
 
-#### Debug:
-Really useless, in fact. No function nowhere in the program code. Should be removed ASAP :-)
+#### debug:
+Really useless, in fact. No more function nowhere in the program code. Should be removed ASAP :-)
 
-#### Error Log:
+#### errorlog_path:
 Useful for debugging. Can be configured by parameter `errorlog_path`. Specifies the directory where piTelex will put its logging output.
-verbosity can be enlarged by editing the main file `telex.py` and changing the value of `ERRLOG_LEVEL` from `INFO` to `DEBUG`
+Verbosity can be enlarged by editing the main file `telex.py` and changing the value of `ERRLOG_LEVEL` e.g. from `INFO` to `DEBUG` by uncommenting the relevant line:
 
    # Default log level for all modules
    ERRLOG_LEVEL = logging.INFO
