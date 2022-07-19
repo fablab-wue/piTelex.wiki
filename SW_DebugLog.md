@@ -33,7 +33,7 @@ Be careful with this: Depending on the selected modules the error log can grow r
 
 #### Module `log`:
 Include and enable the `log` module and specify the filename of the log file. 
-`filename`may be an absolute file path, and if given as a relative path, it is based upon piTelex' home directory. 
+`filename`may be an absolute file path: if given as a relative path, it is based upon piTelex' home directory. 
 
 This file logs all data and commands (`ESC`-*) that run through the central loop, in correct order. 
 
@@ -41,7 +41,7 @@ This file logs all data and commands (`ESC`-*) that run through the central loop
 To help identify problems with ED1000 devices, enabling `recv_debug` gives you a **very** verbose log file `recv_debug.log` of filter power output levels for every sample.
 
 #### Module `screen`:
-If enabled, this module can be equipped with more verbosity by enabling `show_ctrl` and `show_info`.
+If enabled, this module can be equipped with more verbosity by setting `show_ctrl` and/or `show_info` to `true`.
 
 #### Miscellaneous
 Furthermore, `wireshark` is a useful tool for debugging at network level. piTelex' subdirectory `tshark`contains some suitable cli scripts; the output can be visualized by wireshark's GUI.
