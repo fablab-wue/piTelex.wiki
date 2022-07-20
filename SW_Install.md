@@ -164,7 +164,7 @@ This can be done in different ways:
           * B2 Wait for Network at Boot
 
 
-If everything works, make a backup of the MicroSD card 
+## If everything works, make a backup of the MicroSD card 
 
 ---
 
