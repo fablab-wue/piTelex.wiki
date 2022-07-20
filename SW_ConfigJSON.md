@@ -34,17 +34,28 @@ The global section that follows the device definitions consists of the following
 |continue\_with\_no\_printer|true|false / true|if true, ignore missing / faulty printer device; if false, abort connections if teleprinter fails to start up
 |dial\_timeout|2.0|'+‘ / float (0.0...55.0)|idle time after last dialled digit to start dial process; <br>if  ‚+‘, „plus-dialling“ selected, <br>if ‚0‘, instant dialling is used (see note below)
 
+#### Answerback unit 
+If your teleprinter has a functional answerback unit, you should leave `wru_id` empty and `wru_replace_always` set to false.
+But some devices lack such a unit, and piTelex can cope with this, providing a software driven solution. In these cases, set `wru_id`to the correct value, e.g. `wru_id : "123456 telex d"` and enable the software answerback by setting `wru_replace_always : true`.
 
-> - **Instant dialling** is the classic dial method used in older piTelex versions. It's selected if the configured timeout is 0. In contrast > to the other methods, dialling is tried after every entered digit, i.e. incrementally.
->
-> - **Timeout dialling** behaviour is based on i-Telex r874 (as documented in the comments at trunk/iTelex/iTelex. :4586) and simplified:
->
->     1. After each digit, the local user list is searched in i-Telex. In piTelex, we don't, because in the current architecture it would complicate things quite a bit.
->     2. TNS server is queried if at least five digits have been dialled and no further digit is dialled for two seconds.
->     3. If there is a positive result from a local or TNS query, try to establish a connection.
->     4. Dialling is cancelled if a connection attempt in 3. failed or if nothing further is dialled for 15 seconds.
->
-> - **Plus dialling** simply waits for digits, cumulates them and dials after '+' has been entered.
+#### Printer state
+piTelex also monitors the state of the teleprinter and terminates a connection if the teleprinter doesn't start up correctly. This is in order to avoid lost messages that have been transmitted but not printed because of a faulty printer.
+Some devices don't communicate the state of the printer properly. With such a device, try to set `continue_with_no_printer : true `.
+This will stop piTelex from watching the printer's state and continues the connection despite the incorrect state transitions.
+
+#### Dialing
+ - **Instant dialling** is the classic dial method used in older piTelex versions. It's selected if the configured timeout is 0. In contrast > to the other methods, dialling is tried after every entered digit, i.e. incrementally.
+
+ - **Timeout dialling** behaviour is based on i-Telex r874 (as documented in the comments at trunk/iTelex/iTelex. :4586) and simplified:
+
+     1. After each digit, the local user list is searched in i-Telex. In piTelex, we don't, because in the current architecture it would complicate things quite a bit.
+     2. TNS server is queried if at least five digits have been dialled and no further digit is dialled for two seconds.
+     3. If there is a positive result from a local or TNS query, try to establish a connection.
+     4. Dialling is cancelled if a connection attempt in 3. failed or if nothing further is dialled for 15 seconds.
+
+ - **Plus dialling** simply waits for digits, cumulates them and dials after '+' has been entered.
+
+piTelex provides a local dictionary where you can store speed dials and only locally available machines which are not registered at the TNS. A sample file is located in piTelex' home directory, called `userlist_example.csv`. To make use of a local directory, edit the file to your needs and save it as `userlist.csv` in piTelex' home directory.
 
 **All configuration entries are optional. Missing parameters will be substituted by their defaults, as listed above and in the respective module description.**
 
