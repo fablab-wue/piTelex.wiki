@@ -4,6 +4,8 @@ piTelex main configuration tool is a text file in [JSON](https://www.json.org) f
 It's default name is `telex.json`and it is by default located in the piTelex directory.
 Path and file name can be overriden by [command line parameter](SW_ConfigCmdLine) `-c` / `--config`.
 
+**All configuration entries are optional (with one exception: see devices section). 
+Missing parameters will be substituted by their defaults, as listed above and in the respective module description.**
 
 ### Devices section
 
@@ -57,7 +59,7 @@ This will stop piTelex from watching the printer's state and continues the conne
 
 piTelex provides a local dictionary where you can store speed dials and only locally available machines which are not registered at the TNS. A sample file is located in piTelex' home directory, called `userlist_example.csv`. To make use of a local directory, edit the file to your needs and save it as `userlist.csv` in piTelex' home directory.
 
-**All configuration entries are optional. Missing parameters will be substituted by their defaults, as listed above and in the respective module description.**
+
 
 If `commentjson` is installed, the file may contain comments according to `commentjson`-rules; otherwise, an error will be thrown when pitelex starts up.
 
