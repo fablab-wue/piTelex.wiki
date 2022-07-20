@@ -22,11 +22,11 @@ Really useless, in fact. No more function nowhere in the program code AFAIK. Sho
 
 #### Global parameter `errorlog_path`:
 Useful for debugging. Can be configured by parameter `errorlog_path`. Specifies the directory where piTelex will put its logging output.
-Verbosity can be increased by editing the main file `telex.py` and changing the value of `ERRLOG_LEVEL` e.g. from `INFO` to `DEBUG` by uncommenting the relevant line:
+Verbosity can be increased by editing the main file `telex.py` and activating `DEBUG`-level by uncommenting the relevant line:
 
 ```python
 # Default log level for all modules
-# ERRLOG_LEVEL = logging.INFO
+ERRLOG_LEVEL = logging.INFO
 ERRLOG_LEVEL = logging.DEBUG
 ```
 Be careful with this: Depending on the selected modules the error log can grow rapidly! Keep an eye on your logfile :-)
