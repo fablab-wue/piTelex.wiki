@@ -49,7 +49,7 @@ Some devices don't communicate the state of the printer properly. With such a de
 This will stop piTelex from watching the printer's state and continues the connection despite the incorrect state transitions.
 
 #### Dialing
- - **Instant dialling** is the classic dial method used in older piTelex versions. It's selected if the configured timeout is 0. In contrast > to the other methods, dialling is tried after every entered digit, i.e. incrementally.
+ - **Instant dialling** is the classic dial method used in older piTelex versions. It's selected if the configured timeout is 0. In contrast  to the other methods, dialling is tried after every entered digit, i.e. incrementally.
 
  - **Timeout dialling** behaviour is based on i-Telex r874 (as documented in the comments at trunk/iTelex/iTelex. :4586) and simplified:
 
@@ -61,6 +61,7 @@ This will stop piTelex from watching the printer's state and continues the conne
  - **Plus dialling** simply waits for digits, cumulates them and dials after '+' has been entered.
 
 piTelex provides a local dictionary where you can store speed dials and only locally available machines which are not registered at the TNS. A sample file is located in piTelex' home directory, called `userlist_example.csv`. To make use of a local directory, edit the file to your needs and save it as `userlist.csv` in piTelex' home directory.
+Local entries take precedence over TNS server replies.
 
 
 
