@@ -5,7 +5,7 @@ It's default name is `telex.json`and it is by default located in the piTelex dir
 Path and file name can be overriden by [command line parameter](SW_ConfigCmdLine) `-c` / `--config`.
 
 **All configuration entries are optional (with one exception: see devices section). 
-Missing parameters will be substituted by their defaults, as listed above and in the respective module description.**
+Missing parameters will be substituted by their defaults, as listed here and in the respective module description.**
 
 ### Devices section
 
