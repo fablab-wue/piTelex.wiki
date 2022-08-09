@@ -35,7 +35,7 @@ Two industrial power supplies are added to source 5 volt for the RPi and 24 volt
 * GND = Pin 6 and/or 9, 14, 20, 25, 30, 34, 39
 * 5V = Pin 2 or 4
 
-> *Note: All buttons/switches conneted to GND*
+> *Note: All buttons/switches connected to GND*
 
 > *Note: These are the default pins. Other combinations can be set in `telex.json` file.*
 
