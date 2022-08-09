@@ -37,6 +37,7 @@ Combination with power transistor on heatsink
 ##### Pin Connection for RPi
 
 |function|GPIO pin ( GPIO #)
+|--------|------------------|
 |TXD|11 (17)
 |RXD|13 (27)
 |Number Switch|31 (6) (connected to RXD)
