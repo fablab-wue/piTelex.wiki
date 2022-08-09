@@ -84,7 +84,7 @@ This electronic is handled by the software module [RPiTTY](SW_DevRPiTTY).
 
 Start the program with arguments `-G` on RPi:
     
-    python3 telex.py -G
+    telex.py -G
 
 > *Note: Add the argument `-I 2342` to start the i-Telex [client](SW_DevITelexClient) and [server](SW_DevITelexSrv) at port 2342.*
 
