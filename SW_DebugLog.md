@@ -14,7 +14,7 @@ Log|filename|"log.txt"|string|path to logfile
 ||||
 Screen|show\_ctrl|true|false / true|if true, show control sequences on screen
 Screen|show\_info|false|false / true|if true, show additional info on screen
-Screeb|show_BuZi|false|false / true| if true, show special characters for Bu / Zi on screen
+Screen|show_BuZi|false|false / true| if true, show special characters for Bu / Zi on screen
 ||||
 ED1000SC|recv\_debug|false|false / true|If true, output recv\_debug.log file inside which the respective filter power output levels for every sample are recorded. Use only for debugging (file will grow quickly).
 
