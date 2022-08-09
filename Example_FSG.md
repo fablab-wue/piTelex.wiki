@@ -26,14 +26,14 @@ Two industrial power supplies are added to source 5 volt for the RPi and 24 volt
 
 ##### Pin Connection for RPi
 
-TXD = Pin 11 (GPIO 17)
-RXD = Pin 13 (GPIO 27)
-Number Switch = Pin 31 (GPIO 6)
-AT-Button = Pin 24 (GPIO 8)
-ST-Button = Pin 26 (GPIO 7)
-Show Sign = Pin 15 (GPIO 22) over NPN-transistor to 24 volts
-GND = Pin 6 and/or 9, 14, 20, 25, 30, 34, 39
-5V = Pin 2 or 4
+* TXD = Pin 11 (GPIO 17)
+* RXD = Pin 13 (GPIO 27)
+* Number Switch = Pin 31 (GPIO 6)
+* AT-Button = Pin 24 (GPIO 8)
+* ST-Button = Pin 26 (GPIO 7)
+* Show Sign = Pin 15 (GPIO 22) over NPN-transistor to 24 volts
+* GND = Pin 6 and/or 9, 14, 20, 25, 30, 34, 39
+* 5V = Pin 2 or 4
 
 > *Note: All buttons/switches conneted to GND*
 
