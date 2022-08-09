@@ -30,7 +30,7 @@ Verbosity can be increased by editing the main file `telex.py` and activating `D
 ERRLOG_LEVEL = logging.INFO
 ERRLOG_LEVEL = logging.DEBUG
 ```
-Be careful with this: Depending on the selected modules the error log can grow rapidly! Keep an eye on your logfile :-)
+Use this with care: Depending on the selected modules the error log can grow rapidly! Keep an eye on your logfile :-)
 
 #### Module `log`:
 Include and enable the `log` module and specify the filename of the log file. 
@@ -39,7 +39,7 @@ Include and enable the `log` module and specify the filename of the log file.
 This file logs all data and commands (`ESC`-*) that run through the central loop, in correct order. 
 
 #### Module `screen`:
-If enabled, this module can be equipped with more verbosity by setting `show_ctrl` and/or `show_info` to `true`.
+If enabled, this module can be equipped with more verbosity by setting `show_ctrl`, `show_BuZi` and/or `show_info` to `true`.
 
 #### Module ED1000:
 To help identify problems with ED1000 devices, enabling `recv_debug` gives you a **very** verbose log file `recv_debug.log` of filter power output levels for every sample.
