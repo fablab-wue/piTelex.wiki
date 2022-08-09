@@ -25,7 +25,7 @@ The actual version uses the base PCB from the Raspberry Pi project part which is
 
 ### RTS/CTS Hack for TW39
 
-To decode the TW39 protocol correctly, it is necessary to detect a permanent low and high level on the RXD pin. Neeither the CH340 chip nor the drivers drivers can handle that. The hack is to use a separate input pin (CTS) to detect the state of the line.
+To decode the TW39 protocol correctly, it is necessary to detect a permanent low and high level on the RXD pin. Neither the CH340 chip nor the drivers drivers can handle that. The hack is to use a separate input pin (CTS) to detect the state of the line.
 
 __Therefore the pin RXD has to be connected to pin CTS of the CH340 chip.__
 
