@@ -20,12 +20,12 @@ This can be used with a Windows-PC, Linux-PC, Mac (not tested) and Raspberry Pi.
 
 <img src="img/USBCase.JPG" width="400px">
 
-The actual version uses the base PCB from Rasperry Pi project part which is places in a lasered plywood case with a DC/DC converter 5 to 30V and the CH340 board.
+The actual version uses the base PCB from the Raspberry Pi project part which is mounted in a lasered plywood case together with a DC/DC converter 5 to 30V and the CH340 board.
 
 
 ### RTS/CTS Hack for TW39
 
-To decode the TW39 protocol correctly it is necessary to detect a permanent low and high on the RDX pin. The chip (CH340) and drivers can not handle that. The Hack is to use an other input pin (CTS) to detect the states of the line.
+To decode the TW39 protocol correctly, it is necessary to detect a permanent low and high level on the RXD pin. Neeither the CH340 chip nor the drivers drivers can handle that. The hack is to use a separate input pin (CTS) to detect the state of the line.
 
 __Therefore the pin RXD has to be connected to pin CTS of the CH340 chip.__
 
@@ -39,15 +39,15 @@ Most PCBs with the CH340 chip do not route the CTS pin to a connector. Use a thi
 
 For Installation see [SW_Install](SW_Install)
 
-This electronic is handles by the software module [CH340TTY](SW_DevCH340TTY).
+This electronic is handled by the software module [CH340TTY](SW_DevCH340TTY).
 
 Start the program with arguments -W TTY on Linux:
     
-    python3 telex.py -W /dev/ttyUSB0
+    telex.py -W /dev/ttyUSB0
 
 or on Windows:
     
-    python3 telex.py -W COM3
+    telex.py -W COM3
 
 Adapt the com/tty port name to your PC/RPi setup.
 
