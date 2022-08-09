@@ -35,6 +35,7 @@ Combination with power transistor on heatsink
 | Resistors | Standard 1/8W
 
 ##### Pin Connection for RPi
+
 |function|GPIO pin ( GPIO #)
 |TXD|11 (17)
 |RXD|13 (27)
