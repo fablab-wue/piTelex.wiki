@@ -26,22 +26,22 @@ Combination with power transistor on heatsink
 | Part | Description |
 | :--- | :--- |
 | ULN2x03 | Open collector driver with 3.3V TTL input compatibility. ULN2003 has 7 drivers. ULN2803 has 8 drivers
-| TIP47 | Any NPN power transistor with heatsink for 2W power and CE voltage of 120V
+| TIP47 | Any NPN power transistor with heatsink for 2W power and U_CE >= 120V
 | BCxxx | Any small NPN transistor (e.g. BC546)
 | LTV817 | Any optocoupler with more than 50% (e.g. PC817)
 | 1N400x | Any rectifier diode (e.g. 1N4007)
-| Relay | Small signal print relay 2x UM with 5V (e.g. Finder 30.22.7.005.0010)
+| Relay | Small signal print relay with two changeover contacts and a rated coil voltage of 5V (e.g. Finder 30.22.7.005.0010)
 | Potentiometer | 1 or 10 turn with 0.2W. Used to calibrate the regulated 40mA current loop
 | Resistors | Standard 1/8W
 
 ##### Pin Connection for RPi
-
-TXD = Pin 11 (GPIO 17)
-RXD = Pin 13 (GPIO 27)
-Number Switch = Pin 31 (GPIO 6) connected to RXD
-Relay = Pin 15 (GPIO 22)
-GND = Pin 6 and/or 9, 14, 20, 25, 30, 34, 39
-5V = Pin 2 or 4
+|function|GPIO pin ( GPIO #)
+|TXD|11 (17)
+|RXD|13 (27)
+|Number Switch|31 (6) (connected to RXD)
+|Relay|15 (22)
+|GND|6 and/or 9, 14, 20, 25, 30, 34, 39
+|5V| 2 or 4||
 
 > *Note: These are the default pins. Other combinations can be set in `telex.json` file.*
 
@@ -49,7 +49,7 @@ GND = Pin 6 and/or 9, 14, 20, 25, 30, 34, 39
 
 <img src="img/RPiPinout.png" width="310px">
 
-> *Note: For pulse dial in I-loop connect pin 13 (RXD) with pin 31 (DIAL_SW) and configure GPIO 6 for 'pin_fsg_ns' in `txConfig.json` file.*
+> *Note: For pulse dial in I-loop connect pin 13 (RXD) with pin 31 (DIAL_SW) and configure GPIO 6 for 'pin_number_switch' in `txConfig.json` file.*
 
 ### Interface Connection
 
