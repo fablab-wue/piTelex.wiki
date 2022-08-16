@@ -25,10 +25,10 @@ The 2.2kOhm resistors are used to limit the current in the suppressor diodes. Th
 Below the printer cover there are some switches. Set them as follows:
 
 * __≡__ to __1__. Printer feed control - line spacing.
-* __❮/≡__ to __⦾__ (on). Return-button implies WR  (CR) and ZI (LF).
-* __Speaker__ as you like.
+* __❮/≡__ to __⦾__ (on). Return-button implies WR  (CR) and ZV (LF) ("Auto-CRLF").
+* __Speaker__ Volume as you like.
 * __✦__ to __⦾__ (on). ID (Kennungsgeber) can be sent to other machines.
-* __Abruf__ (request) to __⦾__ (on). The ID (Kennungsgeber) can be requested from other machines.
+* __Abruf__ (request) to __⦾__ (on), if needed. If set to on and the FS200 receives a previously saved sequence of characters, it starts the tape reader and sends the contents of the tape to the remote station. If not needed, leave it at __⧂__ (off).
 * __200__ bd. baud rates as you like, but remember to adapt the setting in config file `telex.json`.
 * __ARQ__ to __⧂__ (off).
 * __HDx/Dx__ to __HDx__ (half duplex).
@@ -87,33 +87,36 @@ Start the program `telex.py` with no arguments on RPi-Linux:
 
 To use the i-Telex communication module, enable and configure the i-Telex section in `telex.json`.
 
-#### Establish a Call to an other i-Telex device
+#### Establishing a connection to another i-Telex device (outgoing call)
 
-Follow this steps:
+Follow these steps:
 
-* Press `LIN`-key.
+* Press `LIN`.
   * The LED in `LIN`-key lights up.
   * The FS200 powers up the printer.
-  * The paper illumination is switched on (if not, press `BEL` (Beleuchtung)).
-* Enter the i-Telex-Number of the remote machine at the keyboard.
-  * As soon as the number is complete and valid, a connection is established automatically.
-  * If a LED is present in the adapter cable this LED is switched on at an established connection.
+  * The paper illumination is switched on (if not, press `BEL` for "Beleuchtung").
+* Enter the i-Telex-Number of the remote station on the keyboard.
+  * As soon as the number is completely entered and valid, a connection is automatically established.
+  * When the connection has been established, the LED in the adapter cable or in the interface circuit lights up (if present :-) ).
 * Type your message...
-* To end a connection press `LOK` and wait 1 second.
-  * The connection is automatically ended by the FS200.
-  * The LED in the `LOK`-key is turned off after a timeout of about 30 seconds.
+* To end the connection press `LOK` and wait 1 second.
+  * After 1 second, the FS200 terminates the connection automatically.
+  * Approx. 40 seconds later the FS200 returns to ready/Standby state; the LED in the `LOK`-key goes out.
 
 > Note: There is no explicit ST-button (stop) on the FS200.
 
-#### Receive a Call from an other i-Telex device
+#### Receiving a call from a remote i-Telex device
 
-If the FS200 is in idle mode (all LEDs off), it is ready for receiving a call.
+As soon as the FS200 is connected to mains, it is in standby mode and ready for receiving a call. All LED's are off.
 
-On an incoming call the FS200 starts the printer and switches the paper illumination on. Each incoming character is printed immediately.
-
-If you want to write back (chat), you have to press `LIN` first.
-
-The connection is closed by the caller or by FS200 timeout.
+* On an incoming call the FS200 starts the printer 
+  and switches the paper illumination on. 
+* Each incoming character is printed immediately.
+* If you want to write back (chat), you have to press `LIN` first to connect the keyboard to the line. 
+  Then type your answer.
+* The connection is closed by either the caller, 
+  by pressing `LOK' (see above) 
+  or by the mentioned FS200 timeout of ~40s of inactivity.
 
 > For more info on i-Telex communication see [i-Telex Net](https://www.i-telex.net/) (German language)
 
