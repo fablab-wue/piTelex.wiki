@@ -4,8 +4,12 @@ piTelex main configuration tool is a text file in [JSON](https://www.json.org) f
 It's default name is `telex.json`and it is by default located in the piTelex directory.
 Path and file name can be overriden by [command line parameter](SW_ConfigCmdLine) `-c` / `--config`.
 
-**All configuration entries are optional (with one exception: see devices section). 
-Missing parameters will be substituted by their defaults, as listed here and in the respective module description.**
+All configuration entries are optional (with one exception: see devices section). 
+Missing parameters will be substituted by their defaults, as listed here and in the respective module description.
+
+The order of the device sections as well as the order of the entries within a section do not matter.
+
+Caution: Invalid entries ( e.g. unknown parameters, typos) are ignored without warning.
 
 If `commentjson` is installed, the file may contain comments according to `commentjson`-rules; otherwise, an error will be thrown when pitelex starts up.
 
