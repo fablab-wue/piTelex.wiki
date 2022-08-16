@@ -52,14 +52,12 @@ The settings in the file `telex.json` have to be adapted:
     },
 ...
 ```
+> Note: To use the i-Telex communication module, enable and configure the i-Telex section in `telex.json`.
 
 Start the program `telex.py` with no arguments on RPi-Linux:
 
     ./telex.py
 
-### i-Telex Connection
-
-To use the i-Telex communication module, enable and configure the i-Telex section in `telex.json`.
 
 ## Minimalistic HOWTO for the FS200/FS220
 
