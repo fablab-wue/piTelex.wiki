@@ -91,8 +91,6 @@ With duplex protocol switch set to __HDx__ and using the adapter with diodes the
 
 ### Establishing a connection to another i-Telex device (outgoing call)
 
-Follow these steps:
-
 * Press `LIN`.
   * The LED in `LIN`-key lights up.
   * The FS200 powers up the printer.
