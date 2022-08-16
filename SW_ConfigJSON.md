@@ -9,7 +9,7 @@ Missing parameters will be substituted by their defaults, as listed here and in 
 
 The order of the device sections as well as the order of the entries within a section do not matter.
 
-Caution: Invalid entries ( e.g. unknown parameters, typos) are ignored without warning.
+> Caution: Invalid entries ( e.g. unknown parameters, typos) are ignored without warning.
 
 If `commentjson` is installed, the file may contain comments according to `commentjson`-rules; otherwise, an error will be thrown when pitelex starts up.
 
