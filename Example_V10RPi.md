@@ -116,7 +116,7 @@ As soon as the FS200 is connected to mains, it is in standby mode and ready for 
 
 > Note: There is no explicit ST-button (stop) on the FS200.
 
-For more details see the FS200 [manual] (https://www.cryptomuseum.com/telex/tekade/fs220/files/fs200.pdf)(German language)
+For more details see the FS200 [manual](https://www.cryptomuseum.com/telex/tekade/fs220/files/fs200.pdf) (German language)
 
 For more info on i-Telex communication see [i-Telex Net](https://www.i-telex.net/) (German language)
 
