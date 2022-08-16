@@ -1,6 +1,7 @@
 # Example with V.10 at Raspberry Pi
 
 The teletypes TeKaDe FS200Z are powered by a 24V= supply and are typically equipped with a V.10 interface (with 25 pin Sub-D male plug). 
+
 The teletypes TeKaDe FS220Z are normally equipped with 230V~ mains supply and a TW39 interface (with ADo8 plug).
 
 Both power supply versions are suitable for either FS200Z / FS220Z, also the line interface modules can be replaced with the respective other type. 
