@@ -76,7 +76,7 @@ Below the printer cover there are some switches. Set them as follows:
 
 With duplex protocol switch set to __HDx__ and using the adapter with diodes the own typed text will be echoed back (hardware loop) and printed in __red__ while the text received from the other machine will be printed in __black__.
 
-##### Programming of the device ID (Kennungsgeber)
+### Programming of the device ID (Kennungsgeber)
 
 * Press `LOK`
 * Press `A.../1...`
@@ -89,7 +89,7 @@ With duplex protocol switch set to __HDx__ and using the adapter with diodes the
 
 > For more setting details see the FS200 user manual (German language)
 
-#### Establishing a connection to another i-Telex device (outgoing call)
+### Establishing a connection to another i-Telex device (outgoing call)
 
 Follow these steps:
 
@@ -107,7 +107,7 @@ Follow these steps:
 
 > Note: There is no explicit ST-button (stop) on the FS200.
 
-#### Receiving a call from a remote i-Telex device
+### Receiving a call from a remote i-Telex device
 
 As soon as the FS200 is connected to mains, it is in standby mode and ready for receiving a call. All LED's are off.
 
