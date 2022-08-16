@@ -20,33 +20,7 @@ The 2.2kOhm resistors are used to limit the current in the suppressor diodes. Th
 
 > <<< UNDER CONSTRUCTION >>>
 
-### FS200 Settings
 
-Below the printer cover there are some switches. Set them as follows:
-
-* __≡__ to __1__. Printer feed control - line spacing.
-* __❮/≡__ to __⦾__ (on). Return-button implies WR  (CR) and ZV (LF) ("Auto-CRLF").
-* __Speaker__ Volume as you like.
-* __✦__ to __⦾__ (on). ID (Kennungsgeber) can be sent to other machines.
-* __Abruf__ (request) to __⦾__ (on), if needed. If set to on and the FS200 receives a previously saved sequence of characters, it starts the tape reader and sends the contents of the tape to the remote station. If not needed, leave it at __⧂__ (off).
-* __200__ bd. baud rates as you like, but remember to adapt the setting in config file `telex.json`.
-* __ARQ__ to __⧂__ (off).
-* __HDx/Dx__ to __HDx__ (half duplex).
-
-With duplex protocol switch set to __HDx__ and using the adapter with diodes the own typed text is echoed back (hardware loop) and printed in __red__ and the text from the other machine is printed in __black__.
-
-##### Programming of the device ID (Kennungsgeber)
-
-* Press `LOK`
-* Press `A.../1...`
-* Type in the text `KENNUNG:`
-  * Red LED in `MAG`-key  lights up
-* Press `return` and type your ID like `12345 MYSELF D` (max. 18 characters) followed by `return`
-* Press `MAG`
-  * Red LED in `MAG`-key turns off
-  * Status is printed
-
-> For more setting details see the FS200 user manual (German language)
 
 ---
 
@@ -86,6 +60,36 @@ Start the program `telex.py` with no arguments on RPi-Linux:
 ### i-Telex Connection
 
 To use the i-Telex communication module, enable and configure the i-Telex section in `telex.json`.
+
+## Minimalistic HOWTO for the FS200/FS220
+
+### Hardware Settings
+
+Below the printer cover there are some switches. Set them as follows:
+
+* __≡__ to __1__. Printer feed control - line spacing.
+* __❮/≡__ to __⦾__ (on). Return-button implies WR  (CR) and ZV (LF) ("Auto-CRLF").
+* __Speaker__ Volume as you like.
+* __✦__ to __⦾__ (on). Enable ID request; ID (Kennungsgeber) may be sent to other machines.
+* __Abruf__ (request) to __⦾__ (on), if needed. If set to on and the FS200 receives a previously saved sequence of characters, it starts the tape reader and sends the contents of the tape to the remote station. If not needed, leave it at __⧂__ (off).
+* __200__ bd. or any baud rate you prefer, but remember to adapt the corresponding setting in config file `telex.json`.
+* __ARQ__ to __⧂__ (off). (On would allow external character retrieval from reader or keybord memory)
+* __HDx/Dx__ to __HDx__ (half duplex).
+
+With duplex protocol switch set to __HDx__ and using the adapter with diodes the own typed text will be echoed back (hardware loop) and printed in __red__ while the text received from the other machine will be printed in __black__.
+
+##### Programming of the device ID (Kennungsgeber)
+
+* Press `LOK`
+* Press `A.../1...`
+* Type in the text `KENNUNG:`
+  * Red LED in `MAG`-key  lights up
+* Press `return` and type your ID like `12345 MYSELF D` (max. 18 characters) followed by `return`
+* Press `MAG`
+  * Red LED in `MAG`-key turns off
+  * Status is printed
+
+> For more setting details see the FS200 user manual (German language)
 
 #### Establishing a connection to another i-Telex device (outgoing call)
 
