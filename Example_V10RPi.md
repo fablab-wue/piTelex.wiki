@@ -117,6 +117,7 @@ As soon as the FS200 is connected to mains, it is in standby mode and ready for 
 > Note: There is no explicit ST-button (stop) on the FS200.
 
 > For more details see the FS200 user manual (German language)
+>
 > For more info on i-Telex communication see [i-Telex Net](https://www.i-telex.net/) (German language)
 
 <img src="img/FS220.jpg" width="300px">
