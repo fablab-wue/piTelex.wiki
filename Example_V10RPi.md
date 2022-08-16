@@ -90,7 +90,20 @@ With duplex protocol switch set to __HDx__ and using the adapter with diodes the
   * Red LED in `MAG`-key turns off
   * Status is printed
 
-> For more setting details see the FS200 user manual (German language)
+
+### Receiving a call from a remote i-Telex device
+
+As soon as the FS200 is connected to mains, it is in standby mode and ready for receiving a call. All LED's are off.
+
+* On an incoming call the FS200 starts the printer 
+  and switches the paper illumination on. 
+* Each incoming character is printed immediately.
+* If you want to write back (chat), you have to press `LIN` first to connect the keyboard to the line. 
+  Then type your answer.
+* The connection is closed by either the caller, 
+  by pressing `LOK' (see above) 
+  or by the mentioned FS200 timeout of ~40s of inactivity.
+
 
 ### Establishing a connection to another i-Telex device (outgoing call)
 
@@ -108,19 +121,7 @@ With duplex protocol switch set to __HDx__ and using the adapter with diodes the
 
 > Note: There is no explicit ST-button (stop) on the FS200.
 
-### Receiving a call from a remote i-Telex device
-
-As soon as the FS200 is connected to mains, it is in standby mode and ready for receiving a call. All LED's are off.
-
-* On an incoming call the FS200 starts the printer 
-  and switches the paper illumination on. 
-* Each incoming character is printed immediately.
-* If you want to write back (chat), you have to press `LIN` first to connect the keyboard to the line. 
-  Then type your answer.
-* The connection is closed by either the caller, 
-  by pressing `LOK' (see above) 
-  or by the mentioned FS200 timeout of ~40s of inactivity.
-
+> For more details see the FS200 user manual (German language)
 > For more info on i-Telex communication see [i-Telex Net](https://www.i-telex.net/) (German language)
 
 <img src="img/FS220.jpg" width="300px">
