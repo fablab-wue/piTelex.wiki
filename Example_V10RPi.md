@@ -9,11 +9,10 @@ All you need is a Raspberry Pi, a TTL-IC as driver and a hand full of resistors.
 
 <img src="img/RPi_V10.png" width="500px">
 
-> __For more electronic details see [Electronic for V.10](HW_V10).__
 
 It is important to use a 74**HCT**00 and not a 74**HC**00. The chip must be powered by 5V. The HCT-family has an input threshold compatible with TTL-3.3V-level.
 
-
+> __For more electronic details see [Electronic for V.10](HW_V10).__
 ---
 
 ## Software
