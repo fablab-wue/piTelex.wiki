@@ -1,14 +1,14 @@
-### Simple Telex Twitter Client that doesn't need a listener
+## Simple Telex Twitter Client that doesn't need a listener
 
-#### Requires
+### Requires
 
  python-fstrings (`pip3 install future-fstrings`)
 
-#### Command line Parameters
+### Command line Parameters
 
 None.
 
-####Config File Parameters
+### Config File Parameters
 
 To turn this module on add the following to the devices section of the configuration:
 
