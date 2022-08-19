@@ -31,7 +31,7 @@ Linux:
 
 Use this argument to **disable** the screen
 
-### Config File Parameter
+### Config File Parameters
 
 | Param | Default | Values | Description |
 | :--- | --- | --- | :--- |
