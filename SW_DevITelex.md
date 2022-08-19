@@ -39,6 +39,7 @@ The i-Telex device modules allow for connection to other TTYs using the i-Telex-
 When the module is enabled in the config file with the default values, you should be instantly able to connect to every i-Telex client as long as your piTelex knows the hostname and port of the remote system. The transformation from `hostname:port` to the subscriber number you dial at your CCU is done in a the first step via a local "phonebook" that defaults to `userlist.csv` in the piTelex directory; and if there is no matching entry, by a query to the "TNS" dictionnary on the network (TNS = "**T**eil**N**ehmer**S**erver" = subscriber server), whose address is hardcoded in the sources. 
 
 > Note: An example of the required file structure of `userlist.csv` is given in `userlist_example.csv`in the piTelex directory.
+
 > Note: `userlist.csv`can also be used for speed dials, as entries in this local phonebook always take precedence over TNS queries. But be aware not to use shortcuts that overlap with real numbers. If you enter a shortcut "83" that resolves to a specific hostname, all numbers starting with "83" will be masked and become unreachable.
 
 > Note: There are several variants of how piTelex evaluates and processes the dialled number. This can be configured via the global parameter `dial_timeout` and is described in [SW_ConfigJSON#dialing](https://github.com/fablab-wue/piTelex/wiki/SW_ConfigJSON#dialing).
