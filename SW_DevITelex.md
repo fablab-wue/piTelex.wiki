@@ -19,7 +19,7 @@ none
 
 |Parameter | Description|
 |:---------|:-----------|
-|-I [<port>]<br> --itelex [<port>]|  -I activates i-Telex functionality; <br>specify <port>=0 to disable the server part (incoming connections)|
+|-I [\<port\>]<br> --itelex [\<port\>]|  -I activates i-Telex functionality; <br>specify <port>=0 to disable the server part (incoming connections)|
 
 ### Config File Parameters
 
