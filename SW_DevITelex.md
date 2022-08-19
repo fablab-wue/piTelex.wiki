@@ -1,4 +1,4 @@
-# Device "ITelex"
+# Device "i-Telex"
 
 ## System
 
