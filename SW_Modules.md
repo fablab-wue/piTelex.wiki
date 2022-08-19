@@ -3,7 +3,7 @@
 The following modules are available. The links in the table lead to a more detailed description of the respective module.
 
 | Module | Description | System |
-| :--- | :--- | --- | --- |
+| :--- | :--- | --- |
 | [MCP](SW_DevMCP) | Handling common tasks | all |
 | [Screen](SW_DevScreen) | Type and display on screen | PC-W, PC-L |
 | [Log](SW_DevLog) | Log to file | all |
