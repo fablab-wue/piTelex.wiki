@@ -4,7 +4,7 @@ The following device modules are available. The links in the table lead to a mor
 
 | Module | Description | System |
 | :--- | :--- | --- |
-| [Screen](SW_DevScreen) | Type and display on screen | PC-W, PC-L |
+| [Screen](SW_DevScreen) | Type and display on screen | all |
 | [CH340TTY](SW_DevCH340TTY) | Connect TW39 TTY devices via USB-UART | all (USB) |
 | [RPiTTY](SW_DevRPiTTY) | Connect TW39 TTY devices via RPi GPIO  | RPi |
 | [RPiCtrl](SW_DevRPiCtrl) | provide extended control by pushbuttons and LED's for RPi installations | RPi |
