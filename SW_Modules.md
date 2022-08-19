@@ -1,21 +1,23 @@
 ### Device Modules
 
-The following modules are available. The links in the table lead to a more detailed description of the respective module.
+The following device modules are available. The links in the table lead to a more detailed description of the respective module.
 
 | Module | Description | System |
 | :--- | :--- | --- |
-| [MCP](SW_DevMCP) | Handling common tasks | all |
 | [Screen](SW_DevScreen) | Type and display on screen | PC-W, PC-L |
-| [Log](SW_DevLog) | Log to file | all |
-| [Terminal](SW_DevTerminal) | Connect POS terminal devices | all (USB, RS232) | 
 | [CH340TTY](SW_DevCH340TTY) | Connect TW39 TTY devices via USB-UART | all (USB) |
-| [RPiCtrl](SW_DevRPiCtrl) | provide extended control by pushbuttons and LED's for RPi installations | RPi |
 | [RPiTTY](SW_DevRPiTTY) | Connect TW39 TTY devices via RPi GPIO  | RPi |
+| [RPiCtrl](SW_DevRPiCtrl) | provide extended control by pushbuttons and LED's for RPi installations | RPi |
 | [ED1000](SW_DevED1000) | Connect ED1000 TTY devices | all |
-| [ITelexClient](SW_DevITelexClient) | Client for i-Telex protocol <br>handles outgoing connections | all |
-| [ITelexSrv](SW_DevITelexSrv) | Server for i-Telex and Telnet protocol<br>handles incoming connections | all | 
+| [i-Telex](SW_DevITelex) | Connect to i-Telex Net as a Client (outgoing connections)<br> and Server (incoming connections) | all | 
+| [Terminal](SW_DevTerminal) | Connect POS terminal devices | all (USB, RS232) | 
 | [News](SW_DevNews) | use the TTY as a printer for selectable RSS feeds |all|
 | [IRC](SW_DevIRC) | TODO | all | 
-| [Twitter](SW_DevTwitter) | connect to Twitter |all|
+| [Twitter](SW_DevTwitter) | Twitter client |all|
+| [TwitterV2](SW_DevTwitterV2) | Twitter client, newer version | all|
 | [Eliza](SW_DevEliza) | TODO | all |
+| [Log](SW_DevLog) | Log to file | all |
 | [Archive](SW_DevARchive) |save prettyprint copy of all in/outgoing messages | all |
+| [CLI](SW_CLI)| Small command line interface for screen <br>mostly for debugging|all|
+| [ShellCmd](SW_DevShellCmd) | execute predefined shell commands | Linux|
+| [REST](SW_DevREST)| TODO||
