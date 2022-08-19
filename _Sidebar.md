@@ -16,7 +16,7 @@
 * [Configuration](SW_Config)
   * [Command line parameters](SW_ConfigCmdLine)
   * [Configuration File](SW_ConfigJSON)
-  * [Modules](SW_Modules)
+  * [Devices](SW_Modules)
   * [Summary of Config Params](SW_ConfigParams)
 * [Debugging/Logging](SW_DebugLog)
 
