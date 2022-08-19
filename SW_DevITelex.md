@@ -55,12 +55,14 @@ Your piTelex instance will be reachable by every i-Telex client which knows host
 
 and include the following information:
 
+* your name and location (city)
 * telex id of your TTY (e.g. 123456 mytelex d)
 * Desired subscriber number (should be the first part of your telex id, if possible)
 * machine type
-* Location
 * IP-address and port of your piTelex system
 
+You will receive a confirmation message after the entry has been created; furthermore, your telex station will be listed and searchable at 
+[http://tlnserv.teleprinter.net/](http://tlnserv.teleprinter.net/), together with all other i-Telex participants.
 
 ### WARNING WARNING WARNING WARNING !!!
 
