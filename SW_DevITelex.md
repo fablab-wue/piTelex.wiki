@@ -1,8 +1,6 @@
 # Device "ITelex"
 
-## Module Information
-
-### System
+## System
 
 | System | Comments |
 | --- | --- |
@@ -11,17 +9,17 @@
 | PC Windows | OK
 | Mac | OK
 
-### Dependencies
+## Dependencies
 
 none
 
-### Command Line Arguments
+## Command Line Arguments
 
 |Parameter | Description|
 |:---------|:-----------|
 |-I [\<port\>]<br> --itelex [\<port\>]|  -I activates i-Telex functionality; <br>specify -I 0 to disable the server part (incoming connections)|
 
-### Config File Parameters
+## Config File Parameters
 
 Part | Parameter | Default | type / range | Description |
 |:---|:----------|:--------|:-------------|:------------|
@@ -32,10 +30,10 @@ ITelexSrv|port|2342|1024 ... 65535|TCP port number (ports <1024 are privileged a
 ITelexSrv|tns-dynip-number|0|positive integer|Initially 0 (disable dynamic IP update). Set to own i-Telex calling number to enable dynamic IP update – must be agreed on with i-Telex administrators.
 ITelexSrv|tns-pin|None|positive integer < 65536|PIN for dynamic IP update; set according to i-Telex administrator‘s instructions
 
-### Description
+## Description
 The i-Telex device modules allow for connection to other TTYs using the i-Telex-protocol. For detailed information on i-Telex see [https://www.i-telex.net/](https://www.i-telex.net/)
 
-#### Outgoing connections
+### Outgoing connections
 When the module is enabled in the config file with the default values, you should be instantly able to connect to every i-Telex client as long as your piTelex knows the hostname and port of the remote system. The transformation from `hostname:port` to the subscriber number you dial at your CCU is done in a the first step via a local "phonebook" that defaults to `userlist.csv` in the piTelex directory; and if there is no matching entry, by a query to the "TNS" dictionnary on the network (TNS = "**T**eil**N**ehmer**S**erver" = subscriber server), whose address is hardcoded in the sources. 
 
 > Note: An example of the required file structure of `userlist.csv` is given in `userlist_example.csv`in the piTelex directory.
@@ -45,7 +43,7 @@ When the module is enabled in the config file with the default values, you shoul
 > Note: There are several variants of how piTelex evaluates and processes the dialled number. This can be configured via the global parameter `dial_timeout` and is described in [SW_ConfigJSON#dialing](https://github.com/fablab-wue/piTelex/wiki/SW_ConfigJSON#dialing).
 
 
-#### Incoming connections
+### Incoming connections
 
 Incoming connections require the server part to be active, which is the default setting; to disable incoming connections, set port to zero.
 
