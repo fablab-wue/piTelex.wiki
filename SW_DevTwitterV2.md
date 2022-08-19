@@ -24,6 +24,7 @@ To turn this module on add the following to the devices section of the configura
       "user_mentions": "mch2022telex" 
     }
 ```
+### Description
 
 [This article](https://www.jcchouinard.com/twitter-api-credentials/
 ) shows you how to get these credentials; make sure you give your app 'write' rights as well
