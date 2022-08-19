@@ -66,7 +66,7 @@ and include the following information:
 
 **Do not touch the setting `tns-dynip-number: 0` without authorization by the TNS admins!**
 
-Setting tns-dynip-number to anything except 0 will enable dynamic IPupdates with i-Telex TNS (Teilnehmerserver, Subscriber Server).
+Setting tns-dynip-number to anything except 0 will enable dynamic IP updates with i-Telex TNS (Teilnehmerserver, Subscriber Server).
 Change to something nonzero **if and only if**
 * you've got your number approved by i-Telex administrators, and
 * you've chosen dynamic IP update and told i-Telex administrators so, and
