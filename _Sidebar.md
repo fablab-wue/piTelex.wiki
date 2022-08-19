@@ -4,8 +4,8 @@
 
 ### Hardware
 
-* [Electronics for __TW39__ Current-Loop](HW_ILoop)
-  * [Power for Current-Loop](HW_ILoop_Power)
+* [Electronics for __TW39__ Current Loop](HW_ILoop)
+  * [Power supply for Current Loop](HW_ILoop_Power)
 * [Electronics for __ED1000__](HW_ED1000)
 * [Electronics for __V.10__](HW_V10)
 
