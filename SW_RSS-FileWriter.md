@@ -44,10 +44,10 @@ Finally, the script can be called as follows:
 
 |Cmd|Description |
 |:---|:---|
-`rss-feed start` | fire up all enabled newsfeeds or "rss-feed start {feedname}" to start a single feed listed in the config file.
-`rss-feed status`| list all running newsfeeds.
-`rss-feed stop`  | stop all running newsfeeds or "rss-feed stop {feedname}" to stop a single feed.
-`rss-feed list`  | list all enabled newsfeeds.
+`rss-feed list`  | list all enabled newsfeeds
+`rss-feed start [feedname]` | fire up all or one specified newsfeed(s) in config file  
+`rss-feed status`| list all running newsfeeds
+`rss-feed stop [feedname]`  | stop all or one selected running newsfeed(s)
 `rss-feed help`  | display help 
 
 
