@@ -40,9 +40,7 @@
 |inv\_relay|false|false / true|If true, use inverted signal on pin
 |pin\_power|0|number|GPIO# of pin used to switch off current loop
 |inv\_power|false|false / true|If true, use inverted signal on pin
-|pin\_number\_switch|6|number|GPIO# of pin connected to the number switch; typically wired to pin\_rxd.<br>
-                              Set to -1 to enable `pin\_number\_switch` in module RPiCtrl<br>
-                              Set to 0 to select keyboard dialling 
+|pin\_number\_switch|6|number|GPIO# of pin connected to the number switch; typically wired to pin\_rxd.<br> Set to -1 to enable `pin\_number\_switch` in module RPiCtrl<br> Set to 0 to select keyboard dialling 
 |inv\_number\_switch|false|false / true|If true, use inverted signal on pin
 |use\_observe\_line|true|false / true|If true, monitor *pin\_observe\_line* for state changes of >0,5s
 |pin\_observe\_line|[pin\_rxd]|number|GPIO# of pin to observe
