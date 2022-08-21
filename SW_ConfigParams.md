@@ -137,4 +137,12 @@ Twitter|track|||?
 Twitter|languages|||?
 Twitter|url|||?
 Twitter|host|||?
-Twitter|port|||?
+Twitter|port|||?    
+||||
+TwitterV2|consumer\_key |none||
+TwitterV2|consumer_secret|none||
+TwitterV2|access_token||none||
+TwitterV2|access_token_secret|none||
+TwitterV2|bearer_token|none||
+TwitterV2|user_mentions|none|| 
+
