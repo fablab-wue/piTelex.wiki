@@ -1,5 +1,4 @@
 # Device Module "News"
-TODO...
 
 ## Module Information
 
@@ -27,11 +26,12 @@ TODO...
 
 | Param | Default | Description |
 | :--- | --- | :--- |
-| pathname | 'news'
+| pathname | 'news'| Directory for printable files
 
 ## Description
+The news device monitors a configurable directory for new entries and prints the content of such files at the teleprinter. 
+It is only useful in conjunction with the tool [rssFileWriter.py](RSS File Writer) from the RSS subdirectory which collects and provides printable files for the news module from configurable RSS-feeds.
 
-TODO
 
 ## Implementation
 
