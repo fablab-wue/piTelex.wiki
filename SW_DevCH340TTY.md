@@ -39,9 +39,13 @@ USB-Serial-Adapter (CH340-chip) with V.10 teletype (FS200, FS220):
     -V TTY
     --ttyV10 TTY
 
-Example Windows: telex.py -W COM3
+#### Example Windows: 
 
-Example Linux: telex.py -W /dev/ttyUSB0
+    telex.py -W COM3
+
+#### Example Linux: 
+
+    telex.py -W /dev/ttyUSB0
 
 ### Config File Parameter
 
