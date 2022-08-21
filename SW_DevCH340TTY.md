@@ -78,6 +78,7 @@ Most PCBs with the CH340 chip do not route the CTS pin to a connector. Use a thi
 
 <img src="img/CH340.png" width="120px">
 
+> Note: There are several USB/Serial adapters that use different chips. Be aware that ONLY adapters with CH340 chip are compatible with this project. Only the CH340 chip supports a baud rate of 50 Bd!
 
 ## Implementation
 
