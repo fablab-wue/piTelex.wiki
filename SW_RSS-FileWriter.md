@@ -1,8 +1,10 @@
 ## RSS File Writer
 
-The RSS file writer tool resides in piTelex' subdirectory RSS and is part of the newsfeed functionality of piTelex. While the module [DevNews](SW_DevNews) is responsible for printing incoming messages at the teleprinter, `rssFileWriter.py` is respnsible for collecting messages from selectable RSS newsfeeds. It takes several command line parameters:
+The RSS file writer tool resides in piTelex' subdirectory RSS and is part of the newsfeed functionality of piTelex. It collects messages from a configurable newsfeed, re-formats them according to the limits of an ITA2 teleprinter and stores the output ready for further processing by the module [DevNews](SW_DevNews), which is responsible for printing incoming messages from `rssFileWriter.py` at the teleprinter.
 
 ### Command Line Arguments
+
+`rssFileWriter.py` takes several command line parameters:
 
 | Arg. <br>short | Arg. <br>long | Default | Description | 
 |:--- | :----| :--- | :--- |
@@ -17,11 +19,11 @@ The RSS file writer tool resides in piTelex' subdirectory RSS and is part of the
 
     python3 ./rssFileWriter.py -f -s 65 -n ARD-Tagesschau  -p ./news/ -u https://www.tagesschau.de/xml/rss2
 
-will collect messages from German TV (ARD) news magazine (Tagesschau), reformat it for TTY capabilities and store the output under ./news/.
+will collect messages from German TV (ARD) news magazine (Tagesschau), reformat it and store the output under ./news/.
 < Hint: Remember to create the output path before calling rssFileWriter.py
 
-The RSS subdirectory contains a small bash helper script `rss-feed` for Linux that allows you to start/stop several RSS feeds simultaneously.
-It is configured by a few varaibles you will find in the first lines of code:
+The RSS subdirectory contains also a small bash helper script `rss-feed` for Linux that allows you to start/stop several RSS feeds simultaneously.
+It is configured by a few variables you will find in the first lines of code:
 
 Var|default|Description|
 |:---|:---|:---|
@@ -34,11 +36,11 @@ CFG|$RSSROOT/newsfeeds.cfg| file which holds the information about the RSS feeds
 
 
 For every newsfeed you want to install, create an entry in the CFG file newsfeeds.cfg.
-  Each entry consists of a single line which holds the short identifier (name) of the feed, 
-  followed by the corresponding url, separated by whitespace.
-  The identifier must not contain whitespace.
-  '#' as first non-whitespace-char in a line marks it as comment.
-  Empty lines are permitted.
+*  Each entry consists of a single line which holds the short identifier (name) of the feed, 
+*  followed by the corresponding url, separated by whitespace.
+*  The identifier must not contain whitespace.
+*  '#' as first non-whitespace-char in a line marks it as comment.
+*  Empty lines are permitted.
 
 Finally, the script can be called as follows:
 
