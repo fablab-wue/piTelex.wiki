@@ -5,7 +5,7 @@ The RSS file writer tool resides in piTelex' subdirectory RSS and is part of the
 ### Command Line Arguments
 
 | Arg. short | Arg. long | Default | Description | 
-|:--- | :--- | :----| :--- | :--- |
+|:--- | :----| :--- | :--- |
 | -u  |--feedurl | https://www.faz.net/rss/aktuell|RSS feed URL
 |-t   |--timeout| 10| timeout(seconds) between fetching feed updates
 |-f   |--forget-past|false|Don't look back"
