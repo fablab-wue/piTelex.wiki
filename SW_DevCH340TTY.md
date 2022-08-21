@@ -64,6 +64,17 @@ Using an adapter board (or adapter cable - for V.10) based on the chip CH340 the
 
 With the Python library "PySerial" all necessary settings can be done to handle 50 baud, 5 data-bits and 1.5 stop-bits. Also, the handshake pins RTS and DTR can be set by this library.
 
+### RTS/CTS Hack for TW39
+
+To decode the TW39 protocol correctly, it is necessary to detect a permanent low and high level on the RXD pin. Neither the CH340 chip nor the drivers drivers can handle that. The hack is to use a separate input pin (CTS) to detect the state of the line.
+
+__Therefore the pin RXD has to be connected to pin CTS of the CH340 chip.__
+
+Most PCBs with the CH340 chip do not route the CTS pin to a connector. Use a thin wire to connect the pins 3 and 9 directly on the chip.
+
+<img src="img/CH340.png" width="120px">
+
+
 ## Implementation
 
 TODO
