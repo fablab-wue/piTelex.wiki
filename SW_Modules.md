@@ -12,10 +12,10 @@ The following device modules are available. The links in the table lead to a mor
 | [i-Telex](SW_DevITelex) | Connect to i-Telex Net as a Client (outgoing connections)<br> and Server (incoming connections) | all | 
 | [Terminal](SW_DevTerminal) | Connect POS terminal devices | all (USB, RS232) | 
 | [News](SW_DevNews) | use the TTY as a printer for selectable RSS feeds |all|
-| [IRC](SW_DevIRC) | TODO | all | 
+| [IRC](SW_DevIRC) | IRC Client | all | 
 | [Twitter](SW_DevTwitter) | Twitter client |all|
 | [TwitterV2](SW_DevTwitterV2) | Twitter client, newer version | all|
-| [Eliza](SW_DevEliza) | TODO | all |
+| [Eliza](SW_DevEliza) | Chat with a fun therapist | all |
 | [Log](SW_DevLog) | Log to file | all |
 | [Archive](SW_DevARchive) |save prettyprint copy of all in/outgoing messages | all |
 | CLI| Small command line interface for screen <br>mostly for debugging, see under [Screen](SW_DevScreen)|all|
