@@ -1,7 +1,5 @@
 # Device Module "CH340TTY"
 
-TODO...
-
 ## Module Information
 
 ### System
@@ -47,19 +45,23 @@ Example Linux: telex.py -W /dev/ttyUSB0
 
 ### Config File Parameter
 
-| Param | Default | Description |
-| :--- | --- | :--- |
-| portname | '/dev/ttyUSB0' |
-| baudrate | 50 |
-| bytesize | 5 |
-| stopbits | 1.5 |
-| uscoding | False |
-| loopback | None |
-| loc_echo | False |
+| Param | Default | type/range|Description |
+| :--- | --- | --- | :--- |
+
+portname|"/dev/ttyUSB0"|string|serial port used (COMx: in Windows)
+baudrate|50|50, 75, 100|Baud rate
+bytesize|5|5 … 8|# of Databits
+stopbits|1.5|1, 1.5, 2|# of stopbits
+coding|0|0,1,2,3|0:ITA2=CCITT2, 1:US, 2:MKT2, 3:ZUSE (see txCode.md)
+loopback|true|false / true|if true, sent characters are removed from receive buffer
+loc\_echo|false|false / true|if true, echo back all characters received from teleprinter
+inverse\_dtr|false|false / true|If true, use inverted signal
+inverse\_rts|false|false / true|If true, use inverted signal
+
 
 ## Description
 
-Using an adapter board (or adapter cable - for V.10) based on the chip CH340 the device is detected as normal (virtual) serial interface. In Windows the device is shown as 'COMx'. In Linux it is shown as '/dev/ttyUSBx'.
+Using an adapter board (or adapter cable - for V.10) based on the chip CH340 the device is detected as normal (virtual) serial interface. In Windows the device is shown as 'COMx:'. In Linux it is shown as '/dev/ttyUSBx'.
 
 With the Python library "PySerial" all necessary settings can be done to handle 50 baud, 5 data-bits and 1.5 stop-bits. Also, the handshake pins RTS and DTR can be set by this library.
 
