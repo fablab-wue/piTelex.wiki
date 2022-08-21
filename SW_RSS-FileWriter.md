@@ -42,11 +42,13 @@ For every newsfeed you want to install, create an entry in the CFG file newsfeed
 
 Finally, the script can be called as follows:
 
-      rss-feed start  fire up all enabled newsfeeds or "rss-feed start {feedname}" to start a single feed listed in the config file.
+`rss-feed start`  fire up all enabled newsfeeds or "rss-feed start {feedname}" to start a single feed listed in the config file.
       rss-feed status list all running newsfeeds.
       rss-feed stop   stop all running newsfeeds or "rss-feed stop {feedname}" to stop a single feed.
       rss-feed list   list all enabled newsfeeds.
-      rss-feed help   display help screen.
+      rss-feed help   display help 
+
+
 
 
     
