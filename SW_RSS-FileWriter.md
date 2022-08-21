@@ -42,6 +42,16 @@ For every newsfeed you want to install, create an entry in the CFG file newsfeed
 *  '#' as first non-whitespace-char in a line marks it as comment.
 *  Empty lines are permitted.
 
+#### Example:
+
+```
+# Name of service and URL of service
+FAZ 		https://www.faz.net/rss/aktuell/
+# This is a comment. Blank lines are ignored as well
+
+ARD-Tagesschau	https://www.tagesschau.de/xml/rss2
+```
+
 Finally, the script can be called as follows:
 
 |Cmd|Description |
