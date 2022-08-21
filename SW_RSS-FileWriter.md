@@ -29,7 +29,7 @@ RSSROOT|/home/pi/piTelex/RSS-feed | base directory for the RSS news data
 NEWS|$RSSROOT/news| see -p above
 LOG|$NEWS/log| Directory for logfiles|
 LINELENGTH|65| see -s above
-CFG|$RSSROOT/newsfeeds.cfg| file which holds the information of the RSS feeds to monitor.
+CFG|$RSSROOT/newsfeeds.cfg| file which holds the information about the RSS feeds to monitor.
 
 
 
