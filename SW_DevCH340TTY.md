@@ -47,7 +47,6 @@ Example Linux: telex.py -W /dev/ttyUSB0
 
 | Param | Default | type/range|Description |
 | :--- | --- | --- | :--- |
-
 portname|"/dev/ttyUSB0"|string|serial port used (COMx: in Windows)
 baudrate|50|50, 75, 100|Baud rate
 bytesize|5|5 … 8|# of Databits
