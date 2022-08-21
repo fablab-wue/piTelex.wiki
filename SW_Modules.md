@@ -18,6 +18,6 @@ The following device modules are available. The links in the table lead to a mor
 | [Eliza](SW_DevEliza) | TODO | all |
 | [Log](SW_DevLog) | Log to file | all |
 | [Archive](SW_DevARchive) |save prettyprint copy of all in/outgoing messages | all |
-| [CLI](SW_CLI)| Small command line interface for screen <br>mostly for debugging, see under [Screen](SW_DevScreen)|all|
+| CLI| Small command line interface for screen <br>mostly for debugging, see under [Screen](SW_DevScreen)|all|
 | [ShellCmd](SW_DevShellCmd) | execute predefined shell commands | Linux|
 | [REST](SW_DevREST)| TODO||
