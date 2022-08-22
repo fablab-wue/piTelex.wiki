@@ -17,7 +17,7 @@ html2text | pip3 install html2text
 | -u  |--feedurl | https://www.faz.net/rss/aktuell|RSS feed URL
 |-t   |--timeout| 10| timeout(seconds) between fetching feed updates
 |-f   |--forget-past|false|Don't look back"
-|-p   |--ouput-path|./| Output files path (where [DevNews](SW_DevNews) looks for messages)
+|-p   |--ouput-path|./| Output files path (where [News](SW_DevNews) looks for messages)
 |-n   |--visible-name|empty|Prepend this string to each heading
 |-s   |--split-lines|69|max. # of characters per line
 
