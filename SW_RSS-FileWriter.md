@@ -28,6 +28,19 @@ html2text | pip3 install html2text
 will collect messages from German TV (ARD) news magazine (Tagesschau), reformat it and store the output under ./news/.
 > Hint: Remember to create the output path before calling rssFileWriter.py
 
+#### Example Printout
+
+```
+ARD-Tagesschau  22.08.2022 10:25:29
+
+== Erneute Zinssenkung soll Chinas Wirtschaft ankurbeln ==
+Die People's Bank of China hat ein weiteres Mal zwei ihrer
+Leitzinssätze gesenkt. Mit den Zinssenkungen versucht die
+chinesische Notenbank, die schwächelnde Wirtschaft im Land
+anzukurbeln.  
+++++
+```
+
 ### Helper Script
 
 The RSS subdirectory contains also a small bash helper script `rss-feed` for Linux that allows you to start/stop several RSS feeds simultaneously.
