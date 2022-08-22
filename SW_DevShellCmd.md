@@ -46,7 +46,7 @@ This module allows you to execute a shell command on escape sequences. On occurr
       }
     }
 ```
->Note: The output of the commands is sent to the screen module.
+>Note: The output of the commands is sent to the screen module, but not to the teleprinter
 
 ## Implementation
 
