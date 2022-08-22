@@ -17,7 +17,7 @@ The RSS file writer tool resides in piTelex' subdirectory RSS and is part of the
 
 #### Example (linux):
 
-    python3 ./rssFileWriter.py -f -s 65 -n ARD-Tagesschau  -p ./news/ -u https://www.tagesschau.de/xml/rss2
+    ./rssFileWriter.py -f -s 65 -n ARD-Tagesschau  -p ./news/ -u https://www.tagesschau.de/xml/rss2
 
 will collect messages from German TV (ARD) news magazine (Tagesschau), reformat it and store the output under ./news/.
 < Hint: Remember to create the output path before calling rssFileWriter.py
