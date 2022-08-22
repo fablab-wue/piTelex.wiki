@@ -30,7 +30,7 @@ Example: telex.py -A
 ## Description
 
 The archive module saves a prettyprint(able) copy of each incoming and outgoing message in the specified directory.
-The filenames contain Date an Time of the message as  well as the answerback of the remote machine for easier distinction.
+The filenames contain date an time of the message as  well as the direction (from/to) and the answerback of the remote machine for easier distinction.
 
 ### Helper script
 
