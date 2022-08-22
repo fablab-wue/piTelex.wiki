@@ -17,7 +17,7 @@ The following device modules are available. The links in the table lead to a mor
 | [TwitterV2](SW_DevTwitterV2) | Twitter client, newer version | all|
 | [Eliza](SW_DevEliza) | Chat with a fun therapist | all |
 | [Log](SW_DevLog) | Log to file | all |
-| [Archive](SW_DevARchive) |save prettyprint copy of all in/outgoing messages | all |
+| [Archive](SW_DevArchive) |save prettyprint copy of all in/outgoing messages | all |
 | CLI| Small command line interface for screen <br>mostly for debugging, see under [Screen](SW_DevScreen)|all|
 | [ShellCmd](SW_DevShellCmd) | execute predefined shell commands | Linux|
 | [REST](SW_DevREST)| TODO||
