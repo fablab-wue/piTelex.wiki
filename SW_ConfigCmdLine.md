@@ -41,7 +41,7 @@ Below is a list of all command line parameters together with a short explanation
 | `-Z`        | `--eliza`         | enable Eliza chat bot                                       | `false` | [Eliza](SW_DevEliza)           |
 | `-A`        | `--archive`       | enable archive module                                       | `false` | [Archive](SW_DevArchive)        |
 | `-S`        | `--shellcmd`      | enable dictionary of shellcommands                          | `false` | [ConfigFile](SW_DevJSON)       |
-| `-L <file>` | `--log <file>`    | Log all incoming and outgoing characters to `<file>`        | `none`  | |Log](SW_DevLog)               |
+| `-L <file>` | `--log <file>`    | Log all incoming and outgoing characters to `<file>`        | `none`  | [Log](SW_DevLog) |
 | `-d <level>`| `--debug <level>` | turn on debugging at`<level>`                               | `0`     | deprecated                     |
 | `-c <file>` | `--config <file>` | set name of central confguration file                       | `./telex.json` | [ConfigFile](SW_DevJSON)|
 | `-k <id>`   | `--id <id>`       | set machine id ("Kennungsgeber")<br>leave empty to use Hardware ID| `none`   |[ConfigFile](SW_DevJSON) |       
