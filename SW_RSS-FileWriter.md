@@ -22,6 +22,8 @@ The RSS file writer tool resides in piTelex' subdirectory RSS and is part of the
 will collect messages from German TV (ARD) news magazine (Tagesschau), reformat it and store the output under ./news/.
 < Hint: Remember to create the output path before calling rssFileWriter.py
 
+### Helper Script
+
 The RSS subdirectory contains also a small bash helper script `rss-feed` for Linux that allows you to start/stop several RSS feeds simultaneously.
 It is configured by a few variables you will find in the first lines of code:
 
