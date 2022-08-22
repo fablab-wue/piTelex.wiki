@@ -26,7 +26,7 @@
 
 | Param | Default | Description |
 | :--- | --- | :--- |
-| pathname | 'news'| Directory for printable files
+| pathname | 'news'| Directory to be monitored for printable files
 
 ## Description
 The news device monitors a configurable directory for new entries and prints the content of such files at the teleprinter. 
