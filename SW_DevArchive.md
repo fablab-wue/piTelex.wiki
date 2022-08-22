@@ -39,7 +39,7 @@ in a human friendly form.
 
 #### Command line:
 
-       prettyfy-archive-file <archive-file-to-print>
+       prettify-archive-file <archive-file-to-print>
 
 
 
