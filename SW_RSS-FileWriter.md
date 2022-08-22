@@ -63,7 +63,7 @@ Finally, the script can be called as follows:
 `rss-feed stop [feedname]`  | stop all or one selected running newsfeed(s)
 `rss-feed help`  | display help 
 
-
+> Hint: if necessary, make `rss-feed`executable (`chmod +x rss-feed`)
 
 
     
