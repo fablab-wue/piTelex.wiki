@@ -14,7 +14,7 @@
 * [Overview](SW)
 * [Installation](SW_Install)
 * [Configuration](SW_Config)
-  * [Command line parameters](SW_ConfigCmdLine)
+  * [Command Line Arguments](SW_ConfigCmdLine)
   * [Configuration File](SW_ConfigJSON)
   * [Devices](SW_Modules)
   * [Summary of Config Params](SW_ConfigParams)
