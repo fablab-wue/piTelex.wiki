@@ -46,7 +46,7 @@ Below is a list of all command line parameters together with a short explanation
 | `-c <file>` | `--config <file>` | set name of central confguration file                       | `./telex.json` | [ConfigFile](SW_ConfigJSON)|
 | `-k <id>`   | `--id <id>`       | set machine id ("Kennungsgeber")<br>leave empty to use Hardware ID| `none`   |[ConfigFile](SW_ConfigJSON):<br>wru_id|       
 |          | `--id-fallback  ` | use software id (set with `-k`) <br>in case of hardware failure | `false` | [ConfigFile](SW_DevJSON):<br>wru_replace_always   |                       
-|          | `--errorlogpath <path>`| specify path of errlog directory                           | `./` |  |[ConfigFile](SW_ConfigJSON):<br>errorlog_path |
+|          | `--errorlogpath <path>`| specify path of errlog directory                           | `./` | [ConfigFile](SW_ConfigJSON):<br>errorlog_path |
 | `-q`        | `--quiet`         | disable status messages to stdout                           | `true` |          |
 | `-s`        | `--save`          | write actual config to configfile                           | `false` |          |
 
