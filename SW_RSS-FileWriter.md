@@ -2,6 +2,12 @@
 
 The RSS file writer tool resides in piTelex' subdirectory RSS and is part of the newsfeed functionality of piTelex. It collects messages from a configurable newsfeed, re-formats them according to the limits of an ITA2 teleprinter and stores the output ready for further processing by the module [News](SW_DevNews), which is responsible for printing incoming messages from `rssFileWriter.py` at the teleprinter.
 
+### Requirements
+
+
+|:---|:---|
+html2text | pip3 install html2text
+
 ### Command Line Arguments
 
 `rssFileWriter.py` takes several command line parameters:
