@@ -4,7 +4,7 @@ The RSS file writer tool resides in piTelex' subdirectory RSS and is part of the
 
 ### Requirements
 
-
+Python<br>module|Install
 |:---|:---|
 html2text | pip3 install html2text
 
