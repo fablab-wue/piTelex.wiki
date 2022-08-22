@@ -34,7 +34,7 @@ The filenames contain Date an Time of the message as  well as the answerback of 
 
 ### Helper script
 
-`prettify-archive-file`, which is merely a symbolic link to the Archive module file can print a single archive file at the console
+`prettify-archive-file`, which is merely a symbolic link to the Archive module file, can print a single archive file at the console
 in a human friendly form.
 
 #### Command line:
