@@ -39,14 +39,14 @@ Below is a list of all command line parameters together with a short explanation
 | arg<br>short| arg<br>long       | Description                                                 | default | See also                       |
 |-------------|-------------------|-------------------------------------------------------------|---------|--------------------------------|
 | `-Z`        | `--eliza`         | enable Eliza chat bot                                       | `false` | [Eliza](SW_DevEliza)           |
-| `-A`        | `--archive`       | enable archive module                                       | `false` | [Archive](SW_DevAchive)        |
+| `-A`        | `--archive`       | enable archive module                                       | `false` | [Archive](SW_DevArchive)        |
 | `-S`        | `--shellcmd`      | enable dictionary of shellcommands                          | `false` | [ConfigFile](SW_DevJSON)       |
-| `-L <file>` | `--log <file>`    | Log all incoming and outgoing characters to `<file>`        | `none`  | |
+| `-L <file>` | `--log <file>`    | Log all incoming and outgoing characters to `<file>`        | `none`  | |Log](SW_DevLog)
 | `-d <level>`| `--debug <level>` | turn on debugging at`<level>`                               | `0`     | deprecated                     |
 | `-c <file>` | `--config <file>` | set name of central confguration file                       | `./telex.json` | [ConfigFile](SW_DevJSON)|
-| `-k <id>`   | `--id <id>`       | set machine id ("Kennungsgeber")<br>leave empty to use Hardware ID| `none`     |                       |
-| ``          | `--id-fallback  ` | use software id (set with `-k`) <br>in case of hardware failure | `false` |                            |
-| ``          | `--errorlogpath <path>`| specify path of errlog directory                           | `./` |       |
+| `-k <id>`   | `--id <id>`       | set machine id ("Kennungsgeber")<br>leave empty to use Hardware ID| `none`     |[ConfigFile](SW_DevJSON)                       |
+| ``          | `--id-fallback  ` | use software id (set with `-k`) <br>in case of hardware failure | `false` | [ConfigFile](SW_DevJSON)                           |
+| ``          | `--errorlogpath <path>`| specify path of errlog directory                           | `./` |       |[ConfigFile](SW_DevJSON)
 | `-q`        | `--quiet`         | disable status messages to stdout                           | `true` |          |
 | `-s`        | `--save`          | write actual config to configfile                           | `false` |          |
 
