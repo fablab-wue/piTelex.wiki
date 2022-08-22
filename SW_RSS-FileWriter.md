@@ -33,10 +33,10 @@ will collect messages from German TV (ARD) news magazine (Tagesschau), reformat 
 ```
 ARD-Tagesschau  22.08.2022 10:25:29
 
-== Erneute Zinssenkung soll Chinas Wirtschaft ankurbeln ==
-Die People's Bank of China hat ein weiteres Mal zwei ihrer
-Leitzinssätze gesenkt. Mit den Zinssenkungen versucht die
-chinesische Notenbank, die schwächelnde Wirtschaft im Land
+== erneute zinssenkung soll chinas wirtschaft ankurbeln ==
+die people's bank of china hat ein weiteres mal zwei ihrer
+leitzinssaetze gesenkt. mit den zinssenkungen versucht die
+chinesische notenbank, die schwaechelnde wirtschaft im land
 anzukurbeln.  
 ++++
 ```
