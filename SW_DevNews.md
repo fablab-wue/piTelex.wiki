@@ -17,7 +17,7 @@
 | --- | --- | --- |
 | watchdog | pip install watchdog | -
 
-### Command Line
+### Command Line Arguments
 
     -N PATH
     --news PATH
