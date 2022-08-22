@@ -1,6 +1,6 @@
-## Configuration by command line parameters
+## Configuration by Command Line Arguments
 
-`telex.py` as the main routine of piTelex can be called with a bunch of cmdline parameters.
+`telex.py` as the main routine of piTelex can be called with a bunch of cmdline arguments.
 These are primarily meant for temporary overriding or generation of the main configuration file, which defaults to `telex.json`.
 Your final configuration should be represented by this file, so that specifying command line arguments should be obsolete, except perhaps `-c` to specify the correct config file (this could be necessary e.g. if you plan to run more than one instance of pitelex from the same account).
 
