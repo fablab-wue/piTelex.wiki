@@ -18,9 +18,9 @@ Screen|show_BuZi|false|false / true| if true, show special characters for Bu / Z
 ||||
 ED1000SC|recv\_debug|false|false / true|If true, output recv\_debug.log file inside which the respective filter power output levels for every sample are recorded. Use only for debugging (file will grow quickly).
 
-#### Global parameter `debug`:
+<!-- #### Global parameter `debug`:
 Really useless, in fact. No more function nowhere in the program code AFAIK. Should be removed ASAP :-)
-
+-->
 #### Global parameter `errorlog_path`:
 Useful for debugging. Can be configured by parameter `errorlog_path`. Specifies the directory where piTelex will put its logging output.
 Verbosity can be increased by editing the main file `telex.py` and activating `DEBUG`-level by uncommenting the relevant line:
