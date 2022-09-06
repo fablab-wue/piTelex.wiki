@@ -10,7 +10,7 @@ Module|Parameter|Default|Type or range|Comment
 (Global)|debug|3|1 .... 5|Debug level (will be deprecated soon)
 (Global)|errorlog_path|error_log|string|Directory path for Error log
 ||||
-Log|filename|"log.txt"|string|path to logfile
+Log|filename|"log.txt"|string|path to transcript file
 ||||
 Screen|show\_ctrl|true|false / true|if true, show control sequences on screen
 Screen|show\_info|false|false / true|if true, show additional info on screen
@@ -20,7 +20,9 @@ ED1000SC|recv\_debug|false|false / true|If true, output recv\_debug.log file ins
 
 
 ### Error logging
-All logged information is saved in a monthly rotating file inside the path given. If the latter is relative, it's interpreted relative to where this Python file is stored. The logging level can be set in `telex.py`. Look for the following lines and change to your needs
+All logged information is saved in a monthly rotating file inside the path given. If the latter is relative, it's interpreted relative to where this Python file is stored. The parameter `errorlog_path` specifies the directory where piTelex will put its logging output.
+
+The logging level can be set in `telex.py`. Look for the following lines and change to your needs:
 
 ```python
 # Default log level for all modules
@@ -31,16 +33,8 @@ Available loglevels are NOTSET, DEBUG, INFO, WARN, ERROR, CRITICAL. Only log mes
 > Note: Use DEBUG level with care: Depending on the selected modules the error log can grow rapidly! Keep an eye on your logfile :-)  
 
 
-
-#### Global parameter `errorlog_path`:
-Useful for debugging. Can be configured by parameter `errorlog_path`. Specifies the directory where piTelex will put its logging output.
-Verbosity can be increased by editing the main file `telex.py` and activating `DEBUG`-level by uncommenting the relevant line:
-
-
-
 ### Module `log`:
-The above mentioned error logging is different from the log module. It implements a communication trace log (i.e. it logs the data read from all piTelex modules). To use this kind of logging, include and enable the `log` module and specify the filename of the log file. 
-`filename`may be an absolute file path: if given as a relative path, it is related to piTelex' home directory. 
+The above mentioned error logging is different from the function of the `log` module. It implements a communication trace log (i.e. it logs the data read from all piTelex modules). To use this kind of logging, include and enable the module and specify the filename of the log file. `filename`may be an absolute file path: if given as a relative path, it is related to piTelex' home directory. 
 This file logs all data and commands (`ESC`-*) that run through the central loop, in correct order. 
 
 ### Module `screen`:
