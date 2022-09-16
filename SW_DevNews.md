@@ -46,11 +46,11 @@ Setting up a couple of newsfeeds requires the following steps:
 * start the newsfeed reader with `RSS-feed/rss-feed start`
 * wait for your first news to be printed :-)
 
-The newsfeed reader and the device News run independently fom each other. [rssFileWriter.py](SW_RSS-FileWriter) just monitors the feed(s) and writes the messages to the configured directory. Device News monitors this directory (if configured correctly) for new entries and prints them. To stop the printing of RSSfeeds, it is sufficient to stop [rssFileWriter.py](SW_RSS-FileWriter) e.g. with
+The newsfeed reader and the device News run independently fom each other. [rssFileWriter.py](SW_RSS-FileWriter) just monitors the feed(s) and writes the messages to the configured directory. Device News monitors this directory (if configured correctly) for new entries and prints them. To stop the printing of RSSfeeds, it is sufficient to stop [rssFileWriter.py](SW_RSS-FileWriter) e.g. with `RSS-feed/rss-feed stop`.
+Device News may remain enabled, piTelex restart is not required.
 
-    RSS-feed/rss-feed stop
 
-Device News may remain enabled, so that no restart of piTelex is required.
+
 ## Implementation
 
 TODO
