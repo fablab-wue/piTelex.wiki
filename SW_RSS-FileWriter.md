@@ -48,8 +48,8 @@ It is configured by a few variables you will find in the first lines of code:
 
 Var|default|Description|
 |:---|:---|:---|
-RSSROOT|/home/pi/piTelex/RSS-feed | base directory for the RSS news data
-NEWS|$RSSROOT/news| see -p above
+RSSROOT|/home/pi/piTelex/RSS-feed | base directory for the RSS news system
+NEWS|$RSSROOT/news| Output files path (where [News](SW_DevNews) looks for messages)
 LOG|$NEWS/log| Directory for logfiles|
 LINELENGTH|65| see -s above
 CFG|$RSSROOT/newsfeeds.cfg| file which holds the information about the RSS feeds to monitor.
