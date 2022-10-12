@@ -37,7 +37,7 @@ The settings in the file `telex.json` have to be adapted:
       "use_observe_line": true,
       "pin_observe_line": 10,
       "inv_observe_line": true,
-      "baudrate": 200,
+      "baudrate": 100,
       "coding": 0,
       "loopback": false
     },
@@ -68,7 +68,7 @@ Below the printer cover there are some switches. Set them as follows:
 * __Speaker__ Volume as you like.
 * __✦__ to __⦾__ (on). Enable ID request; ID (Kennungsgeber) may be sent to other machines.
 * __Abruf__ (request) to __⦾__ (on), if needed. If set to on and the FS200 receives a previously saved sequence of characters, it starts the tape reader and sends the contents of the tape to the remote station. If not needed, leave it at __⧂__ (off).
-* __200__ bd. or any baud rate you prefer, but remember to adapt the corresponding setting in config file `telex.json`.
+* __100__ bd. or any baud rate you prefer, but remember to adapt the corresponding setting in config file `telex.json`.
 * __ARQ__ to __⧂__ (off). (On would allow external character retrieval from reader or keybord memory)
 * __HDx/Dx__ to __HDx__ (half duplex).
 
