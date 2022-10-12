@@ -107,7 +107,7 @@
   * Start telex with:
 
          cd ~/piTelex
-         ./telex.py -G
+         ./telex.py 
 
     > Note: See [here](SW_ConfigCmdLine) for more args
   * Stop with Ctrl-C
