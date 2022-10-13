@@ -35,33 +35,6 @@ All you need is a CH340-USB-adapter with RS232 level and a adapter cable/case as
 
 <img src="img/V10AdapterVar2a.jpg" width="300px"> <img src="img/V10AdapterVar2b.jpg" width="300px">
 
-### FS200 Settings
-
-Below the printer cover are some switches. Set them as followed:
-
-* __≡__ to __1__. Printer feed control - line spacing.
-* __❮/≡__ to __⦾__ (on). Return-button implies WR  (CR) and ZI (LF).
-* __Speaker__ as you wish.
-* __✦__ to __⦾__ (on). ID (Kennungsgeber) can be send to other machines.
-* __Abruf__ (request) to __⦾__ (on). The ID (Kennungsgeber) can be requested from other machines.
-* __50__ bd. Other baud rates can also be used but must be set in config file `telex.json`..
-* __ARQ__ to __⧂__ (off).
-* __HDx/Dx__ to __HDx__ (half duplex).
-
-With duplex protocol switch set to __HDx__ and using the adapter with diodes the own typed text is echoed back (hardware loop) and printed in __red__ and the text from the other machine is printed in __black__.
-
-##### Program the device ID (Kennungsgeber)
-
-* Press `LOK`-key
-* Press `A.../1...`-key
-* Type in the text `KENNUNG:`
-  * Red LED in `MAG`-key is on
-* Press the return-key and type your ID like `12345 MYSELF D` (max. 18 characters) and press the return-key
-* Press `MAG`-key
-  * Red LED in `MAG`-key turns off
-  * Status is printed
-
-> For more setting details see the FS200 user manual (German language)
 
 ---
 
