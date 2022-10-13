@@ -31,6 +31,7 @@
 * __V.10__ (TeKaDe FS200)
   * [with CH340](Example_V10) (Win.PC)
   * [with Raspberry Pi GPIO](Example_V10RPi)
+  * [FS200Z/FS220Z HOWTO](HOWTO_FS200)
 
 ### Additional Information
 
