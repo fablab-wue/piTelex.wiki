@@ -58,5 +58,5 @@ To use the i-Telex communication module start the program with the additional `-
 
 The argument `-I` starts the i-Telex [client](SW_DevITelexClient) and  the argument `-I <port>` starts client AND the [server](SW_DevITelexSrv) listening to the port.
 
-> Note: Instead of using [command line arguments](SW_ConfigCmdLine), you could also (= should better) adapt the [configuration file](SW_ConfigJSON) to your needs and the call `telex.py`without further arguments.
+> Note: Instead of using [command line arguments](SW_ConfigCmdLine), you could also (= should better) adapt the [configuration file](SW_ConfigJSON) to your needs and then call `telex.py`without further arguments.
 
