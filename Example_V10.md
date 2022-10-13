@@ -85,36 +85,4 @@ To use the i-Telex communication module start the program with the additional `-
 
 The argument `-I` starts the i-Telex [client](SW_DevITelexClient) and  the argument `-I <port>` starts client AND the [server](SW_DevITelexSrv) listening to the port.
 
-#### Establish a Call to an other i-Telex device
-
-Follow this steps:
-
-* Press `LIN`-key.
-  * The LED in `LIN`-key is on.
-  * The FS200 powers up the printer.
-  * The paper illumination is switched on.
-* Type in the i-Telex-Number on the keyboard.
-  * If the number is complete and valid a connection is established automatically.
-  * If a LED is present in the adapter cable this LED is switched on at an established connection.
-* Type your message...
-* To end a connection press `LOK`-key and wait 1 second.
-  * The connection is automatically ended by the FS200.
-  * The LED in the `LOK`-key is turned off after a timeout of about 30 seconds.
-
-> Note: There is no explicit ST-button (stop) on the FS200.
-
-#### Receive a Call from an other i-Telex device
-
-If the FS200 is in idle mode (all LEDs off), it is ready for receiving a call.
-
-On an incoming call the FS200 starts the printer and switches the paper illumination on. Each incoming character is printed immediately.
-
-If you want to write back (chat), you have to press the `LIN`-key first.
-
-The connection is closed by the caller or by FS200 timeout.
-
-> For more info on i-Telex communication see [i-Telex Net](https://www.i-telex.net/) (German language)
-
-<img src="img/FS220.jpg" width="300px">
-
-TODO more text...
+> Note: Instead of using command line arguments, you could also (= should better) adapt the configuration file to your needs and the call `telex.py`without further arguments.
