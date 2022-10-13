@@ -111,6 +111,9 @@
 
     > Note: See [here](SW_ConfigCmdLine) for more args
   * Stop with Ctrl-C
+Chances are that you will encounter a bunch of error messages, but don't give up :-)
+piTelex isn't configured yet to meet your hardware environment, Yoy may try to select the correct mode by specifying [command line arguments](SW_ConfigCmdLine), but really fine grained control can only be achieved by editing the [configuration file](SW_ConfigJSON) to reflect your needs. 
+> Note: Remember to restart `telex.py` after changes to the configuration file have been made.
 
 ### Set up automatic start of telex service at boot:
 If everything is working fine up to here, you might want to start pitelex.service automagically at boot time. 
