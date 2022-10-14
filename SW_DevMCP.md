@@ -7,9 +7,9 @@ MCP contains the central "heartbeat" of the system, it monitors the different st
 There are five main states:
 
 |State|Name|Description|
-|+----|+---|+----------|
+|-----|----|-----------|
 | ZZ  | Sleeping |StandBy, Teleprinter off, waiting for action|
-| Z   | Offline  |Teleprinter may be on (depending on module),|
+| Z   | Offline  |Teleprinter may be on (depending on module)|
 | WB  | Dialing<br>"**W**ähl**B**ereit"|  |
 | A   | ActiveInit |Connection established, printer start command sent|
 | AA  | ActiveReady|Connection established, printer ready|
