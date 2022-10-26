@@ -42,7 +42,7 @@ There are five main states:
 | A   | ActiveInit |Connection established, printer start command sent|
 | AA  | ActiveReady|Connection established, printer ready|
 
-Commands are identified by a preceeding <ESC>, therefore issuing `<ESC>-A<Enter>` e.g. in the screen modules will switch on the teleprinter and will output someting like `<MCP:TP1><piT:AA>`.
+Commands are identified by a preceeding `<ESC>`, therefore issuing `<ESC>-A<Enter>` e.g. in the screen modules will switch on the teleprinter and will output someting like `<MCP:TP1><piT:AA>`.
 These are messages from different modules. To the left of the colon is the abbreviated module identifier, to the right the output of the module. In the above example MCP reacts to our `A` command by giving the command to switch in the teleprinter; after execution of the 'printer on' command the RPiTTY module sends message `AA` (printer ready).
 
 
