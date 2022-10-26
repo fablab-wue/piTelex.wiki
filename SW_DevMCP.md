@@ -45,6 +45,32 @@ There are five main states:
 Commands are identified by a preceeding `<ESC>`, therefore issuing `<ESC>-A<Enter>` e.g. in the screen modules will switch on the teleprinter and will output someting like `<MCP:TP1><piT:AA>`.
 These are messages from different modules. To the left of the colon is the abbreviated module identifier, to the right the output of the module. In the above example MCP reacts to our `A` command by giving the command to switch in the teleprinter; after execution of the 'printer on' command the RPiTTY module sends message `AA` (printer ready).
 
+## Available Module Identifiers
+
+| Module | ID |
+|--------|----|
+|txBase|???|
+|Archive|Arc|
+|CH340TTY|chT|
+|ED1000SC|edS|
+|Eliza|Eza|
+|IRC|IRC|
+|ITelexClient|iTc|
+|ITelexSrv|iTs|
+|Log|Log|
+|MCP|MCP|
+|News|Nws|
+|REST|Rst|
+|RPiCtrl|piC|
+|RPiTTY|piT|
+|Screen|Scn|
+|ShellCmd|ShC|
+|Terminal|Trm|
+|Twitter|Twt|
+|TwitterV2|TwtV2|
+
+
+
 
 ## Implementation
 
