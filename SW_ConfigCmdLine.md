@@ -6,6 +6,8 @@ Your final configuration should be represented by this file, so that specifying 
 
 Below is a list of all command line parameters together with a short explanation, as well as a link to further corresponding documentation.
 
+You can also get a summary of the command line arguments by calling `telex.py --help`.
+
 > Please don't get angry if the docs for your favourite topic aren't yet finished; it's all work in progress, but we are trying to get better :-)
 
 ### piTelex Arguments 
@@ -14,7 +16,7 @@ Below is a list of all command line parameters together with a short explanation
 | arg<br>short| arg<br>long      | Description                                                 | default | See also                       |
 |-------------|------------------|-------------------------------------------------------------|---------|--------------------------------|
 | `-G`        | `--RPiTW39`      | enable GPIO on RPi <br>with TW39 teletype                   | `false` | [RPiTTY](SW_DevRPiTTY)         |
-| `-C`        | `--RPiCtrl`      | enable RPi button controls and LEDs                         | `false` | [RPiCtrl](SW_DevRPiCtrl)        |
+|             | `--RPiCtrl`      | enable RPi button controls and LEDs                         | `false` | [RPiCtrl](SW_DevRPiCtrl)        |
 | `-X`        | `--terminal`     | set serial terminal device (8-bit ASCII)                    | `none`  | [Terminal](SW_DevTerminal)     |
 | `-Y <TTY>`  | `--tty <TTY>`    | use CH340 USB adapter <TTY> <br> with teletype w/o dialling | `none`  | [CH340TTY](SW_DevCH340TTY)     |
 | `-W <TTY>`  | `--ttyTW39 <TTY>`| use CH340 USB adapter <TTY> <br> with TW39 teletype (pulse dial) | `none`| [CH340TTY](SW_DevCH340TTY)     |
@@ -30,7 +32,8 @@ Below is a list of all command line parameters together with a short explanation
 |-------------|-------------------|-------------------------------------------------------------|---------|--------------------------------|
 | `-I <port>` | `--iTelex <port>` | enable i-Telex client (and server if `<port>` > 0)          | `-1`    | [iTelexClient](SW_DevITelexClient)<br>[iTelexServer](SW_DevITelexSrv) |
 | `-N <path>` | `--news <path>`   | enable newsticker (news in folder `<path>`)                 | `none`  | [News](SW_DevNews)             |
-| `-T <twa>`  | `--twitter <twa>` | enable twitter client (access details in <twa>, see docs    | `none`  | [Twitter](SW_DevTwitter)       |
+| `-T <twa>`  | `--twitter <twa>` | enable twitter client (access details in <twa>, see docs)   | `none`  | [Twitter](SW_DevTwitter)       |
+|             | `--twitterv2 <twa>`| enable twitter client (access details in <twa>, see docs)   | `none`  | [Twitter](SW_DevTwitter)       |
 | `-C <chan>` | `--IRC <chan>`    | enable IRC Client with channel `<chan>`                     | `none`  | [IRC](SW_DevIRC)               |
 | `-R <templ>`| `--REST <templ>`  | enable REST client with Template `<templ>`                  | `none`  | [REST](SW_DevREST)             |
 
@@ -49,6 +52,7 @@ Below is a list of all command line parameters together with a short explanation
 |          | `--errorlogpath <path>`| specify path of errlog directory                           | `./` | [ConfigFile](SW_ConfigJSON):<br>errorlog_path |
 | `-q`        | `--quiet`         | disable status messages to stdout                           | `true` |          |
 | `-s`        | `--save`          | write actual config to configfile                           | `false` |          |
+| `-h`        | `--help`          | display help message and exit                               | | |
 
 
 With the arguments above only a subset of program and module properties can be set!
