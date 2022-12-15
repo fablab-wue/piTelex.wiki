@@ -48,7 +48,7 @@ Commands are identified by a preceeding `<ESC>`, therefore issuing `<ESC>-A<Ente
 
 These are messages from different modules. To the left of the colon is the abbreviated module identifier, to the right the output of the module. In the above example MCP reacts to our `A` command by giving the command to switch in the teleprinter; after execution of the 'printer on' command the RPiTTY module sends message `AA` (printer ready).
 
-> Hint: For debbuging purposes you can use most of these codes as commands (i.e. embedded in `<ESC>` and `<Enter>`) to force the system into a specific state. But keep in mind that this might lead to an uncertain overall behaviour, because normal state transition conditions are neglected and overridden.
+> Hint: For debbuging purposes you can use most of these codes as commands (i.e. embedded in `<ESC>` and `<Enter>`) to force the system into a specific state. But keep in mind that this might lead to an uncertain overall behaviour, because normal state transition conditions are neglected and overridden. For more commands see [Screen Module](SW_DevScreen)
 
 ## Available Module Identifiers
 
