@@ -32,18 +32,23 @@ The "MCP" Module (= _**M**ain **C**ontrol **P**rogram_? ) builds the central con
 
 MCP contains the central "heartbeat" of the system, it monitors the different states of piTelex, issues commands to the other modules depending on the actual state, reads result codes from the modules and updates the current state of the system.
 
-There are five main states:
+### Main status codes
 
-|State|Name|Description|
+|Code |Name|Description|
 |-----|----|-----------|
 | ZZ  | Sleeping |StandBy, Teleprinter off, waiting for action|
 | Z   | Offline  |Teleprinter may be on (depending on module)|
-| WB  | Dialing<br>"**W**ähl**B**ereit"|  |
+| WB  | Dialing<br>"**W**ähl**B**ereit"|  1. Ready to dial | 2. Dialling|
 | A   | ActiveInit |Connection established, printer start command sent|
 | AA  | ActiveReady|Connection established, printer ready|
 
-Commands are identified by a preceeding `<ESC>`, therefore issuing `<ESC>-A<Enter>` e.g. in the screen modules will switch on the teleprinter and will output someting like `<MCP:TP1><piT:AA>`.
+### Issuing commands
+
+Commands are identified by a preceeding `<ESC>`, therefore issuing `<ESC>-A<Enter>` e.g. in the screen module will switch the teleprinter on and will output someting like `<MCP:TP1><piT:AA>`.
+
 These are messages from different modules. To the left of the colon is the abbreviated module identifier, to the right the output of the module. In the above example MCP reacts to our `A` command by giving the command to switch in the teleprinter; after execution of the 'printer on' command the RPiTTY module sends message `AA` (printer ready).
+
+> Hint: For debbuging purposes you can use most of these codes as commands (i.e. embedded in `<ESC>` and `<Enter>`) to force the system into a specific state. But keep in mind that this might lead to an uncertain overall behaviour, because normal state transition conditions are neglected and overridden.
 
 ## Available Module Identifiers
 
