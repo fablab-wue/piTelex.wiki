@@ -44,7 +44,7 @@ As soon as the FS200 is connected to mains and to a TELEX interface (V.10 or TW3
 * If you want to write back (chat), you have to press `LIN` first to connect the keyboard to the line. 
   Then type your answer.
 * The connection is closed by either the caller, 
-  by pressing `LOK' (see above) 
+  by pressing `LOK` (see above) 
   or by the mentioned FS200 timeout of ~40s of inactivity.
 
 
