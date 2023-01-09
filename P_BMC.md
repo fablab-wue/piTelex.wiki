@@ -35,6 +35,9 @@
 | 111.10 |    V     | =
 | 111.11 |    LTRS Bu | LTRS Bu | '<'
 
+More detailed description in https://wiki.telexforum.de/index.php?title=ITA2
+Cyrillic codes in https://wiki.telexforum.de/index.php?title=MTK2
+
 ---
 
 ## Timing
@@ -45,3 +48,4 @@ Example:
 
 <img src="img/TW39Example.png" width="559px">
 
+More details in https://wiki.telexforum.de/index.php?title=TW39_Verfahren_(Teil_2)
