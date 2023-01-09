@@ -36,10 +36,10 @@ With duplex protocol switch set to __HDx__ and using the adapter with diodes the
 
 ### Receiving a call from a remote i-Telex device
 
-As soon as the FS200 is connected to mains, it is in standby mode and ready for receiving a call. All LED's are off.
+As soon as the FS200 is connected to mains and to a TELEX interface (V.10 or TW39), it is in standby mode and ready for receiving a call. All LED's are off.
 
 * On an incoming call the FS200 starts the printer 
-  and switches the paper illumination on. 
+  and switches the paper illumination on (if not, press `BEL` for "Beleuchtung"). 
 * Each incoming character is printed immediately.
 * If you want to write back (chat), you have to press `LIN` first to connect the keyboard to the line. 
   Then type your answer.
@@ -48,7 +48,7 @@ As soon as the FS200 is connected to mains, it is in standby mode and ready for 
   or by the mentioned FS200 timeout of ~40s of inactivity.
 
 
-### Establishing a connection to another i-Telex device (outgoing call)
+### Establishing a connection to a remote i-Telex device (outgoing call)
 
 * Press `LIN`.
   * The LED in `LIN`-key lights up.
@@ -56,15 +56,15 @@ As soon as the FS200 is connected to mains, it is in standby mode and ready for 
   * The paper illumination is switched on (if not, press `BEL` for "Beleuchtung").
 * Enter the i-Telex-Number of the remote station on the keyboard.
   * As soon as the number is completely entered and valid, a connection is automatically established.
+     > Hint: If you configured piTelex for "plus-dialing", you have to enter a '+' after the last digit to start dialing.
   * When the connection has been established, the LED in the adapter cable or in the interface circuit lights up (if present :-) ).
 * Type your message...
 * To end the connection press `LOK` and wait 1 second.
   * After 1 second, the FS200 terminates the connection automatically.
   * Approx. 40 seconds later the FS200 returns to ready/Standby state; the LED in the `LOK`-key goes out.
+  > Note: There is no explicit `ST`-button.
 
-> Note: There is no explicit ST-button (stop) on the FS200.
-
-For more details see the FS200 [manual](https://www.cryptomuseum.com/telex/tekade/fs220/files/fs200.pdf) (German language)
+For more details see the [FS200 manual](https://www.cryptomuseum.com/telex/tekade/fs220/files/fs200.pdf) (German language)
 
 For more info on i-Telex communication see [i-Telex Net](https://www.i-telex.net/) (German language)
 
