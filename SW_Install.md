@@ -5,7 +5,7 @@
 
 ### Setting up the OS
 * **Recommended:** 
-  * Download and flash RASPBIAN image to a MicroSD-Card (min. 8GB) using the download tool `raspberrypi imager` from https://raspberry.pi.com/software;
+  * Download and flash RASPBIAN image to a MicroSD-Card (min. 8GB) using the download tool `raspberrypi imager` from https://raspberrypi.com/software;
     here you can configure several needed options at download time:
      * select the type of image (pi os lite version is sufficient)
      * set hostname, username, password
@@ -22,11 +22,10 @@
      * (optional) Enable I2C if needed in menu `Interfacing Options` -> `I2C`
      * (optional) Enable 1-Wire if needed in menu `Interfacing Options` -> `1-Wire`
 
-
-* **alternatively (step by step)**
+* **Alternative:** [step by step](SW_InstallPiStepbyStep) (not recommended...)
 
     * Download RASPBIAN image and flash to MicroSD card (min. 8GB)
-      * See: https://www.raspberrypi.org/downloads/
+      * See: https://www.raspberrypi.com/software/
 
     * Boot the RPi (can take more than a minute at first time)
 
@@ -60,13 +59,14 @@
       * Set Localization in menu `Localization Options` -> `Change Locale`
       * Set Timezone in menu `Localization Options` -> `Timezone`
 
+
 ### Installing required software
 * First, update your RPi system:
 
       sudo apt-get update
       sudo apt-get upgrade
 
-* Install additional programs and libs:
+* Install additional programs and libs (python, GPIO bindings and git):
 
       sudo apt-get install python3 python3-pip
       sudo apt-get install pigpio
@@ -77,21 +77,21 @@
       sudo systemctl start pigpiod
       sudo systemctl enable pigpiod
 
-* Install additional python libs:
+* Install additional python lib commentjson, which allows for comments in the configuration file:
 
       sudo pip3 install commentjson
 
-* If using the software module for CH340, install additional python libs:
+* If using the software module for CH340, install additional python lib for serial communication:
 
       sudo pip3 install pyserial
 
-* If using the software module for ED1000, install additional python libs:
+* If using the software module for ED1000, install additional python libs for handling FSK:
 
       sudo pip3 install numpy scipy pyaudio
 
 
       
-* Download piTelex repository from GITHUB:
+* Download piTelex repository from GITHUB (as normal user, i.e. _without_ **sudo**):
       
       git clone https://github.com/fablab-wue/piTelex.git
 
@@ -99,25 +99,29 @@
   >
   > `git clone -b <name_of_the_branch> https://github.com/fablab-wue/piTelex.git`
 
-* Make python file executable:
+* Make the python file executable:
       
-      sudo chmod +x /home/pi/piTelex/telex.py
+      chmod +x ~/piTelex/telex.py
 
 * Test if telex program is working:
-  * Start telex with:
+  * Start telex as a normal user (i.e. _without_ **sudo**):
 
          cd ~/piTelex
          ./telex.py 
 
-    > Note: See [here](SW_ConfigCmdLine) for more args
-  * Stop with Ctrl-C
+    Ideally, your terminal will present you a freshly blanked screen and after some seconds a line **-=TELEX=-** and a flashing prompt.
+    If this happens, sit back and relax. But chances are that you will encounter a bunch of error messages. Don't give up :-)
+    piTelex isn't configured yet to meet your hardware environment. You may try to select the correct mode by specifying [command line     arguments](SW_ConfigCmdLine), but really fine grained control can only be achieved by editing the [configuration file](SW_ConfigJSON) to     reflect your needs. Now it's time to read the pages about the [Configuration](SW_Config) of your system. If the trouble persists, consult the [Debugging section](SW_DebugLog) for further tips. 
 
-Chances are that you will encounter a bunch of error messages, but don't give up :-)
-piTelex isn't configured yet to meet your hardware environment, Yoy may try to select the correct mode by specifying [command line arguments](SW_ConfigCmdLine), but really fine grained control can only be achieved by editing the [configuration file](SW_ConfigJSON) to reflect your needs. 
+    In the meantime you may
+
+  * Stop piTelex with Ctrl-C (possibly twice) or by entering `<ESC>`exit`<Enter>`
+
+
 > Note: Remember to restart `telex.py` after changes to the configuration file have been made.
 
 ### Set up automatic start of telex service at boot:
-If everything is working fine up to here, you might want to start pitelex.service automagically at boot time. 
+When your piTelex is finally configured to your needs and everything is working fine, you might want to start pitelex.service automagically at boot time. 
 This can be done in different ways:
   1. **rc.local**:
      * Edit rc.local with `sudo nano /etc/rc.local`
@@ -196,7 +200,7 @@ This can be done in different ways:
       sudo chmod +x /home/pi/piTelex/telex.py
 
 * Test if telex program is working
-  * Start telex with:
+  * Start piTelex with:
 
         cd ~/piTelex
         ./telex.py <args>
