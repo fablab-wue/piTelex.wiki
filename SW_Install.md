@@ -1,10 +1,12 @@
 # Software Installation
 
-## Raspberry Pi
-> Note: To control a teletype running TW39 or TW39/V.10 protocol, a Raspberry Pi Zero W is more than sufficient. If you plan to use the ED1000 protocol, you should better look for a Pi 3b+ or Pi 4, because the needed [FSK](P_ED1000_FSK) computation would be too much for a Pi Zero.
+## Debian based Linux systems including Raspberry Pi OS
 
-### Setting up the OS
-* **Recommended:** 
+
+### Setting up the OS (Raspberry Pi only):
+
+
+* **Recommended Method:** 
   * Download and flash RASPBIAN image to a MicroSD-Card (min. 8GB) using the download tool `raspberrypi imager` from https://raspberrypi.com/software;
     here you can configure several needed options at download time:
      * select the type of image (pi os lite version is sufficient)
@@ -21,58 +23,30 @@
      * **Disable** SPI in menu `Interfacing Options` -> `SPI`
      * (optional) Enable I2C if needed in menu `Interfacing Options` -> `I2C`
      * (optional) Enable 1-Wire if needed in menu `Interfacing Options` -> `1-Wire`
+     * (optional) Wait for Network at Boot in menu `Boot Options` (recommended)
 
-* **Alternative:** [step by step](SW_InstallPiStepbyStep) (not recommended...)
-
-    * Download RASPBIAN image and flash to MicroSD card (min. 8GB)
-      * See: https://www.raspberrypi.com/software/
-
-    * Boot the RPi (can take more than a minute at first time)
-
-    * For the next steps you need access to the command line on the RPi. This can be done in different ways:
-
-      1. Use HDMI-monitor and USB-keyboard
-
-      1. Use a USB to Ethernet adapter:
-         * Use tools like nmap to find the IP address of the RPi in your local network.
-         * Use SSH to connect to this IP
-           > Note: On Windows system use program Putty
-
-      1. Use a USB to Serial adapter with 3.3V TTL level:
-         * Connect to RPi debug-serial pins TXD and RXD
-         * Use SSH to connect to this tty
-           > Note: On Windows system use program Putty
-
-      1. Change boot files on MicroSD card for headless NDIS (USB/Ethernet) connection:
-         * See: http://www.circuitbasics.com/raspberry-pi-zero-ethernet-gadget/   **or**
-           https://www.factoryforward.com/pi-zero-w-headless-setup-windows10-rndis-driver-issue-resolved/
-         * Use SSH to connect to `raspberrypi.local`
-           > Note: On Windows system use program Putty
-           > Note: NDIS setup a network with address 169.254.*.*/16. It can take several minutes til the DNS entry is available
-
-    * Login with user `pi` and password `raspberry`
-
-    * Use `sudo raspi-config` to configure RPi system:
-      * Set new password in menu `Change User Password`
-      * Change device name in menu `Network Options` -> `Hostnames` (e.g. 'piTelex')
-      * Set WIFI access to your local network. Set SSID and key in menu `Network Options` -> `WIFI`
-      * Set Localization in menu `Localization Options` -> `Change Locale`
-      * Set Timezone in menu `Localization Options` -> `Timezone`
+* **Alternative:** [step by step](SW_InstallPiStepbyStep) (not really recommended, but nevertheless cool ...)
 
 
-### Installing required software
-* First, update your RPi system:
+### Installing required software (all Debian based Linux systems)
 
+* Update your OS:
       sudo apt-get update
       sudo apt-get upgrade
 
-* Install additional programs and libs (python, GPIO bindings and git):
+* Install additional programs and libs
 
       sudo apt-get install python3 python3-pip
+
+* Install GPIO libs (Raspberry Pi only)
+
       sudo apt-get install pigpio
+
+* Install github
+
       sudo apt-get install git
 
-* Start pigpio daemon:
+* Start pigpio daemon (Raspberry Pi only):
 
       sudo systemctl start pigpiod
       sudo systemctl enable pigpiod
@@ -104,7 +78,7 @@
       chmod +x ~/piTelex/telex.py
 
 * Test if telex program is working:
-  * Start telex as a normal user (i.e. _without_ **sudo**):
+  * Start telex as normal user (i.e. _without_ **sudo**):
 
          cd ~/piTelex
          ./telex.py 
@@ -164,18 +138,9 @@ This can be done in different ways:
      Inside byobu, piTelex can also be terminated using `CTRL-C`, `CTRL-C`. The byobu
      session will also quit. systemd will restart everything after 10 s.
 
-     NB: Depending on the modules/options you use, the service may need internet
-     access on start. On Raspberry Pi with Raspbian 10 (buster), this requires
-     enabling the following option in raspi-config additionally:
-
-      * 3 Boot Options
-          * B2 Wait for Network at Boot
-
-
-## If everything works, make a backup of the MicroSD card 
 
 ---
-
+<!--
 ## PC-Linux
 
 * Install dependencies:
@@ -222,6 +187,8 @@ This can be done in different ways:
   
   1. Using byobu on systems running systemd: see above 
 ---
+-->
+
 
 ## PC-Windows
 
@@ -256,4 +223,15 @@ This can be done in different ways:
       python telex.py <args>
 
 > Note: Depending on your python environment/setup you have to use the programs `python3` and `pip3` instead.
+
+  Ideally, your terminal will present you a freshly blanked screen and after some seconds a line **-=TELEX=-** and a flashing prompt.
+  If this happens, sit back and relax. But chances are that you will encounter a bunch of error messages. Don't give up :-)
+  piTelex isn't configured yet to meet your hardware environment. You may try to select the correct mode by specifying [command line        arguments](SW_ConfigCmdLine), but really fine grained control can only be achieved by editing the [configuration file](SW_ConfigJSON) to     reflect your needs. Now it's time to read the pages about the [Configuration](SW_Config) of your system. If the trouble persists, consult the [Debugging section](SW_DebugLog) for further tips. 
+
+ In the meantime you may
+
+  * Stop piTelex with Ctrl-C (possibly twice) or by entering `<ESC>`exit`<Enter>`
+
+
+> Note: Remember to restart `telex.py` after changes to the configuration file have been made.
 
