@@ -50,5 +50,28 @@ Really useless, in fact. No more function nowhere in the program code AFAIK. Sho
 -->
 
 Furthermore, `wireshark` is a useful tool for debugging at network level. piTelex' subdirectory `tshark`contains some suitable cli scripts; the output can be visualized by wireshark's GUI.
+## What to do if...
 
+### Installation fails
+
+If piTelex throws error messages after initial installation, check the following items:
+
+* Try to generate a tailored `telex.json` according to the (Configuration Guide)[SW_ConfigInitial]. Be sure to call `telex.py` from the directory it lives in; this directory must also contain the actual `telex.json` by default. If location or name of your configuration file differs from this default, you must specify it by the cmdline arg `-c <path-to-cfg-file>`.
+
+* Chances are that the default (file and directory) paths in the default `telex.json` and even in your newly generated configuration file do not meet your local environment. Be sure to adapt them to your needs: edit the file by hand.
+
+* Several device modules require additional python modules to be available. These are documented in the source code, in this wiki's module description and also in the full blown example of `telex.json`. Take care to have all of these modules properly installed.
+
+* Depending on your OS and distribution, there are several ways to install python modules:
+
+     * by system tools (`sudo apt install <pkgname>`)
+
+     * by the python installer `pip` or `pip3` as root user (`sudo pip install <module>`)
+
+     * by `pip` or `pip3` as normal user (`pip install <module>`)
+   
+  If in doubt, you should figure out which of these methods work for your environment .... 
+
+* Try to disable all hardware device modules, so that a mere software telex (module screen) is left, and monitor the change in behaviour.
+Or try to disable all but hardware modules (Log,i-Telex,Twitter,....) and monitor the change in behaviour.
 ### Good luck!
