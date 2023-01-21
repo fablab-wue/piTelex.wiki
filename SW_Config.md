@@ -16,6 +16,10 @@ If neither the configuration file is existent (or cannot be accessed/read) nor c
 Both configuration options are discussed in detail in the sections below:
 
 Configuring piTelex by [command line parameters](SW_ConfigCmdLine) and by [configuration file](SW_ConfigJSON)
+
+These pages deliver a lot of details which might be confusing at first glance. But they also give a good picture of the concepts and great flexibility of the system. For your first practical configuration steps you might - ideally **after** reading the aforementionned pages :-) - follow this [Initial Configuration guide](SW_ConfigInitial) as a starting point.
+
+
 <!--
 
 
