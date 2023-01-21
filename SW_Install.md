@@ -3,7 +3,7 @@
 ## Debian based Linux systems including Raspberry Pi OS
 
 
-### Setting up the OS (Raspberry Pi only):
+### Setting up the OS _(Raspberry Pi only)_:
 
 
 * **Recommended Method:** 
@@ -31,6 +31,7 @@
 ### Installing required software (all Debian based Linux systems)
 
 * Update your OS:
+
       sudo apt-get update
       sudo apt-get upgrade
 
@@ -38,7 +39,7 @@
 
       sudo apt-get install python3 python3-pip
 
-* Install GPIO libs (Raspberry Pi only)
+* Install GPIO libs _(Raspberry Pi only)_
 
       sudo apt-get install pigpio
 
@@ -46,26 +47,26 @@
 
       sudo apt-get install git
 
-* Start pigpio daemon (Raspberry Pi only):
+* Start pigpio daemon _(Raspberry Pi only)_
 
       sudo systemctl start pigpiod
       sudo systemctl enable pigpiod
 
-* Install additional python lib commentjson, which allows for comments in the configuration file:
+* Install additional python lib commentjson, which allows for comments in the configuration file
 
       sudo pip3 install commentjson
 
-* If using the software module for CH340, install additional python lib for serial communication:
+* If using the software module for CH340, install additional python lib for serial communication
 
       sudo pip3 install pyserial
 
-* If using the software module for ED1000, install additional python libs for handling FSK:
+* If using the software module for ED1000, install additional python libs for handling FSK
 
       sudo pip3 install numpy scipy pyaudio
 
 
       
-* Download piTelex repository from GITHUB (as normal user, i.e. _without_ **sudo**):
+* Download piTelex repository from GITHUB (as normal user, i.e. _without_ **sudo**)
       
       git clone https://github.com/fablab-wue/piTelex.git
 
@@ -77,19 +78,21 @@
       
       chmod +x ~/piTelex/telex.py
 
-* Test if telex program is working:
-  * Start telex as normal user (i.e. _without_ **sudo**):
+* Test if telex program is working. Start telex as normal user (i.e. _without_ **sudo**):
 
          cd ~/piTelex
          ./telex.py 
 
     Ideally, your terminal will present you a freshly blanked screen and after some seconds a line **-=TELEX=-** and a flashing prompt.
-    If this happens, sit back and relax. But chances are that you will encounter a bunch of error messages. Don't give up :-)
+    If this happens: congratulations! Sit back and relax. But chances are that you will encounter a bunch of error messages. 
+
+    **Don't give up :-)**
+
     piTelex isn't configured yet to meet your hardware environment. You may try to select the correct mode by specifying [command line     arguments](SW_ConfigCmdLine), but really fine grained control can only be achieved by editing the [configuration file](SW_ConfigJSON) to     reflect your needs. Now it's time to read the pages about the [Configuration](SW_Config) of your system. If the trouble persists, consult the [Debugging section](SW_DebugLog) for further tips. 
 
     In the meantime you may
 
-  * Stop piTelex with Ctrl-C (possibly twice) or by entering `<ESC>`exit`<Enter>`
+* Stop piTelex with Ctrl-C (possibly twice) or by entering `<ESC>`exit`<Enter>`
 
 
 > Note: Remember to restart `telex.py` after changes to the configuration file have been made.
