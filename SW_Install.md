@@ -35,36 +35,36 @@
       sudo apt-get update
       sudo apt-get upgrade
 
-* Install additional programs and libs
+* Install python environment
 
       sudo apt-get install python3 python3-pip
+
+* Install python lib commentjson to allow comments in the configuration file
+
+      sudo pip3 install commentjson
 
 * Install GPIO libs _(Raspberry Pi only)_
 
       sudo apt-get install pigpio
 
-* Install github
-
-      sudo apt-get install git
 
 * Start pigpio daemon _(Raspberry Pi only)_
 
       sudo systemctl start pigpiod
       sudo systemctl enable pigpiod
 
-* Install additional python lib commentjson, which allows for comments in the configuration file
 
-      sudo pip3 install commentjson
-
-* If using the software module for CH340, install additional python lib for serial communication
+* Install additional python lib for serial communication _(only if module CH340 is to be used)_
 
       sudo pip3 install pyserial
 
-* If using the software module for ED1000, install additional python libs for handling FSK
+* Install python libs for handling FSK _(only if module ED1000 is to be used)_
 
       sudo pip3 install numpy scipy pyaudio
 
+* Install github
 
+      sudo apt-get install git
       
 * Download piTelex repository from GITHUB (as normal user, i.e. _without_ **sudo**)
       
