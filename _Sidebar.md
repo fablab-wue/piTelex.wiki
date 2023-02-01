@@ -20,6 +20,8 @@
   * [Initial Setup](SW_ConfigInitial)
   * [Summary of Config Params](SW_ConfigParams)
 * [Debugging/Logging](SW_DebugLog)
+* __Use cases__
+  * [News ticker](SW_RSS-feed)
 
 ### Build Examples
 
