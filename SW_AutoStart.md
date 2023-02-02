@@ -2,7 +2,9 @@
 
 When your piTelex is finally configured to your needs and everything is working fine, you might want to start pitelex.service automagically at boot time.
 
-#### via `systemd` and  `byobu` (recommended; tested on _buster_ and _bullseye_):
+### via `systemd` and  `byobu` 
+
+(recommended; tested on _buster_ and _bullseye_):
 
   * Make sure byobu and screen are installed: 
 
@@ -29,12 +31,12 @@ When your piTelex is finally configured to your needs and everything is working 
 
      * `$ systemctl status pitelex.service` should say _active (running)_.
 
-     * `$ byobu -list` should show the piTelex session as _detached_.
+     * `$ byobu-screen -list` should show the piTelex session as _detached_.
 
   If everything is fine up to now, piTelex is now running transparently in the background.
   Connect to the console at any time using
 
-         $ byobu
+         $ byobu-screen
 
   Detach using `F6`, piTelex will continue to run.
 
@@ -45,7 +47,7 @@ When your piTelex is finally configured to your needs and everything is working 
   Inside byobu, piTelex can also be terminated using `CTRL-C`, `CTRL-C`. The byobu
   session will also quit. systemd will restart everything after 10 s.
 
-#### Alternative Methods:
+### Alternative Methods:
 
   1. **rc.local**:
      * Edit rc.local with `sudo vi /etc/rc.local`
