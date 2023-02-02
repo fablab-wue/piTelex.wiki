@@ -143,8 +143,9 @@ verified for Raspberry Pi OS _**bullseye**_
 
 > Note: Depending on your python environment/setup you have to use the programs `python3` and `pip3` instead.
 
-  Ideally, your terminal will present you a freshly blanked screen and after some seconds a line **-=TELEX=-** and a flashing prompt.
-  If this happens, sit back and relax. But chances are that you will encounter a bunch of error messages. Don't give up :-)
+  Ideally, your terminal will present you a freshly blanked screen and after a couple of seconds a line "**-=TELEX=-**" and a flashing prompt.
+  If this happens, sit back and go for a cup of coffee :1st_place_medal:  . 
+  But chances are that you will encounter a bunch of error messages. Don't give up :-)
   piTelex isn't configured yet to meet your hardware environment. You may try to select the correct mode by specifying [command line        arguments](SW_ConfigCmdLine), but really fine grained control can only be achieved by editing the [configuration file](SW_ConfigJSON) to     reflect your needs. Now it's time to read the pages about the [Configuration](SW_Config) of your system. If the trouble persists, consult the [Debugging section](SW_DebugLog) for further tips. 
 
  In the meantime you may
@@ -152,5 +153,5 @@ verified for Raspberry Pi OS _**bullseye**_
   * Stop piTelex with Ctrl-C (possibly twice) or by entering `<ESC>`exit`<Enter>`
 
 
-> Note: Remember to restart `telex.py` after changes to the configuration file have been made.
+> Note: Remember to restart `telex.py` after changes have been made to the configuration file.
 
