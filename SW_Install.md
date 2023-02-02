@@ -2,86 +2,96 @@
 
 ## Debian based Linux systems including Raspberry Pi OS
 
+verified for Raspberry Pi OS _**bullseye**_ 
 
-### Setting up the OS _(Raspberry Pi only)_:
+### Set up the OS _(Raspberry Pi only)_:
 
 
 * **Recommended Method:** 
-  * Download and flash RASPBIAN image to a MicroSD-Card (min. 8GB) using the download tool `raspberrypi imager` from https://raspberrypi.com/software;
+  * **Download and flash the OS image** to a MicroSD-Card (min. 8GB) using the download tool `raspberrypi imager` from https://raspberrypi.com/software;
     here you can configure several needed options at download time:
      * select the type of image (pi os lite version is sufficient)
      * set hostname, username, password
      * activate the ssh server
      * configure WiFi (SSID and credentials)
-     * configure timezone, locale
+     * configure timezone and locale
 
-  * Boot the RPi from this freshly flashed µSD-Card
+  * **Boot the RPi** from this freshly flashed µSD-Card (First boot will take its time, so stay relaxed...)
 
-  * Log in to your RPi via SSH (username/password as configured at download time)
+  * **Log in to your RPi** via SSH (username/password as configured at download time)
     > Note: On Windows system use program Putty
-  * Use `sudo raspi-config` to set the following remaining options:
-     * **Disable** SPI in menu `Interfacing Options` -> `SPI`
-     * (optional) Enable I2C if needed in menu `Interfacing Options` -> `I2C`
-     * (optional) Enable 1-Wire if needed in menu `Interfacing Options` -> `1-Wire`
-     * (optional) Wait for Network at Boot in menu `Boot Options` (recommended)
+  * **Use `sudo raspi-config`** to set the following remaining options:
+     * Menu "**Interface options**":
+         * Disable `SPI`
+         * Enable `I2C` and / or `1-Wire` (optional, only if needed)
+     * Menu **System**:
+         * Enable `Wait for network at boot` (recommended)
+     * Menu **Localisation Options**:
+         * Generate locales as needed
 
-* **Alternative:** [step by step](SW_InstallPiStepbyStep) (not really recommended, but nevertheless cool ...)
+* **Alternative Method:** [step by step](SW_InstallPiStepbyStep) (not really recommended, but nevertheless cool ...)
+
+* **Update your OS:**
+
+      $ sudo apt update
+      $ sudo apt upgrade
 
 
-### Installing required software (all Debian based Linux systems)
+### Install required software (all Debian _bullseye_ platforms)
 
-* Update your OS:
 
-      sudo apt-get update
-      sudo apt-get upgrade
+* Python 3 should be already installed by default; if not, install it manually:
 
-* Install python environment
+      $ sudo apt -y install python3
 
-      sudo apt-get install python3 python3-pip
+* Python lib commentjson allows comments in the configuration file
 
-* Install python lib commentjson to allow comments in the configuration file
-
-      sudo pip3 install commentjson
+      $ sudo apt -y install python3-commentjson
 
 * Install GPIO libs _(Raspberry Pi only)_
 
-      sudo apt-get install pigpio
+      $ sudo apt -y install python3-pigpio
 
 
 * Start pigpio daemon _(Raspberry Pi only)_
 
-      sudo systemctl start pigpiod
-      sudo systemctl enable pigpiod
+      $ sudo systemctl start pigpiod
 
+* Check if daemon is running:
+
+      $ sudo systemctl status pigpiod
+
+* Enable pigpio daemon to start at boot:
+
+      $ sudo systemctl enable pigpiod
 
 * Install additional python lib for serial communication _(only if module CH340 is to be used)_
 
-      sudo pip3 install pyserial
+      $ sudo apt -y install python3-pyserial
 
 * Install python libs for handling FSK _(only if module ED1000 is to be used)_
 
-      sudo pip3 install numpy scipy pyaudio
+      $ sudo apt -y install python3-numpy python3-scipy python3-pyaudio
 
 * Install github
 
-      sudo apt-get install git
+      $ sudo apt -y install git
       
 * Download piTelex repository from GITHUB (as normal user, i.e. _without_ **sudo**)
       
-      git clone https://github.com/fablab-wue/piTelex.git
+      $ git clone https://github.com/fablab-wue/piTelex.git
 
   > If you plan not to use the master branch, select your favourite branch with
   >
   > `git clone -b <name_of_the_branch> https://github.com/fablab-wue/piTelex.git`
 
-* Make the python file executable:
-      
-      chmod +x ~/piTelex/telex.py
+### Test if telex program is working
 
-* Test if telex program is working. Start telex as normal user (i.e. _without_ **sudo**):
+* Make the python file executable and start telex as normal user (i.e. _without_ **sudo**):
 
-         cd ~/piTelex
-         ./telex.py 
+         $ cd ~/piTelex
+         $ chmod +x telex.py
+         $ ./telex.py 
 
     Ideally, your terminal will present you a freshly blanked screen and after some seconds a line **-=TELEX=-** and a flashing prompt.
     If this happens: congratulations! Sit back and relax. But chances are that you will encounter a bunch of error messages. 
@@ -98,48 +108,62 @@
 > Note: Remember to restart `telex.py` after changes to the configuration file have been made.
 
 ### Set up automatic start of telex service at boot:
-When your piTelex is finally configured to your needs and everything is working fine, you might want to start pitelex.service automagically at boot time. 
-This can be done in different ways:
+
+When your piTelex is finally configured to your needs and everything is working fine, you might want to start pitelex.service automagically at boot time.
+
+#### via `**systemd**` and  `byobu` (recommended; tested on _buster_ and _bullseye_):
+
+  * Make sure byobu and screen are installed: 
+
+        `$ sudo apt install screen byobu`
+
+  * Change to piTelex' subdirectory `systemd`and edit `pitelex.service` to configure piTelex path (WorkingDirectory=,ExecStart=) and user (User=), if needed
+
+         $ cd ~/piTelex/systemd
+         $ vi pitelex.service
+        
+  * Install the service file: 
+
+        `$ sudo cp pitelex.service /lib/systemd/system/`
+
+  * Configure pitelex to be started on boot: 
+
+        `$ sudo systemctl enable pitelex.service`
+
+  * Start pitelex service now: 
+
+        `$ sudo systemctl daemon-reload && sudo systemctl start pitelex.service`
+
+  * Test: 
+
+     * `$ systemctl status pitelex.service` should say _active (running)_.
+
+     * `$ byobu -list` should show the piTelex session as _detached_.
+
+  If everything is fine up to now, piTelex is now running transparently in the background.
+  Connect to the console at any time using
+
+         $ byobu
+
+  Detach using F6, piTelex will continue to run.
+
+  Start, restart and stop piTelex using systemd service commands:
+
+        $ sudo systemctl [start|stop|restart|status] pitelex.service
+
+  Inside byobu, piTelex can also be terminated using `CTRL-C`, `CTRL-C`. The byobu
+  session will also quit. systemd will restart everything after 10 s.
+
+#### Alternative Methods:
+
   1. **rc.local**:
-     * Edit rc.local with `sudo nano /etc/rc.local`
+     * Edit rc.local with `sudo vi /etc/rc.local`
      * Before `exit 0` at end add `sudo /home/pi/piTelex/telex.py &`
 
   1. **crontab**:
      * Edit system crontab file with `sudo crontab -e`
      * Add at end `@reboot /home/pi/piTelex/telex.py -G`
        > Note: See [here](SW_ConfigCmdLine) for more args
-
-  1. **systemd** with byobu (tested on Raspbian buster):
-
-     * Make sure byobu and screen are installed: `sudo apt install screen byobu`
-
-     * Adapt pitelex.service (from piTelex's subdirectory "systemd") to configure piTelex path (WorkingDirectory=,ExecStart=) and user (User=), if needed
-
-     * Install service file: `sudo cp pitelex.service /lib/systemd/system/`
-
-     * Configure pitelex to be started on boot: `sudo systemctl enable pitelex.service`
-
-     * Start pitelex service now: `sudo systemctl daemon-reload && sudo systemctl start pitelex.service`
-
-     * Test: 
-
-        * `systemctl status pitelex.service` should say _active (running)_.
-
-        * `byobu-screen -list` should show the piTelex session as _detached_.
-
-     If everything is fine up to now, piTelex is now running transparently in the background.
-     Connect to the console at any time using
-
-         byobu-screen
-
-     Detach using F6, piTelex will continue to run.
-
-     Start, restart and stop piTelex using systemd service commands:
-
-         sudo systemctl [start|stop|restart|status] pitelex.service
-
-     Inside byobu, piTelex can also be terminated using `CTRL-C`, `CTRL-C`. The byobu
-     session will also quit. systemd will restart everything after 10 s.
 
 
 ---
@@ -148,16 +172,16 @@ This can be done in different ways:
 
 * Install dependencies:
 
-      sudo apt-get install python3 python3-pip git
-      sudo pip3 install commentjson
+      $ sudo apt -y install python3 python3-pip git
+      $ sudo apt -y install python3-commentjson
 
   * If using USB-Serial-Adapter (TW39, TWM and V.10) additional install:
 
-      sudo pip install pyserial
+      $ sudo apt -y install python3-pyserial
 
   * If using USB-Sound-Card (ED1000) additional install:
 
-      sudo pip install pyaudio numpy scipy
+      $ sudo apt -y install python3-pyaudio python3-numpy python3-scipy
 
 * Install telex program:
 
