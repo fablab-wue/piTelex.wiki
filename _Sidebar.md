@@ -19,6 +19,7 @@
   * [Devices](SW_Modules)
   * [Initial Setup](SW_ConfigInitial)
   * [Summary of Config Params](SW_ConfigParams)
+  * [Configure Auto Start at Boot](SW_AutoStart)
 * [Debugging/Logging](SW_DebugLog)
 * __Use cases__
   * [News ticker](SW_RSS-feed)
