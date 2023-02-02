@@ -94,7 +94,8 @@ verified for Raspberry Pi OS _**bullseye**_
          $ ./telex.py 
 
     Ideally, your terminal will present you a freshly blanked screen and after some seconds a line **-=TELEX=-** and a flashing prompt.
-    If this happens: congratulations! Sit back and relax. But chances are that you will encounter a bunch of error messages. 
+    If this happens: congratulations! Sit back and go for a cup of coffee... 
+    But chances are that either nothing happens, or that you encounter a bunch of error messages. 
 
     **Don't give up :-)**
 
@@ -105,7 +106,7 @@ verified for Raspberry Pi OS _**bullseye**_
 * Stop piTelex with Ctrl-C (possibly twice) or by entering `<ESC>`exit`<Enter>`
 
 
-> Note: Remember to restart `telex.py` after changes to the configuration file have been made.
+> Note: Remember to restart `telex.py` after changes have been made to the configuration file.
 
 
 
