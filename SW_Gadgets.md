@@ -90,20 +90,21 @@ It is possible to run more than one piTelex process simultaneously on the same h
 See [here](https://github.com/fablab-wue/piTelex/wiki/SW_Install#set-up-automatic-start-of-telex-service-at-boot) for ideas on how to manage these instances as simultaneous background processes which automagically start at boot time. 
 
 ***
-## Punching human readable characters to tape
+## Punching human readable letters into punched tape
 
-piTelex has a built in feature that allows for punching human readable characters to tape. In order to to so, just switch on the punching unit of your teletype, connect to piTelex' screen, and enter
+piTelex has a built in facility that allows punching human readable characters into punched tape. <br>
+Just switch on the punching unit of your teletype, connect your computer to piTelex' screen, and enter
 
     <ESC>LT<ENTER>
     <ESC>FONT<ENTER>
 
-This turns the teleprinter on and puts piTelex into "font mode". From now on, everything you type at your computer's keyboard is punched in clear text to the teleprinter punch tape. The teletype itself outputs garbage, simply ignore that. To end this mode, just enter
+This turns the teleprinter on (`LT`) and puts piTelex into "font mode" (`FONT`). From now on, everything you type at your computer's keyboard is punched in clear text to the teleprinter punched tape. The teletype itself outputs garbage, simply ignore that. To end this mode, just enter
 
     <ESC>ST<ENTER>
 
-The teletype and piTelex will return to standby mode.  
+The teletype switches off and piTelex returns to standby mode.  
 
-Example tape output (text is "TEST"):
+#### Example tape output (text is "TEST"):
 
               ---------------------------------
             /     OOOOO OOOO  OOO OOOOO      /
