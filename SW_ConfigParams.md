@@ -15,6 +15,7 @@ Module|Parameter|Default|Type or range|Comment
 ||||
 Archive|path|"archive"|string|path to archive directory
 ||||
+CH340TTY|mode    | "TW39" | "TW39", "TWM", "V10", "EDS" |"TW39": Number Switch Dial<br>"TWM" : keypad Dial, "V10" : FS200/Fs220 mode<br>"EDS" :|
 CH340TTY|portname|"/dev/ttyUSB0"|string|serial port used
 CH340TTY|baudrate|50|50, 75, 100|Baud rate
 CH340TTY|bytesize|5|5 … 8|# of Databits
