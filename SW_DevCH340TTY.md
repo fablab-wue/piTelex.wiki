@@ -26,7 +26,7 @@ USB-Serial-Adapter (CH340-chip) with base teletype (without dialing device):
 
 USB-Serial-Adapter (CH340-chip) with TW39 teletype (pulse dial):
 
-    -W TTY
+<!--    -W TTY  is now alias for TwitterV2-->
     --ttyTW39 TTY
 
 USB-Serial-Adapter (CH340-chip) with TWM teletype (keypad dial):
