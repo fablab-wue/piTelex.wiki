@@ -18,8 +18,8 @@ You can also get a summary of the command line arguments by calling `telex.py --
 |             | `--RPiCtrl`      | enable RPi button controls and LEDs                         | `false` | [RPiCtrl](SW_DevRPiCtrl)        |
 | `-X`        | `--terminal`     | set serial terminal device (8-bit ASCII)                    | `none`  | [Terminal](SW_DevTerminal)     |
 | `-Y <TTY>`  | `--tty <TTY>`    | use CH340 USB adapter <TTY> <br> with teletype w/o dialling | `none`  | [CH340TTY](SW_DevCH340TTY)     |
-| `-W <TTY>`  | `--ttyTW39 <TTY>`| use CH340 USB adapter <TTY> <br> with TW39 teletype (pulse dial) | `none`| [CH340TTY](SW_DevCH340TTY)     |
-| `-M <TTY>`  | `--ttyTW39 <TTY>`| use CH340 USB adapter <TTY> <br> with TWM teletype (keypad dial) | `none`| [CH340TTY](SW_DevCH340TTY)     |
+|             | `--ttyTW39 <TTY>`| use CH340 USB adapter <TTY> <br> with TW39 teletype (pulse dial) | `none`| [CH340TTY](SW_DevCH340TTY)     |
+| `-M <TTY>`  | `--ttyTWM <TTY>` | use CH340 USB adapter <TTY> <br> with TWM teletype (keypad dial) | `none`| [CH340TTY](SW_DevCH340TTY)     |
 | `-V <TTY>`  | `--ttyV10 <TTY>` | use CH340 USB adapter <TTY> <br> with V.10 teletype (FS220,FS200)| `none`| [CH340TTY](SW_DevCH340TTY)     |
 | `-E`        | `--audioED1000`  | enable USB sound card <br> with ED1000 teletype             | `false` | [ED1000](SW_DevED1000)         |
 |             | `--noscreen`     | disable screen I/O                                          | `true`  | [Screen](SW_DevScreen)         |
@@ -32,7 +32,7 @@ You can also get a summary of the command line arguments by calling `telex.py --
 | `-I <port>` | `--iTelex <port>` | enable i-Telex client (and server if `<port>` > 0)          | `-1`    | [iTelexClient](SW_DevITelexClient)<br>[iTelexServer](SW_DevITelexSrv) |
 | `-N <path>` | `--news <path>`   | enable newsticker (news in folder `<path>`)                 | `none`  | [News](SW_DevNews)             |
 | `-T <twa>`  | `--twitter <twa>` | enable twitter client (access details in <twa>, see docs)   | `none`  | [Twitter](SW_DevTwitter)       |
-|             | `--twitterv2 <twa>`| enable twitter client (access details in <twa>, see docs)   | `none`  | [Twitter](SW_DevTwitter)       |
+| `-W <TTY>`  | `--twitterv2 <twa>`| enable twitter client (access details in <twa>, see docs)   | `none`  | [Twitter](SW_DevTwitter)       |
 | `-C <chan>` | `--IRC <chan>`    | enable IRC Client with channel `<chan>`                     | `none`  | [IRC](SW_DevIRC)               |
 | `-R <templ>`| `--REST <templ>`  | enable REST client with Template `<templ>`                  | `none`  | [REST](SW_DevREST)             |
 
