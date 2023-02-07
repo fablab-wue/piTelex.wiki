@@ -67,7 +67,7 @@ verified for Raspberry Pi OS _**bullseye**_
 
 * Install additional python lib for serial communication _(only if module CH340 is to be used)_
 
-      $ sudo apt -y install python3-pyserial
+      $ sudo apt -y install python3-serial
 
 * Install python libs for handling FSK _(only if module ED1000 is to be used)_
 
