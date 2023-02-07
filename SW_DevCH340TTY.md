@@ -51,6 +51,7 @@ USB-Serial-Adapter (CH340-chip) with V.10 teletype (FS200, FS220):
 
 | Param | Default | type/range|Description |
 | :--- | --- | --- | :--- |
+mode    | "TW39" | "TW39", "TWM", "V10", "EDS" |"TW39": Number Switch Dial<br>"TWM" : keypad Dial, "V10" : FS200/Fs220 mode<br>"EDS" :|
 portname|"/dev/ttyUSB0"|string|serial port used (COMx: in Windows)
 baudrate|50|50, 75, 100|Baud rate
 bytesize|5|5 … 8|# of Databits
