@@ -93,7 +93,7 @@ verified for Raspberry Pi OS _**bullseye**_
          $ chmod +x telex.py
          $ ./telex.py 
 
-    Ideally, your terminal will present you a freshly blanked screen and after some seconds a line **-=TELEX=-** and a flashing prompt.
+    Ideally, your terminal will present you a freshly blanked screen and after some seconds a line **-=TELEX=-** and a prompt.
     If this happens: congratulations! Sit back and go for a cup of coffee... 
     But chances are that either nothing happens, or that you encounter a bunch of error messages. 
 
