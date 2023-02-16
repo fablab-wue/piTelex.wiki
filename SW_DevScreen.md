@@ -47,7 +47,7 @@ It can be accessed directly over the computer's display and keyboard connectors 
 
 This way the output of the teletype can be monitored and keystrokes can be sent to the printer. These keystrokes may consist of simple text, but may also contain commands to control the teletype:
 
-#### Quick keys for console operation:
+### Quick keys for console operation:
 
 | Key | `<ESC>`-Sequence | function | description|
 |-----|----------------|----------|------------|
@@ -63,7 +63,7 @@ This way the output of the teletype can be monitored and keystrokes can be sent 
 | $ | | | Expands to "The quick brown fox jumps over the lazy dog." |
 | `<backspace>` | |  | Expand to "e e e" |
 
-#### More short commands
+### More short commands
 The following `<cmd>`s can be used, embedded between `<ESC>`and `<Enter>`:
 
 | cmd | Description|
