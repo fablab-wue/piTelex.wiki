@@ -82,7 +82,7 @@ The following `<cmd>`s can be used, embedded between `<ESC>`and `<Enter>`:
 | cli | enter cmdline interface, see below
 
 
-#### Command line interface
+### Command line interface (`cli`)
 Typing `<esc>`cli`<Enter>` gives access to a tiny command line interface. It provides the following commands:
 
 | cmd | Description|
@@ -104,20 +104,19 @@ Typing `<esc>`cli`<Enter>` gives access to a tiny command line interface. It pro
 | uptime | prints uptime since last reboot
 | w | lists logged in users
 
-#### Reading files
-`read <file>` allows for reading and inserting the contents of a file.
+### Reading files (`read`)
+`read <basename>` allows for reading and inserting the contents of a file `<basename>.<ext>`, which must be located in or below a subdirectory `./read` of piTelex and may have one of the following extensions:
 
-The following file types are recognized:
 | Extension | Description|
 |-|-|
-.txt | ASCII Text in UTF-8 encoding
-.pix |
-.pox |
-.bin | 
-.ls  |
-...To be continued...
+txt | ASCII Text in UTF-8 encoding, insert to stream
+pix, pox | Convert file to binary format and write the contents to `<basename>.bin`
+bin, ls | Convert binary file to text and insert to stream
 
-> Note: Starting piTelex in foreground (from the shell) will lead you immediately to this interface, if enabled. 
+`<basename>` will be converted to lower case **before** looking for the file, so "PiTelex" and "pITElex" will both refer to a file with basename "pitelex". 
+
+
+> Note: Starting piTelex in foreground (from the shell) will lead you immediately to the screen interface, if enabled. 
 > 
 > If piTelex is running in background, you can connect to it's screen output by means of `screen` or `byobu`. See [Software installation](SW_Install) for details
 
