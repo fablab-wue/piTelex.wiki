@@ -110,9 +110,9 @@ If a teleprinter is connected, `cli` turns it on, so that the commands can also 
 
 | Extension | Action|
 |-|-|
-txt | ASCII Text in UTF-8 encoding, insert into stream
-pix, pox | Convert file to binary format and write the contents to `<basename>.bin`
-bin, ls | Convert binary file to text on the fly and insert into stream
+[txt](https://fileinfo.com/extension/txt) | ASCII Text in UTF-8 encoding, insert into stream
+[pix](https://fileinfo.com/extension/pix),[pox](https://fileinfo.com/extension/pox) | Convert file to binary format and write the contents to `<basename>.bin`
+[bin](https://fileinfo.com/extension/bin),[ls](https://fileinfo.com/extension/ls) | Convert binary file to text on the fly and insert into stream
 
 `<basename>` will be converted to lower case **before** looking for the file, so "PiTelex" and "pITElex" will both refer to a file with basename "pitelex". 
 
@@ -122,8 +122,3 @@ bin, ls | Convert binary file to text on the fly and insert into stream
 > If piTelex is running in background, you can connect to it's screen output by means of `screen` or `byobu`. See [Software installation](SW_Install) for details
 
 > Note: Most of these commands are not directly provided by device `Screen`, but because they will in most cases be used from the screen interface, they are described here for convenience.
-
-
-## Implementation
-
-TODO
