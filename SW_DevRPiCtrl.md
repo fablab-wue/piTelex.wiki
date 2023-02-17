@@ -80,10 +80,3 @@ To make use of its functions, create a device entry in the config file (Default:
 > Hint: All LED's must have a resistor of 500-1000 ohms in series, depending on the LED type.
 
 * `pin_button_U[1..4]` Allow you to create hardware shortcut buttons. Pressing pushbuttons connected from these pins to ground will output the corresponding text defined in `text_button_U[1..4]`.
-
-
-
-
-## Implementation
-
-TODO
