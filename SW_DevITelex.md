@@ -47,7 +47,7 @@ When the module is enabled in the config file with the default values, you shoul
 
 Incoming connections require the server part to be active, which is the default setting; to disable incoming connections, set port to zero.
 
-Your piTelex instance will be reachable by every i-Telex client which knows hostname (or IP address) and configured port of your piTelex system. If the remote station is a piTelex system, it could add your number and hostname:port to it's local `userlist.csv`. The more sleeky way is to get an entry in the "TNS", so that you can be reached by a regular "phone number". For this you have to contact the admins and send them a telex to one of the telex numbers 
+Your piTelex instance will be reachable by every i-Telex client which knows hostname (or IP address) and configured port of your piTelex system. If the remote station is a piTelex system, it could add your number and hostname:port to it's local `userlist.csv`. The more sleeky way is to get an entry in the "TNS", so that you can be reached by a regular "phone number". For this you have to contact the i-Telex admins and send them a telex to one of the telex numbers 
 
 * 925302 (Fernschreibzentralzeugamt Blumenhagen)
 * 531001 (Fernschreibzentrale Braunschweig)
@@ -56,23 +56,24 @@ Your piTelex instance will be reachable by every i-Telex client which knows host
 and include the following information:
 
 * your name and location (city)
-* telex id of your TTY (e.g. 123456 mytelex d)
-* Desired subscriber number (should be the first part of your telex id, if possible)
+* your telex id (answerback) (e.g. 123456 mytelex d)
+* Desired subscriber number (at least five digits; should be the first part of your telex id, if possible)
 * machine type
 * IP-address and port of your piTelex system
+* address mode (static, dynamic), see below
 
 You will receive a confirmation message after the entry has been created; furthermore, your telex station will be listed and searchable at 
 [http://tlnserv.teleprinter.net/](http://tlnserv.teleprinter.net/), together with all other i-Telex participants.
 
 ### WARNING WARNING WARNING WARNING !!!
 
-**Do not touch the setting `tns-dynip-number: 0` without authorization by the TNS admins!**
+**Do not touch the setting `tns_dynip_number: 0` in `telex.json` without authorization by the TNS admins!**
 
-Setting tns-dynip-number to anything except 0 will enable dynamic IP updates with i-Telex TNS (Teilnehmerserver, Subscriber Server).
+Setting tns_dynip_number to anything except 0 will enable dynamic IP updates with i-Telex TNS (Teilnehmerserver, Subscriber Server).
 Change to something nonzero **if and only if**
 * you've got your number approved by i-Telex administrators, and
 * you've chosen dynamic IP update and told i-Telex administrators so, and
-* you've set your TNS pin properly.
+* you've set your `tns_pin: <11111>` properly.
 
 > Note: 
 > Up to now, pi-Telex cannot cope with IPv6-addresses, an IPv4 address is mandatory for your host. Dynamic addresses are supported via `tns-dynip-number`but must be agreed on with and configured by the TNS admins. If you only have a "DS-Lite" connection , you need to look for a way to tunnel your connections ( ... or join the team and make piTelex IPv6 aware :) ...
