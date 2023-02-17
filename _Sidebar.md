@@ -49,3 +49,4 @@
   * [Frequency Shift Keying](P_ED1000_FSK)
 * [State Machine concept](SW_DevMCP)
 * [Tools & Gadgets](SW_Gadgets)
+  * [Command line interface](SW_CmdLine)
