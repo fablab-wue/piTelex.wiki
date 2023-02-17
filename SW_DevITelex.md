@@ -65,6 +65,8 @@ and include the following information:
 You will receive a confirmation message after the entry has been created; furthermore, your telex station will be listed and searchable at 
 [http://tlnserv.teleprinter.net/](http://tlnserv.teleprinter.net/), together with all other i-Telex participants.
 
+> Note: If you plan to use the i-telex net more frequently, please consider registering at the [telex forum](https://www.telexforum.de); you will find there lots of information around i-telex and telex in general, and also many helpful people...
+
 ### WARNING WARNING WARNING WARNING !!!
 
 **Do not touch the setting `tns_dynip_number: 0` in `telex.json` without authorization by the TNS admins!**
