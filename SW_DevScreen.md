@@ -78,32 +78,9 @@ The following `<cmd>`s can be used, embedded between `<ESC>`and `<Enter>`:
 | test | print 6 lines of ".-=x=-.-=x=-. ...."
 | date | print DateTime String|
 | font | enter font mode. In font mode, all entered characters  are recoded so that they can be <br>punched to tape in a human-readable baudot-art representation
-| cli | enter cmdline interface, see [below](https://github.com/fablab-wue/piTelex/wiki/SW_DevScreen/_edit#command-line-interface-cli)
+| cli | enter cmdline interface, see [CmdLine Interface](SW_CmdLine)
 | read <file> | read, if necessary convert, and print the contents of `<file>`, see [below](https://github.com/fablab-wue/piTelex/wiki/SW_DevScreen/_edit#reading-files-read)
 
-
-### Command line interface (`cli`)
-Typing `<esc>`cli`<Enter>` gives access to a tiny command line interface. It provides the commands listed below.
-If a teleprinter is connected, `cli` turns it on, so that the commands can also be entered at the teleprinter keyboard:
-
-| cmd | Description|
-|-----|------------|
-| whoami | prints "pitelex-cli"
-| wru | prints software answerback, if configured |
-| debug | prints configured debug level (deprecated)|
-| ping | :-) |
-| ip | prints IPV4-address and hostname |
-| port | prints configured i-telex port |
-| dev | prints the names of the enabled devices and the associated software modules |
-| exit | prints "bye", turns off the teleprinter and leaves the cmdline interface |
-|||
-|      | **Linux only commands** |
-| ipx | prints IP information
-| cpu | prints cpu load
-| mem | prints memory usage
-| disk | prints disk usage
-| uptime | prints uptime since last reboot
-| w | lists logged in users
 
 ### Reading files (`read`)
 `read <basename>` allows for reading and inserting the contents of a file `<basename>.<ext>`, which must be located in or below a subdirectory `./read` of piTelex and may have one of the following extensions. depending on the extension, piTelex performs different actions:
