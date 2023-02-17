@@ -64,7 +64,3 @@ The module can also be used to connect a teletype with 40mA current loop directl
 
 Last but not least, in V.10 mode the module is able to control a directly connected teletype with V.10 interface (mostly TeKaDe FS200/FS220), no FAG200 is needed. For the corresponding interface hardware see [HW_V10](HW_V10).
 
-
-## Implementation
-
-TODO
