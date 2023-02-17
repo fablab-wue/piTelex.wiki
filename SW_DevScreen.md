@@ -78,12 +78,13 @@ The following `<cmd>`s can be used, embedded between `<ESC>`and `<Enter>`:
 | test | print 6 lines of ".-=x=-.-=x=-. ...."
 | date | print DateTime String|
 | font | enter font mode. In font mode, all entered characters  are recoded so that they can be <br>punched to tape in a human-readable baudot-art representation
-| read <file> | read, if necessary convert, and print the contents of `<file>`, see below
-| cli | enter cmdline interface, see below
+| cli | enter cmdline interface, see [below](https://github.com/fablab-wue/piTelex/wiki/SW_DevScreen/_edit#command-line-interface-cli)
+| read <file> | read, if necessary convert, and print the contents of `<file>`, see [below](https://github.com/fablab-wue/piTelex/wiki/SW_DevScreen/_edit#reading-files-read)
 
 
 ### Command line interface (`cli`)
-Typing `<esc>`cli`<Enter>` gives access to a tiny command line interface. It provides the following commands:
+Typing `<esc>`cli`<Enter>` gives access to a tiny command line interface. It provides the commands listed below.
+If a teleprinter is connected, `cli` turns it on, so that the commands can also be entered at the teleprinter keyboard:
 
 | cmd | Description|
 |-----|------------|
@@ -94,7 +95,7 @@ Typing `<esc>`cli`<Enter>` gives access to a tiny command line interface. It pro
 | ip | prints IPV4-address and hostname |
 | port | prints configured i-telex port |
 | dev | prints the names of the enabled devices and the associated software modules |
-| exit | prints "bye" and leaves the cmdline interface |
+| exit | prints "bye", turns off the teleprinter and leaves the cmdline interface |
 |||
 |      | **Linux only commands** |
 | ipx | prints IP information
@@ -105,13 +106,13 @@ Typing `<esc>`cli`<Enter>` gives access to a tiny command line interface. It pro
 | w | lists logged in users
 
 ### Reading files (`read`)
-`read <basename>` allows for reading and inserting the contents of a file `<basename>.<ext>`, which must be located in or below a subdirectory `./read` of piTelex and may have one of the following extensions:
+`read <basename>` allows for reading and inserting the contents of a file `<basename>.<ext>`, which must be located in or below a subdirectory `./read` of piTelex and may have one of the following extensions. depending on the extension, piTelex performs different actions:
 
-| Extension | Description|
+| Extension | Action|
 |-|-|
-txt | ASCII Text in UTF-8 encoding, insert to stream
+txt | ASCII Text in UTF-8 encoding, insert into stream
 pix, pox | Convert file to binary format and write the contents to `<basename>.bin`
-bin, ls | Convert binary file to text and insert to stream
+bin, ls | Convert binary file to text on the fly and insert into stream
 
 `<basename>` will be converted to lower case **before** looking for the file, so "PiTelex" and "pITElex" will both refer to a file with basename "pitelex". 
 
