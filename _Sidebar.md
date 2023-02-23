@@ -50,3 +50,4 @@
 * [State Machine concept](SW_DevMCP)
 * [Tools & Gadgets](SW_Gadgets)
   * [Command line interface](SW_CmdLine)
+  * [Punch human readable tapes](SW_FontMode)
