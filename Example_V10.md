@@ -5,6 +5,7 @@ The teletypes TeKaDe FS200Z typically have a V.10 interface. The teletypes FS220
 
 The V.10 interface cable is provided with a 25 pin Sub-D male plug.
 
+<!--- Auskommentiert 23.02.23 Rolf Obrecht nach Rü Jochen; scheint jetzt zu funktionieren --- fingers crossed
 > 
 > **Important:**
 >
@@ -16,6 +17,7 @@ The V.10 interface cable is provided with a 25 pin Sub-D male plug.
 >
 > As long no Linux-guru can provide a solution for this problem, this interface is for **Windows-PCs only**! (see Raspberry Pi solution in other example)
 > 
+-->
 
 ## Hardware
 
@@ -46,7 +48,7 @@ This adapter is handles by the software module [CH340TTY](SW_DevCH340TTY).
 
 Start the program `telex.py` with arguments `-V <TTY>` on Windows:
 
-    python3 telex.py -V COM3
+    ./telex.py -V COM3
 
 Adapt the COM name based on your PC system setup.
 
@@ -54,7 +56,7 @@ Adapt the COM name based on your PC system setup.
 
 To use the i-Telex communication module start the program with the additional `-I` option:
 
-    python3 telex.py -I 2342 -V COM3
+    ./telex.py -I 2342 -V COM3
 
 The argument `-I` starts the i-Telex [client](SW_DevITelexClient) and  the argument `-I <port>` starts client AND the [server](SW_DevITelexSrv) listening to the port.
 
