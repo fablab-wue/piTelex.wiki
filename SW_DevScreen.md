@@ -35,17 +35,21 @@ Use this argument to **disable** the screen
 
 | Param | Default | Values | Description |
 | :--- | --- | --- | :--- |
-show\_BuZi|true|false / true|If true, show special characters for Bu / Zi on Screen
+show\_BuZi|true|false / true|If true, show special characters for `Bu` / `Zi` on Screen
 show\_capital|false|false / true|if true, use capital letters on screen
 show\_ctrl|true|false / true|if true, show control sequences on screen
 show\_info|false|false / true|if true, show additional info on screen
-show\_line|true|false / true|if true, show vertical border line „\|“ on screen
+show\_line|true|false / true|if true, mark the maximum line length by a „\|“ in column 69 on screen
 
 ## Description
 The screen module lets you communicate with the connected teletype over ASCII-terminal and keyboard of the computer running piTelex.
 It can be accessed directly over the computer's display and keyboard connectors or via ssh (Windows: PuTTY). In most application cases, this module should be enabled.
 
-This way the output of the teletype can be monitored and keystrokes can be sent to the printer. These keystrokes may consist of simple text, but may also contain commands to control the teletype:
+This way the output of the teletype can be monitored and keystrokes can be sent to the printer as well as to piTelex. These keystrokes may consist of simple text, but may also contain commands to control the teletype or thr behaviour of piTelex. 
+
+If `show_ctrl` is set to True, screen will output system status messages which are described [here](SW_DevMCP)
+
+Setting `show_info` to True will output a lot of additional internal information from line state changes to print buffer fill grade. This is mostly useful for debugging purposes by the experts.... 
 
 ### Quick keys for console operation:
 
@@ -77,7 +81,7 @@ The following `<cmd>`s can be used, embedded between `<ESC>`and `<Enter>`:
 | logo | print piTelex logo as Baudot Art (takes 8 lines) 
 | test | print 6 lines of ".-=x=-.-=x=-. ...."
 | date | print DateTime String|
-| font | enter font mode. In font mode, all entered characters  are recoded so that they can be <br>punched to tape in a human-readable baudot-art representation
+| font | enter font mode. In font mode, all entered characters  are recoded so that they can be <br>punched to tape in a human-readable baudot-art representation, see [Font Mode](SW_FontMode)
 | cli | enter cmdline interface, see [CmdLine Interface](SW_CmdLine)
 | read <file> | read, if necessary convert, and print the contents of `<file>`, see [below](https://github.com/fablab-wue/piTelex/wiki/SW_DevScreen/_edit#reading-files-read)
 
