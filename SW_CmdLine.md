@@ -1,17 +1,24 @@
 # Command line interface 
-piTelex provides a small command line interface. It can be reached
+piTelex provides a small funny command line interface which gives you access to the commands listed below. 
 
-1. by entering the command `cli` at the terminal (module [screen](SW_DevScreen))
-1. by dialing '009'
+### Start the interface...
 
-This gives you access to the commands listed below. At the teleprinter, each command is entered by a `<CR><LF` combination.
++ by entering the command `<ESC>cli<ENTER>` at the terminal (module [screen](SW_DevScreen))<br>
+  _Input rule for the commands:_ `cmd<ENTER>`
+
+or 
+
++ by dialing '009' at the teleprinter / CCU<br>
+  _Input rule for the commands:_ `cmd<CR><LF>`
+
+### Available commands:
 
 | cmd | Description|
 |-----|------------|
 | whoami | prints "pitelex-cli"
 | wru | prints software answerback, if configured |
 | debug | prints configured debug level (deprecated)|
-| ping | :-) |
+| ping | prints "pong" |
 | ip | prints IPV4-address and hostname |
 | port | prints configured i-telex port |
 | dev | prints the names of the enabled devices and the associated software modules |
