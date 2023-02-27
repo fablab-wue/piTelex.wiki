@@ -29,18 +29,6 @@ feedparser| pip3  instal feedparser
 will collect messages from German TV (ARD) news magazine (Tagesschau), reformat it and store the output under ./news/.
 > Hint: Remember to create the output path before calling rssFileWriter.py
 
-#### Example Printout
-
-```
-ARD-Tagesschau  22.08.2022 10:25:29
-
-== erneute zinssenkung soll chinas wirtschaft ankurbeln ==
-die people's bank of china hat ein weiteres mal zwei ihrer
-leitzinssaetze gesenkt. mit den zinssenkungen versucht die
-chinesische notenbank, die schwaechelnde wirtschaft im land
-anzukurbeln.  
-++++
-```
 
 ### Helper Script
 
