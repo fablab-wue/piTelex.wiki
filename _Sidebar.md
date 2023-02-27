@@ -21,7 +21,11 @@
 * [Debugging/Logging](SW_DebugLog)
 * __Use cases__
   * [News ticker](SW_RSS-feed)
-
+* [Tools & Gadgets](SW_Gadgets)
+  * [Command line interface](SW_CmdLine)
+  * [Punch human readable tapes](SW_FontMode)
+  * [Multiple piTelex Instances](SW_MultipleInstances)
+  * [Auto Start at Boot](SW_AutoStart)
 ### Build Examples
 
 * __TW39__ (current loop)
@@ -46,8 +50,3 @@
 * [ED1000 Transmission](P_ED1000)
   * [Frequency Shift Keying](P_ED1000_FSK)
 * [State Machine concept](SW_DevMCP)
-* [Tools & Gadgets](SW_Gadgets)
-  * [Command line interface](SW_CmdLine)
-  * [Punch human readable tapes](SW_FontMode)
-  * [Multiple piTelex Instances](SW_MultipleInstances)
-  * [Configure Auto Start at Boot](SW_AutoStart)
