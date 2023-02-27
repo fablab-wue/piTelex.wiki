@@ -38,7 +38,7 @@
 |inv\_rxd|false|false / true|If true, use inverted signal on RX-Data pin
 |pin\_relay|22|number|GPIO# of relay coil pin; in non-FSG mode used to switch the line power of the teletype; in FSG mode, relay is used to alter the polarity of the current loop when a connection is established; see corresponding hardware description
 |inv\_relay|false|false / true|If true, use inverted signal on pin
-|pin\_power|0|number|GPIO# of pin used to switch off current loop
+|pin\_power|0|number|GPIO# of pin used to switch power relay / SSR
 |inv\_power|false|false / true|If true, use inverted signal on pin
 |pin\_number\_switch|6|number|GPIO# of pin connected to the number switch;<br> often wired to pin\_rxd.<br> Set to -1 to enable pin\_number\_switch in module [RPiCtrl](SW_DevRPiCtrl)<br> Set to 0 to select keyboard dialling 
 |inv\_number\_switch|false|false / true|If true, use inverted signal on pin
