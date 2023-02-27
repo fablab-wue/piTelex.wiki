@@ -10,7 +10,6 @@
 * [Electronics for __V.10__](HW_V10)
 
 ### Software
-
 * [Overview](SW)
 * [Installation](SW_Install)
 * [Configuration](SW_Config)
@@ -19,7 +18,6 @@
   * [Devices](SW_Modules)
   * [Initial Setup](SW_ConfigInitial)
   * [Summary of Config Params](SW_ConfigParams)
-
 * [Debugging/Logging](SW_DebugLog)
 * __Use cases__
   * [News ticker](SW_RSS-feed)
