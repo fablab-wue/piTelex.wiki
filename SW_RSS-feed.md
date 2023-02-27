@@ -18,13 +18,7 @@ The [RSS reader](SW_RSS-FileWriter) reads messages from RSS-feed URL's, formats 
     $ cd RSS-feed
     $ edit newsfeeds.cfg
 
-Each line of this file contains a definition of a RSS feed and is divided into three fields:
 
-    <identifier> <whitespace> <url> [<whitespace> <interval in seconds>]
-
-  * `<identifier>` must not contain whitespace. 
-  * `#` as first non-whitespace-char in a line marks it as comment. Empty lines are permitted.
-  * `<interval in seconds>` specifies the polling interval; if omitted, it defaults to 10s (which is probably too fast in most cases...)
 
 Example:
 
