@@ -27,7 +27,7 @@
 
 |Parameter| Default | Type/Range | Description|
 |---------|---------|------------|------------|
-|mode|"TW39"|"TW39" / "V10"|TW39 for all TTY‘s with high voltage current loop; V10 for machines with V.10 interface (mainly TeKaDe FS200 / FS220)
+|mode|"TW39"|string |"TW39" for TTY‘s with current loop and number switch,<br> "TW39H" if using H-bridge hardware,<br> "TWM" for keyboard dialling,<br> "V10" for machines with V.10 interface (mainly TeKaDe FS200 / FS220),<br>"AGT" for use with austrian AGT and SEU-M|
 |baudrate|50|38 ... 50 … 200|Baud rate
 |bytesize|5|5 … 8|# of databits
 |stopbits|1.5|1 / 1.5 / 2|# of stopbits
@@ -50,6 +50,7 @@
 |timing\_rxd|false|false / true|?
 |WB\_pulse\_length|40|number|set length of WB pulse in milliseconds
 |double\_WR|false|false / true|if true, add an extra \<CR\> to give the old machines more time to move to the start of the line
+|nZZ_observe_line|false|false / true| if true, ignore line observing when sleeping in "ZZ" state
 
 
 ## Description
