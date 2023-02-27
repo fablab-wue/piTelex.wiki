@@ -3,8 +3,8 @@
 In order to use your setup as a news ticker, you have to configure three software parts:
 
 1. Check that your teletypewriter is connected correctly and functional. 
-1. Configure the RSS reader
-1. Configure piTelex for printing RSS news
+1. Configure the RSS reader to collect messages from RSS feeds
+1. Configure piTelex for printing the messages collected by the RSS reader
 
 As a prerequisite, install the additionally needed python modules:
 
@@ -59,8 +59,7 @@ Now you can start and control the RSS reading subsystem using the script `rss-fe
 
 `./rss-feed status` should list the services as `running`. 
 
->`./rss-feed help` gives you more detailed usage information.
-
+`./rss-feed help` gives you more detailed usage information.
 
 
 ### RSS printing
@@ -74,9 +73,11 @@ managed by piTelex' module [News](SW_DevNews). It must be enabled in `telex.json
       "newspath": "/home/pi/piTelex/RSS-feed/news/"
     },
 ```
-Be sure to give the News module the identical path as specified in `rss-feed`script, otherwise News will not be able to find the messages to be printed.
 
-Don't forget to restart piTelex, so that the changes in configuration will be recognized.
+>The top lines of the script `rss-feed` define some paths for the news subsystem. Change them only if you know what you're doing. In most cases, they can be left at their default values.
+Be sure to give the News module the identical path as specified in `rss-feed` script, otherwise News will not be able to find the messages to be printed.
+
+Don't forget to restart piTelex to activate the configuration changes.
 
 
 
