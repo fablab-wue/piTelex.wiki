@@ -1,14 +1,17 @@
 ## News Ticker
 
-In order to use your setup as a news ticker, you have to configure three software parts:
+In order to use your setup as a news ticker, you have to configure two software parts:
 
-1. Check that your teletypewriter is connected correctly and functional. 
 1. Configure the RSS reader to collect messages from RSS feeds
 1. Configure piTelex for printing the messages collected by the RSS reader
 
-As a prerequisite, install the additionally needed python modules:
+### Prerequisites
 
-    sudo apt install python3-feedparser python3-html2text python3-watchdog
+1. Install the additionally needed python modules:
+
+      `sudo apt install python3-feedparser python3-html2text python3-watchdog`
+
+2. Check that your teleprinter is connected correctly and functional.
 
 ### RSS reader
 
@@ -54,10 +57,9 @@ Now you can start and control the RSS reading subsystem using the script `rss-fe
 
 `./rss-feed status` should list the services as `running`. 
 
-`./rss-feed help` gives you more detailed usage information.
-
 
 ### RSS printing
+
 Now it's time to setup the last part of the task, i.e. the printing of the collected messages to the teleprinter. This is
 managed by piTelex' module [News](SW_DevNews). It must be enabled in `telex.json` and it must be given the path to the files written by the RSS reader:
 
@@ -73,21 +75,6 @@ managed by piTelex' module [News](SW_DevNews). It must be enabled in `telex.json
 Be sure to give the News module the identical path as specified in `rss-feed` script, otherwise News will not be able to find the messages to be printed.
 
 Don't forget to restart piTelex to activate the configuration changes.
-
-
-
-
-### News HOWTO in short
-
-Setting up a couple of newsfeeds requires the following steps:
-
-* in subdirectory `RSS-feed`, edit `newsfeeds.cfg` to reflect your newsfeeds (details see [rssFileWriter.py](SW_RSS-FileWriter))
-* in `telex.json` 
-    * enable device News
-    * specify `pathname` corresponding to the configuration of `rssFileWriter.py`
-* restart piTelex
-* start the newsfeed reader:`RSS-feed/rss-feed start`
-* wait for your first news to be printed :-)
 
 #### Example Printout
 
