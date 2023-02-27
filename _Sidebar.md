@@ -19,7 +19,7 @@
   * [Devices](SW_Modules)
   * [Initial Setup](SW_ConfigInitial)
   * [Summary of Config Params](SW_ConfigParams)
-  * [Configure Auto Start at Boot](SW_AutoStart)
+
 * [Debugging/Logging](SW_DebugLog)
 * __Use cases__
   * [News ticker](SW_RSS-feed)
@@ -51,3 +51,5 @@
 * [Tools & Gadgets](SW_Gadgets)
   * [Command line interface](SW_CmdLine)
   * [Punch human readable tapes](SW_FontMode)
+  * [Multiple piTelex Instances](SW_MultipleInstances)
+  * [Configure Auto Start at Boot](SW_AutoStart)
