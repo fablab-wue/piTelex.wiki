@@ -81,13 +81,12 @@ Don't forget to restart piTelex to activate the configuration changes.
 
 Setting up a couple of newsfeeds requires the following steps:
 
-* identify the URLs of the newsfeed you want to monitor
-* in subdirectory `RS-feed`, edit `newsfeeds.cfg` to reflect your newsfeeds (details see [rssFileWriter.py](SW_RSS-FileWriter))
+* in subdirectory `RSS-feed`, edit `newsfeeds.cfg` to reflect your newsfeeds (details see [rssFileWriter.py](SW_RSS-FileWriter))
 * in `telex.json` 
     * enable device News
-    * specify `pathname` corresponding to the configuration of [rssFileWriter.py](SW_RSS-FileWriter)
-* restart piTelex to reflect the changes to `telex.json`
-* start the newsfeed reader with `RSS-feed/rss-feed start`
+    * specify `pathname` corresponding to the configuration of `rssFileWriter.py`
+* restart piTelex
+* start the newsfeed reader:`RSS-feed/rss-feed start`
 * wait for your first news to be printed :-)
 
 #### Example Printout
@@ -103,5 +102,5 @@ anzukurbeln.
 ++++
 ```
 
-> Note: The newsfeed reader and the device News run independently fom each other. [rssFileWriter.py](SW_RSS-FileWriter) just monitors the feed(s) and writes the messages to the configured directory. Device News monitors this directory for new entries and prints them to the teleprinter. To stop the printing of RSS feeds, it is sufficient to stop [rssFileWriter.py](SW_RSS-FileWriter) e.g. with `RSS-feed/rss-feed stop`. Device News may remain enabled, piTelex' restart is not required.
+> Note: The newsfeed reader and the device News run independently fom each other.  To stop the printing of RSS feeds, it is sufficient to stop [rssFileWriter.py](SW_RSS-FileWriter) e.g. with `RSS-feed/rss-feed stop`. Device News may remain enabled, piTelex' restart is not required.
 
