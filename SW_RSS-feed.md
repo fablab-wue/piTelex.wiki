@@ -12,15 +12,15 @@ As a prerequisite, install the additionally needed python modules:
 
 ### RSS reader
 
-The [RSS reader](SW_RSS-FileWriter) reads messages from RSS-feed URL's, formats them to a TTY-compliant format and stores the result to a file. 
-`...piTelex/RSS-feed/newsfeeds.cfg` is the default configuration file for this task. Change to this directory and specify the feeds to monitor:
+The [RSS reader](SW_RSS-FileWriter) reads messages from RSS-feed URL's, formats them to a TTY-compliant format and stores the result to a file. <br>
+`...piTelex/RSS-feed/newsfeeds.cfg` is the default configuration file. Change to this directory and specify the feeds to monitor:
     
     $ cd RSS-feed
     $ edit newsfeeds.cfg
 
 Each line of this file contains a definition of a RSS feed and is divided into three fields:
 
-    <identifier><whitespace><url>[<whitespace><interval in seconds>]
+    <identifier> <whitespace> <url> [<whitespace> <interval in seconds>]
 
   * `<identifier>` must not contain whitespace. 
   * `#` as first non-whitespace-char in a line marks it as comment. Empty lines are permitted.
@@ -29,6 +29,7 @@ Each line of this file contains a definition of a RSS feed and is divided into t
 Example:
 
     # FAZ 		https://www.faz.net/rss/aktuell/
+
     # SZ 		https://rss.sueddeutsche.de/rss/Topthemen/
     ARD-Tagesschau	https://www.tagesschau.de/xml/rss2 60
     Warnmeldungen	https://warnung.bund.de/api31/mowas/rss/053340000000.rss 60
@@ -94,6 +95,19 @@ Setting up a couple of newsfeeds requires the following steps:
 * restart piTelex to reflect the changes to `telex.json`
 * start the newsfeed reader with `RSS-feed/rss-feed start`
 * wait for your first news to be printed :-)
+
+#### Example Printout
+
+```
+ard-tagesschau  22.08.2022 10:25:29
+
+== erneute zinssenkung soll chinas wirtschaft ankurbeln ==
+die people's bank of china hat ein weiteres mal zwei ihrer
+leitzinssaetze gesenkt. mit den zinssenkungen versucht die
+chinesische notenbank, die schwaechelnde wirtschaft im land
+anzukurbeln.  
+++++
+```
 
 > Note: The newsfeed reader and the device News run independently fom each other. [rssFileWriter.py](SW_RSS-FileWriter) just monitors the feed(s) and writes the messages to the configured directory. Device News monitors this directory for new entries and prints them to the teleprinter. To stop the printing of RSS feeds, it is sufficient to stop [rssFileWriter.py](SW_RSS-FileWriter) e.g. with `RSS-feed/rss-feed stop`. Device News may remain enabled, piTelex' restart is not required.
 
