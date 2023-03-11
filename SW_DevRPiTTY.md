@@ -27,7 +27,7 @@
 
 |Parameter| Default | Type/Range | Description|
 |---------|---------|------------|------------|
-|mode|"TW39"|"TW39" / "V10"|TW39 for all TTY‘s with high voltage current loop; V10 for machines with V.10 interface (mainly TeKaDe FS200 / FS220)
+|mode|"TW39"|string |"TW39" for TTY‘s with current loop and number switch,<br> "TW39H" if using H-bridge hardware,<br> "TWM" for keyboard dialling,<br> "V10" for machines with V.10 interface (mainly TeKaDe FS200 / FS220),<br>"AGT" for use with austrian AGT and SEU-M|
 |baudrate|50|38 ... 50 … 200|Baud rate
 |bytesize|5|5 … 8|# of databits
 |stopbits|1.5|1 / 1.5 / 2|# of stopbits
@@ -38,7 +38,7 @@
 |inv\_rxd|false|false / true|If true, use inverted signal on RX-Data pin
 |pin\_relay|22|number|GPIO# of relay coil pin; in non-FSG mode used to switch the line power of the teletype; in FSG mode, relay is used to alter the polarity of the current loop when a connection is established; see corresponding hardware description
 |inv\_relay|false|false / true|If true, use inverted signal on pin
-|pin\_power|0|number|GPIO# of pin used to switch off current loop
+|pin\_power|0|number|GPIO# of pin used to switch power relay / SSR
 |inv\_power|false|false / true|If true, use inverted signal on pin
 |pin\_number\_switch|6|number|GPIO# of pin connected to the number switch;<br> often wired to pin\_rxd.<br> Set to -1 to enable pin\_number\_switch in module [RPiCtrl](SW_DevRPiCtrl)<br> Set to 0 to select keyboard dialling 
 |inv\_number\_switch|false|false / true|If true, use inverted signal on pin
@@ -50,6 +50,7 @@
 |timing\_rxd|false|false / true|?
 |WB\_pulse\_length|40|number|set length of WB pulse in milliseconds
 |double\_WR|false|false / true|if true, add an extra \<CR\> to give the old machines more time to move to the start of the line
+|nZZ_observe_line|false|false / true| if true, ignore line observing when sleeping in "ZZ" state
 
 
 ## Description
@@ -64,7 +65,3 @@ The module can also be used to connect a teletype with 40mA current loop directl
 
 Last but not least, in V.10 mode the module is able to control a directly connected teletype with V.10 interface (mostly TeKaDe FS200/FS220), no FAG200 is needed. For the corresponding interface hardware see [HW_V10](HW_V10).
 
-
-## Implementation
-
-TODO

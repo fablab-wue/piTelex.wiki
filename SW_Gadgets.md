@@ -69,48 +69,4 @@ esac
 
 
 ***
-## Running multiple `piTelex` instances on the same host (Raspberry Pi and Linux)
 
-It is possible to run more than one piTelex process simultaneously on the same host in order to control two ore more teletypes, as long as the host provides sufficient CPU, memory and I/O ressources. Even an older Raspberry Pi is able to manage two or three TW39 teletypes (ED1000 machines need much more computing power). 
-
-* The [hardware interfaces](HW) must exist separately for each teleytpe. 
-
-* Each teletype **MUST** use different hardware ports (GPIO-lines / USB-Ports / sound cards) 
-
-* In order to receive incoming connections, each teletype **MUST** own separate TCP-Ports
-
-* It is **recommended** to also separate the logfiles, archives a.s.o. (if enabled) to avoid messing up the entries of the different teletypes / piTelex instances.
-
-* A single software installation is sufficient. Just call `telex.py` with different configuration files for each teletype. For example:
-
-      ./telex.py -c t100.json
-      ./telex.py -c fs220.json
-      ./telex.py -c t68d.json
-
-See [here](https://github.com/fablab-wue/piTelex/wiki/SW_Install#set-up-automatic-start-of-telex-service-at-boot) for ideas on how to manage these instances as simultaneous background processes which automagically start at boot time. 
-
-***
-## Punching human readable letters into punched tape
-
-piTelex has a built in facility that allows punching human readable characters into punched tape. <br>
-Just switch on the punching unit of your teletype, connect your computer to piTelex' screen, and enter
-
-    <ESC>LT<ENTER>
-    <ESC>FONT<ENTER>
-
-This turns the teleprinter on (`LT`) and puts piTelex into "font mode" (`FONT`). From now on, everything you type at your computer's keyboard is punched in clear text to the teleprinter punched tape. The teletype itself outputs garbage, simply ignore that. To end this mode, just enter
-
-    <ESC>ST<ENTER>
-
-The teletype switches off and piTelex returns to standby mode.  
-
-#### Example tape output (text is "TEST"):
-
-              ---------------------------------
-            /     OOOOO OOOO  OOO OOOOO      /
-           /        O   O    O      O       /
-          +++++++++++++++++++++++++++++++++
-           \        O   OOO   OO    O      \
-             \      O   O       O   O       \
-              \     O   OOOO OOO    O        \
-               --------------------------------

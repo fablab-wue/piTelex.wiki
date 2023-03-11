@@ -35,19 +35,24 @@ The global section that follows the device definitions consists of the following
 
 | Parameter | Default | Values | Description|
 |-----------|---------|--------|------------|
-|debug|3|1 .... 5|Debug level (will be deprecated soon)
-|errorlog_path|error_log|string|Directory path for Error log
+|errorlog_path|error_log|string|Directory path for error log
+|errorlog_level|"INFO"|"NOTSET", "DEBUG",<br>"INFO", "WARN",<br>"ERROR", "CRITICAL"| verbosity of error log (see python manual)
 |wru\_id|[none]|string|Software-WRU-ID
 |wru\_replace\_always|false|false / true|if true, always replace Hardware-WRU by Software-WRU
-|wru\_fallback|||deprecated (replaced by wru\_replace\_always)
 |continue\_with\_no\_printer|true|false / true|if true, ignore missing / faulty printer device; if false, abort connections if teleprinter fails to start up
+|power_off_delay|20|non-neg. int|time in seconds from end-of-conection until switching off TTY power|
+power_button_timeout|300| non-neg. int | time in seconds from switching on TTY power by means of button PT until switch off PWR|
 |dial\_timeout|2.0|'+‘ / float (0.0...55.0)|idle time after last dialled digit to start dial process; <br>if  ‚+‘, „plus-dialling“ selected, <br>if ‚0‘, instant dialling is used (see note below)
 
 #### Answerback unit 
+
 If your teleprinter has a functional answerback unit, you should leave `wru_id` empty and `wru_replace_always` set to false.
 But some devices lack such a unit, and piTelex can cope with this, providing a software driven solution. In these cases, set `wru_id`to the correct value, e.g. `wru_id : "123456 telex d"` and enable the software answerback by setting `wru_replace_always : true`.
 
+With `wru_id` configured and `wru_replace_always : false` piTelex first gives the teletype a chance to deliver its hardware answerback; if this doesn't succeed within a few seconds, the software id will be sent instead.
+
 #### Printer state
+
 piTelex also monitors the state of the teleprinter and terminates a connection if the teleprinter doesn't start up correctly. This is in order to avoid lost messages that have been transmitted but not printed because of a faulty printer.
 Some devices don't communicate the state of the printer properly. With such a device, try to set `continue_with_no_printer : true `.
 This will stop piTelex from watching the printer's state and continues the connection despite the incorrect state transitions.

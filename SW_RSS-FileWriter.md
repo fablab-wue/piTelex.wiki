@@ -29,18 +29,6 @@ feedparser| pip3  instal feedparser
 will collect messages from German TV (ARD) news magazine (Tagesschau), reformat it and store the output under ./news/.
 > Hint: Remember to create the output path before calling rssFileWriter.py
 
-#### Example Printout
-
-```
-ARD-Tagesschau  22.08.2022 10:25:29
-
-== erneute zinssenkung soll chinas wirtschaft ankurbeln ==
-die people's bank of china hat ein weiteres mal zwei ihrer
-leitzinssaetze gesenkt. mit den zinssenkungen versucht die
-chinesische notenbank, die schwaechelnde wirtschaft im land
-anzukurbeln.  
-++++
-```
 
 ### Helper Script
 
@@ -55,14 +43,13 @@ LOG|$NEWS/log| Directory for logfiles|
 LINELENGTH|65| see -s above
 CFG|$RSSROOT/newsfeeds.cfg| file which holds the information about the RSS feeds to monitor.
 
+Each line of this file contains a definition of a RSS feed and is divided into three fields:
 
+    <identifier> <whitespace> <url> [<whitespace> <interval in seconds>]
 
-For every newsfeed you want to install, create an entry in the CFG file newsfeeds.cfg.
-*  Each entry consists of a single line which holds the short identifier (name) of the feed, 
-*  followed by the corresponding url, separated by whitespace.
-*  The identifier must not contain whitespace.
-*  '#' as first non-whitespace-char in a line marks it as comment.
-*  Empty lines are permitted.
+* `<identifier>` must not contain whitespace. 
+* `#` as first non-whitespace-char in a line marks it as comment. Empty lines are permitted.
+* `<interval in seconds>` specifies the polling interval; if omitted, it defaults to 10s (which is probably too fast in most cases...)
 
 #### Example:
 
@@ -70,7 +57,7 @@ For every newsfeed you want to install, create an entry in the CFG file newsfeed
 # Name of service and URL of service
 FAZ 		https://www.faz.net/rss/aktuell/
 
-ARD-Tagesschau	https://www.tagesschau.de/xml/rss2
+ARD-Tagesschau	https://www.tagesschau.de/xml/rss2 240
 ```
 
 Finally, the script can be called as follows:

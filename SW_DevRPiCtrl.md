@@ -28,18 +28,25 @@ None.
 |---------|---------|------------|------------|
 |pin\_number\_switch|0|number|GPIO# of pin connected to number switch of CCU; if 0, use kbd dialling
 |inv\_number\_switch|true|false / true|If true, use inverted signal on pin
+|||||
 |pin\_button\_AT|0|number|GPIO# of button AT (optional) Button connects to GND
 |pin\_button\_ST|0|number|GPIO# of button ST (optional) Button connects to GND
 |pin\_button\_LT|0|number|GPIO# of button LT (optional) Button connects to GND
 |pin\_button\_1T|0|number|GPIO# of Single button (optional), press button 1T repeatedly to cycle through states Offline,  Active, WB
+|pin\_button\_PT|0|number|GPIO# of power button PT (optional) Button connects to GND
+|pin\_wakeup|0|number|GPIO# of button to trigger wakeup from sleeping ZZ (optional) Button connects to GND
+|||||
+|delay\_AT|0|non-neg. int|delay in seconds before reacting on button AT pressed|
+|delay\_ST|0|non-neg. int|delay in seconds before reacting on button ST pressed|
 |||||
 |pin\_LED\_A|0|number|GPIO# of LED indicating state „A“ ; LED connects to GND (1kOhm in series!)
 |pin\_LED\_WB|0|number|GPIO# of LED indicating state „WB“ ; LED connects to GND  
 |pin\_LED\_WB\_A|0|number|GPIO# of LED indicating state „WB\_A“  ; LED connects to GND (1kOhm in series!)
+|pin\_LED\_LT|0|number|GPIO# of LED indicating Local Mode ; LED connects to GND (1kOhm in series!)
 |pin\_LED\_status\_R|0|number|GPIO# of RED status LED ; LED connects to GND  (330Ohm in series!)
 |pin\_LED\_status\_G|0|number|GPIO# of GREEN status LED ; LED connects to GND  (330Ohm in series!)
 |||||
-|pin\_power|0|number|GPIO# of pin used to switch off teletype power for power saving
+|pin\_power|0|number|GPIO# of pin for power (save) relay / SSR
 |inv\_power|false|false / true|If true, use inverted signal on pin
 |||||
 |pin\_button\_U1|0|number|GPIO# of button user1 (optional) Button connects to GND
@@ -76,14 +83,15 @@ To make use of its functions, create a device entry in the config file (Default:
 
 
 * `pin_LED_status_[R|G]` are meant to connect to a dual LED (red/green) which delivers more detailed information about piTelex' states by combining different brightness levels of the two LED colors. 
+  >Hint: All LED's must have a resistor of 500-1000 ohms in series, depending on the LED type.
 
-> Hint: All LED's must have a resistor of 500-1000 ohms in series, depending on the LED type.
+* `delay_[AT|ST]` allows to insert a delay from pressing 'AT' or 'ST' to altering the state to 'WB' or 'Z'. This is just to give the system e more realistic "feel"
 
-* `pin_button_U[1..4]` Allow you to create hardware shortcut buttons. Pressing pushbuttons connected from these pins to ground will output the corresponding text defined in `text_button_U[1..4]`.
+* `pin_power` as an output pin is used to control a power relay /SSR for switching mains power of the connected system (CCU and/or teletype) and is meant for power saving by switching off the equipment when not in use
 
+* `pin_button_PT` allows to switch the connected equipment on or off manually; toggles the state of `pin_power`. 
 
+* `pin_wakeup` connects to a push button (to GND) that triggers the system from `ZZ` (deep sleep) to `Z` (standby) state
+  >Note: should perhaps be renamed to pin_button_wakeup for compatibility reasons...
 
-
-## Implementation
-
-TODO
+* `pin_button_U[1..4]` Allow you to create hardware shortcut buttons. Pressing push buttons connected from these pins to ground will output the corresponding text defined in `text_button_U[1..4]`.

@@ -51,6 +51,3 @@ or on Windows:
 
 Adapt the com/tty port name to your PC/RPi setup.
 
-## ???
-
-TODO

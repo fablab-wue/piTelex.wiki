@@ -4,14 +4,15 @@ This is a (mostly) complete list of configuration parameters for telex.json, gro
 Module|Parameter|Default|Type or range|Comment
 ------|---------|-------|-------------|-------
 ||||
-(Global)|debug|3|1 .... 5|Debug level (will be deprecated soon)
-(Global)|errorlog_path|error_log|string|Directory path for Error log
+(Global)|devices|{}|dict|Dictionary of device-node-IDs (modules)
+(Global)|errorlog_path|error_log|string|Directory path for error log
+(Global)|errorlog_level|"INFO"|"NOTSET", "DEBUG",<br>"INFO", "WARN",<br>"ERROR", "CRITICAL"| verbosity of error log (see python manual)
 (Global)|wru\_id|[none]|string|Software-WRU-ID
 (Global)|wru\_replace\_always|false|false / true|if true, always replace Hardware-WRU by Software-WRU
-(Global)|wru\_fallback|||deprecated (replaced by wru\_replace\_always)
 (Global)|continue\_with\_no\_printer|true|false / true|if true, ignore missing / faulty printer device; if false, abort connections if teleprinter fails to start up
-(Global)|dial\_timeout|2.0|'+‘ / float (0.0...55.0)|idle time after last dialled digit to start dial process; if  ‚+‘, „plus-dialling“ selected, if ‚0‘, instant dialling is used (see [Configuration File](https://github.com/fablab-wue/piTelex/wiki/SW_ConfigJSON#dialing) )
-(Global)|devices|{}|dict|Dictionary of device-node-IDs (modules)
+(Global)|power_off_delay|20|non-neg. int|time in seconds from end-of-conection until switching off TTY power|
+(Global)|power_button_timeout|300| non-neg. int | time in seconds from switching on TTY power by means of button PT until switch off PWR|
+(Global)|dial\_timeout|2.0|'+‘ / float (0.0...55.0)|idle time after last dialled digit to start dial process; <br>if  ‚+‘, „plus-dialling“ selected, <br>if ‚0‘, instant dialling is used (see [Configuration File](https://github.com/fablab-wue/piTelex/wiki/SW_ConfigJSON#dialing) )
 ||||
 Archive|path|"archive"|string|path to archive directory
 ||||
@@ -57,12 +58,24 @@ Log|filename|"log.txt"|string|path to logfile
 News|newspath|"./news"|string|path to news file
 News|print\_path|false|false / true|If true, reformat newspath suitable for printing; no functionality by now due to internal affairs…
 ||||
-RPiCtrl|pin\_number\_switch|0|number|GPIO# of pin connected to number switch of FSG; if 0, use kbd dialling
+RPiCtrl|pin\_number\_switch|0|number|GPIO# of pin connected to number switch of CCU; if 0, use kbd dialling
 RPiCtrl|inv\_number\_switch|true|false / true|If true, use inverted signal on pin
-RPiCtrl|pin\_button\_1T|0|number|GPIO# of Single button (optional), press button 1T repeatedly to cycle through states Offline,  Active, WB
 RPiCtrl|pin\_button\_AT|0|number|GPIO# of button AT (optional) Button connects to GND
 RPiCtrl|pin\_button\_ST|0|number|GPIO# of button ST (optional) Button connects to GND
 RPiCtrl|pin\_button\_LT|0|number|GPIO# of button LT (optional) Button connects to GND
+RPiCtrl|pin\_button\_1T|0|number|GPIO# of Single button (optional), press button 1T repeatedly to cycle through states Offline,  Active, WB
+RPiCtrl|pin\_button\_PT|0|number|GPIO# of power button PT (optional) Button connects to GND
+RPiCtrl|pin\_wakeup|0|number|GPIO# of button to trigger wakeup from sleeping ZZ (optional) Button connects to GND
+RPiCtrl|delay\_AT|0|non-neg. int|delay in seconds before reacting on button AT pressed|
+RPiCtrl|delay\_ST|0|non-neg. int|delay in seconds before reacting on button ST pressed|
+RPiCtrl|pin\_LED\_A|0|number|GPIO# of LED indicating state „A“ ; LED connects to GND (1kOhm in series!)
+RPiCtrl|pin\_LED\_WB|0|number|GPIO# of LED indicating state „WB“ ; LED connects to GND  
+RPiCtrl|pin\_LED\_WB\_A|0|number|GPIO# of LED indicating state „WB\_A“  ; LED connects to GND (1kOhm in series!)
+RPiCtrl|pin\_LED\_LT|0|number|GPIO# of LED indicating Local Mode ; LED connects to GND (1kOhm in series!)
+RPiCtrl|pin\_LED\_status\_R|0|number|GPIO# of RED status LED ; LED connects to GND  (330Ohm in series!)
+RPiCtrl|pin\_LED\_status\_G|0|number|GPIO# of GREEN status LED ; LED connects to GND  (330Ohm in series!)
+RPiCtrl|pin\_power|0|number|GPIO# of pin for power (save) relay / SSR
+RPiCtrl|inv\_power|false|false / true|If true, use inverted signal on pin
 RPiCtrl|pin\_button\_U1|0|number|GPIO# of button user1 (optional) Button connects to GND
 RPiCtrl|text\_button\_U1|"RY"|string|text to print if button user1 is pressed
 RPiCtrl|pin\_button\_U2|0|number|GPIO# of button user2 (optional) Button connects to GND
@@ -71,15 +84,8 @@ RPiCtrl|pin\_button\_U3|0|number|GPIO# of button user3 (optional) Button connect
 RPiCtrl|text\_button\_U3|"#" |string|Text associated with button user3
 RPiCtrl|pin\_button\_U4|0|number|GPIO# of button user4 (optional) Button connects to GND
 RPiCtrl|text\_button\_U4|"@"|string|Text associated with button user4
-RPiCtrl|pin\_LED\_A|0|number|GPIO# of LED indicating state „A“ ; LED connects to GND (1kOhm in series!)
-RPiCtrl|pin\_LED\_WB|0|number|GPIO# of LED indicating state „WB“ ; LED connects to GND  
-RPiCtrl|pin\_LED\_WB\_A|0|number|GPIO# of LED indicating state „WB\_A“  ; LED connects to GND (1kOhm in series!)
-RPiCtrl|pin\_LED\_status\_R|0|number|GPIO# of RED status LED ; LED connects to GND  (330Ohm in series!)
-RPiCtrl|pin\_LED\_status\_G|0|number|GPIO# of GREEN status LED ; LED connects to GND  (330Ohm in series!)
-RPiCtrl|pin\_power|0|number|GPIO# of pin used to switch off teletype power for power saving
-RPiCtrl|inv\_power|false|false / true|If true, use inverted signal on pin
 ||||
-RPiTTY|mode|"TW39"|"TW39" / "V10"|TW39 for all TTY‘s with high voltage current loop; V10 for machines with V.10 interface (mainly TeKaDe FS200 / FS220)
+RPiTTY|mode|"TW39"|string |"TW39" for TTY‘s with current loop and number switch,<br> "TW39H" if using H-bridge hardware,<br> "TWM" for keyboard dialling,<br> "V10" for machines with V.10 interface (mainly TeKaDe FS200 / FS220),<br>"AGT" for use with austrian AGT and SEU-M|
 RPiTTY|baudrate|50|38 ... 50 … 200|Baud rate
 RPiTTY|bytesize|5|5 … 8|# of databits
 RPiTTY|stopbits|1.5|1 / 1.5 / 2|# of stopbits
@@ -90,7 +96,7 @@ RPiTTY|pin\_rxd|27|number|GPIO# of RX-Data pin
 RPiTTY|inv\_rxd|false|false / true|If true, use inverted signal on RX-Data pin
 RPiTTY|pin\_relay|22|number|GPIO# of relay coil pin; in non-FSG mode used to switch the line power of the teletype; in FSG mode, relay is used to invert the polarity of the current loop when a connection is established; see corresponding hardware description
 RPiTTY|inv\_relay|false|false / true|If true, use inverted signal on pin
-RPiTTY|pin\_power|0|number|GPIO# of pin used to switch off current loop
+RPiTTY|pin\_power|0|number|GPIO# of pin used to switch power relay/SSR
 RPiTTY|inv\_power|false|false / true|If true, use inverted signal on pin
 RPiTTY|pin\_number\_switch|6|number|GPIO# of pin connected to the number switch;<br> often wired to pin\_rxd.<br> Set to -1 to enable pin\_number\_switch in module [RPiCtrl](SW_DevRPiCtrl)<br> Set to 0 to select keyboard dialling 
 RPiTTY|inv\_number\_switch|false|false / true|If true, use inverted signal on pin
@@ -102,6 +108,7 @@ RPiTTY|loopback|true|false / true|if true, sent characters are removed from rece
 RPiTTY|timing\_rxd|false|false / true|?
 RPiTTY|WB\_pulse\_length|40|number|set length of WB pulse in milliseconds
 RPiTTY|double\_WR|false|false / true|if true, add an extra \<CR\> to give the old machines more time to move to the start of the line
+RPiTTY|nZZ_observe_line|false|false / true| if true, ignore line observing when sleeping in "ZZ" state
 ||||
 Screen|show\_BuZi|true|false / true|If true, show special characters for Bu / Zi on Screen
 Screen|show\_capital|false|false / true|if true, use capital letters on screen

@@ -35,19 +35,23 @@ Use this argument to **disable** the screen
 
 | Param | Default | Values | Description |
 | :--- | --- | --- | :--- |
-show\_BuZi|true|false / true|If true, show special characters for Bu / Zi on Screen
+show\_BuZi|true|false / true|If true, show special characters for `Bu` / `Zi` on Screen
 show\_capital|false|false / true|if true, use capital letters on screen
 show\_ctrl|true|false / true|if true, show control sequences on screen
 show\_info|false|false / true|if true, show additional info on screen
-show\_line|true|false / true|if true, show vertical border line „\|“ on screen
+show\_line|true|false / true|if true, mark the maximum line length by a „\|“ in column 69 on screen
 
 ## Description
 The screen module lets you communicate with the connected teletype over ASCII-terminal and keyboard of the computer running piTelex.
 It can be accessed directly over the computer's display and keyboard connectors or via ssh (Windows: PuTTY). In most application cases, this module should be enabled.
 
-This way the output of the teletype can be monitored and keystrokes can be sent to the printer. These keystrokes may consist of simple text, but may also contain commands to control the teletype:
+This way the output of the teletype can be monitored and keystrokes can be sent to the printer as well as to piTelex. These keystrokes may consist of simple text, but may also contain commands to control the teletype or thr behaviour of piTelex. 
 
-#### Quick keys for console operation:
+If `show_ctrl` is set to True, screen will output system status messages which are described [here](SW_DevMCP)
+
+Setting `show_info` to True will output a lot of additional internal information from line state changes to print buffer fill grade. This is mostly useful for debugging purposes by the experts.... 
+
+### Quick keys for console operation:
 
 | Key | `<ESC>`-Sequence | function | description|
 |-----|----------------|----------|------------|
@@ -63,7 +67,7 @@ This way the output of the teletype can be monitored and keystrokes can be sent 
 | $ | | | Expands to "The quick brown fox jumps over the lazy dog." |
 | `<backspace>` | |  | Expand to "e e e" |
 
-#### More short commands
+### More short commands
 The following `<cmd>`s can be used, embedded between `<ESC>`and `<Enter>`:
 
 | cmd | Description|
@@ -77,53 +81,25 @@ The following `<cmd>`s can be used, embedded between `<ESC>`and `<Enter>`:
 | logo | print piTelex logo as Baudot Art (takes 8 lines) 
 | test | print 6 lines of ".-=x=-.-=x=-. ...."
 | date | print DateTime String|
-| font | enter font mode. In font mode, all entered characters  are recoded so that they can be <br>punched to tape in a human-readable baudot-art representation
-| read <file> | read, if necessary convert, and print the contents of `<file>`, see below
-| cli | enter cmdline interface, see below
+| font | enter font mode. In font mode, all entered characters  are recoded so that they can be <br>punched to tape in a human-readable baudot-art representation, see [Font Mode](SW_FontMode)
+| cli | enter cmdline interface, see [CmdLine Interface](SW_CmdLine)
+| read <file> | read, if necessary convert, and print the contents of `<file>`, see [below](https://github.com/fablab-wue/piTelex/wiki/SW_DevScreen/_edit#reading-files-read)
 
 
-#### Command line interface
-Typing `<esc>`cli`<Enter>` gives access to a tiny command line interface. It provides the following commands:
+### Reading files (`read`)
+`read <basename>` allows for reading and inserting the contents of a file `<basename>.<ext>`, which must be located in or below a subdirectory `./read` of piTelex and may have one of the following extensions. depending on the extension, piTelex performs different actions:
 
-| cmd | Description|
-|-----|------------|
-| whoami | prints "pitelex-cli"
-| wru | prints software answerback, if configured |
-| debug | prints configured debug level (deprecated)|
-| ping | :-) |
-| ip | prints IPV4-address and hostname |
-| port | prints configured i-telex port |
-| dev | prints the names of the enabled devices and the associated software modules |
-| exit | prints "bye" and leaves the cmdline interface |
-|||
-|      | **Linux only commands** |
-| ipx | prints IP information
-| cpu | prints cpu load
-| mem | prints memory usage
-| disk | prints disk usage
-| uptime | prints uptime since last reboot
-| w | lists logged in users
-
-#### Reading files
-`read <file>` allows for reading and inserting the contents of a file.
-
-The following file types are recognized:
-| Extension | Description|
+| Extension | Action|
 |-|-|
-.txt | ASCII Text in UTF-8 encoding
-.pix |
-.pox |
-.bin | 
-.ls  |
-...To be continued...
+[txt](https://fileinfo.com/extension/txt) | ASCII Text in UTF-8 encoding, insert into stream
+[pix](https://fileinfo.com/extension/pix),[pox](https://fileinfo.com/extension/pox) | Convert file to binary format and write the contents to `<basename>.bin`
+[bin](https://fileinfo.com/extension/bin),[ls](https://fileinfo.com/extension/ls) | Convert binary file to text on the fly and insert into stream
 
-> Note: Starting piTelex in foreground (from the shell) will lead you immediately to this interface, if enabled. 
+`<basename>` will be converted to lower case **before** looking for the file, so "PiTelex" and "pITElex" will both refer to a file with basename "pitelex". 
+
+
+> Note: Starting piTelex in foreground (from the shell) will lead you immediately to the screen interface, if enabled. 
 > 
 > If piTelex is running in background, you can connect to it's screen output by means of `screen` or `byobu`. See [Software installation](SW_Install) for details
 
 > Note: Most of these commands are not directly provided by device `Screen`, but because they will in most cases be used from the screen interface, they are described here for convenience.
-
-
-## Implementation
-
-TODO

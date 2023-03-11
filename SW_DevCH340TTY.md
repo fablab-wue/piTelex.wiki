@@ -51,7 +51,7 @@ USB-Serial-Adapter (CH340-chip) with V.10 teletype (FS200, FS220):
 
 | Param | Default | type/range|Description |
 | :--- | --- | --- | :--- |
-mode    | "TW39" | "TW39", "TWM", "V10", "EDS" |"TW39": Number Switch Dial<br>"TWM" : keypad Dial, "V10" : FS200/Fs220 mode<br>"EDS" :|
+mode    | "TW39" | "TW39", "TWM", "V10", "EDS" |"TW39": current loop / Number Switch Dial<br>"TWM" : keypad Dial, "V10" : FS200/FS220 mode<br>"EDS" : |
 portname|"/dev/ttyUSB0"|string|serial port used (COMx: in Windows)
 baudrate|50|50, 75, 100|Baud rate
 bytesize|5|5 … 8|# of Databits
@@ -81,6 +81,3 @@ Most PCBs with the CH340 chip do not route the CTS pin to a connector. Use a thi
 
 > Note: There are several USB/Serial adapters that use different chips. Be aware that ONLY adapters with CH340 chip are compatible with this project. Only the CH340 chip supports a baud rate of 50 Bd!
 
-## Implementation
-
-TODO
