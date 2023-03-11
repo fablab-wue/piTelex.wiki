@@ -2,8 +2,7 @@
 
 
 <img src="img/PCB_V10_V2_overview.jpeg" width="640px">
-<img src="img/PCB_V10_V2_detail
-.jpeg" width="640px">
+<img src="img/PCB_V10_V2_detail.jpeg" width="640px">
 
 For this design a PCB was made.
 
