@@ -9,6 +9,7 @@ Module|Parameter|Default|Type or range|Comment
 ||||
 (Global)|debug|3|1 .... 5|Debug level (will be deprecated soon)
 (Global)|errorlog_path|error_log|string|Directory path for Error log
+(Global)|errorlog_level|"INFO"|"NOTSET", "DEBUG",<br>"INFO", "WARN",<br>"ERROR", "CRITICAL"| verbosity of error log (see python manual)
 ||||
 Log|filename|"log.txt"|string|path to transcript file
 ||||
@@ -22,12 +23,7 @@ ED1000SC|recv\_debug|false|false / true|If true, output recv\_debug.log file ins
 ### Error logging
 All logged information is saved in a monthly rotating file inside the path given. If the latter is relative, it's interpreted relative to where this Python file is stored. The parameter `errorlog_path` specifies the directory where piTelex will put its logging output.
 
-The logging level can be set in `telex.py`. Look for the following lines and change to your needs:
-
-```python
-# Default log level for all modules
-ERRLOG_LEVEL = logging.INFO
-```
+The logging level can be set in `telex.json`.
 Available loglevels are NOTSET, DEBUG, INFO, WARN, ERROR, CRITICAL. Only log messages that reach or exceed the configured level will produce an entry in the logfile. Standard log level is INFO.
 
 > Note: Use DEBUG level with care: Depending on the selected modules the error log can grow rapidly! Keep an eye on your logfile :-)  
