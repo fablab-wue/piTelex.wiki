@@ -23,10 +23,9 @@ verified for Raspberry Pi OS _**bullseye**_
   * **Use `sudo raspi-config`** to set the following remaining options:
      * Menu "**Interface options**":
          * Disable `SPI`
-         * Enable `I2C` and / or `1-Wire` (optional, only if needed)
-     * Menu **System**:
-         * Enable `Wait for network at boot` (recommended)
-     * Menu **Localisation Options**:
+     * Menu "**System**":
+         * Enable `Wait for network at boot`
+     * Menu "**Localisation Options**":
          * Generate locales as needed
 
 * **Alternative Method:** [step by step](SW_InstallPiStepbyStep) (not really recommended, but nevertheless cool ...)
@@ -60,6 +59,7 @@ verified for Raspberry Pi OS _**bullseye**_
 * Check if daemon is running:
 
       $ sudo systemctl status pigpiod
+    should say "running"...
 
 * Enable pigpio daemon to start at boot:
 
@@ -77,29 +77,34 @@ verified for Raspberry Pi OS _**bullseye**_
 
       $ sudo apt -y install git
       
-* Download piTelex repository from GITHUB (as normal user, i.e. _without_ **sudo**)
+### Download and install `piTelex`
+* Clone the github repository as normal user, i.e. _without_ **sudo**
       
       $ git clone https://github.com/fablab-wue/piTelex.git
+
+  This will put the complete software tree in a directory `piTelex` in your home directory.
 
   > If you plan not to use the master branch, select your favourite branch with
   >
   > `git clone -b <name_of_the_branch> https://github.com/fablab-wue/piTelex.git`
 
-### Test if telex program is working
-
-* Make the python file executable and start telex as normal user (i.e. _without_ **sudo**):
+* Make the python file executable 
 
          $ cd ~/piTelex
          $ chmod +x telex.py
+
+* Now check and adapt the settings in `telex.json` (according to the section "Configuration").
+  Then try to start telex as _normal_ user (i.e. _without_ **sudo**):
+
          $ ./telex.py 
 
     Ideally, your terminal will present you a freshly blanked screen and after some seconds a line **-=TELEX=-** and a prompt.
     If this happens: congratulations! Sit back and go for a cup of coffee... 
-    But chances are that either nothing happens, or that you encounter a bunch of error messages. 
+    But maybe either nothing happens, or you encounter a bunch of error messages. 
 
     **Don't give up :-)**
 
-    piTelex isn't configured yet to meet your hardware environment. You may try to select the correct mode by specifying [command line     arguments](SW_ConfigCmdLine), but really fine grained control can only be achieved by editing the [configuration file](SW_ConfigJSON) to     reflect your needs. Now it's time to read the pages about the [Configuration](SW_Config) of your system. If the trouble persists, consult the [Debugging section](SW_DebugLog) for further tips. 
+    Chances are that piTelex' configuration still doesn't meet your hardware environment. You may try to select the correct mode by specifying [command line arguments](SW_ConfigCmdLine), but really fine grained control can only be achieved by editing the [configuration file](SW_ConfigJSON) to reflect your needs. Now it's time to read the pages about the [Configuration](SW_Config) of your system in detail. If the trouble persists, consult the [Debugging section](SW_DebugLog) for further tips. 
 
     In the meantime you may
 
