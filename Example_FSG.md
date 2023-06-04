@@ -1,11 +1,33 @@
-# Example with Raspberry Pi in a control device (FSG)
+# Raspberry Pi in a control device / replacing a control device (FSG)
 
-TODO...
+If you are missing a CCU (FSG) or your CCU is defective, it is also possible to mimic/replace the CCU behaviour via piTelex in a special mode, so that you can connect a current loop teleprinter directly to piTelex and use it with full CCU functionality.
 
 ## Hardware
 
-This example uses the same hardware as the example "[TW39 Raspberry Pi](Example_RPi)" with one exception:
-The relay for switching the loop polarity was replaced by a solid state relay (SSR) switching the power for the teletype (230 volts).
+* The relay for switching the loop polarity is replaced by a power relay switching the mains power for the teletype (230 volts).
+
+* Furthermore, three additional pushbuttons, connected to the RPi's GPIO, take over the functionality of `AT`, `ST` and `LT` buttons of the CCU. 
+
+* The state of the CCU can be indicated via the LEDs `LED_A` (line active), `LED_WB` (ready to dial, "**W**ähl**B**ereit"), `LED_LT` (local mode). 
+
+* ALternatively you may concentrate all that to a minimalistic single pushbutton `1T` which will cycle through the states, and one dual color LED `LED_status_R`(red terminal) and `LED_status_G`(green terminal). 
+
+* If you want to dial via number switch, connect it to a pin `pin_number_switch` of the RPi.
+
+For the current loop power supply, a voltage of about 24V= will be sufficient, because we only have to feed the TTY's receiver coil, no CCU in line.
+
+## Software
+
+See [TW39 Raspberry Pi](Example_RPi)
+
+telex.json has to reflect the missing CCU, and must configure piTelex for this special mode.
+This is done by modifying the `RPiTTY` device enries a bit and, most important, activating the `RPiCtrl` device which allows to specify the pushbuttons and LEDs mentioned above. For Details see [SW_DevRPiCtrl](SW_DevRPiCtrl)
+
+
+
+### Example 1
+
+This example uses the same hardware as the example "[TW39 Raspberry Pi](Example_RPi)" except using a SSR for power switching.
 
 <img src="img/FSG1.jpg" width="645px">
 
@@ -47,8 +69,51 @@ Two industrial power supplies are added to source 5 volt for the RPi and 24 volt
 
 <img src="img/piTelexPCB.png" width="500px">
 
----
+### Example 2
 
-## Software
+This is a fully DYI solution with a custom circuit layout.
+<img src="img/74686345/a1faad78-b6bd-4a71-bab5-05857e17751b" width=320>
+![DSCF1654](https://github.com/fablab-wue/piTelex/assets/74686345/a1faad78-b6bd-4a71-bab5-05857e17751b)
+![DSCF1655](https://github.com/fablab-wue/piTelex/assets/74686345/66593ecb-235e-4a9b-839e-f3e833bda20a)
 
-See [TW39 Raspberry Pi](Example_RPi)
+#### Schematics
+![pitelex](https://github.com/fablab-wue/piTelex/assets/74686345/560c03b7-abcc-4dcd-a2e5-eb860b24f034)
+
+#### Sections `RPiTTY`and `RPiCtrl`of `telex.json`:
+(used pins are not always standard...)
+
+```JSON
+    "RPiTTY": {
+      "type": "RPiTTY",
+      "enable": true,
+      "pin_txd": 27,
+      "pin_rxd": 17,
+      "inv_rxd": false,
+      "pin_relay": 6,
+      "inv_relay": false,
+      "pin_number_switch": -1, # we use the definition in RPiCtrl, therefore deactivate it here
+      "pin_dir": 0,
+      "baudrate": 50,
+      "coding": 0,
+      "loopback": true,
+      "double_WR": true,
+      "use_observe_line": false 
+    },
+    "RPiCtrl": {
+      "type": "RPiCtrl",
+      "enable": true,
+      "pin_number_switch": 5,
+      "inv_number_switch": false,
+      "pin_button_1T": 0, # we use explicit AT,ST,LT buttons
+      "pin_button_AT": 25,
+      "pin_button_ST": 7,
+      "pin_button_LT": 8,
+      "pin_LED_A": 23,
+      "pin_LED_WB": 24,
+      "pin_LED_WB_A": 0,
+      "pin_LED_LT": 16,
+      "pin_LED_status_R": 0, # unused
+      "pin_LED_status_G": 0, # unused
+    },
+```
+
