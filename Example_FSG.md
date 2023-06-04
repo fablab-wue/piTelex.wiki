@@ -72,9 +72,8 @@ Two industrial power supplies are added to source 5 volt for the RPi and 24 volt
 ### Example 2
 
 This is a fully DYI solution with a custom circuit layout.
-<img src="assets/74686345/a1faad78-b6bd-4a71-bab5-05857e17751b" width=320>
-![DSCF1654](https://github.com/fablab-wue/piTelex/assets/74686345/a1faad78-b6bd-4a71-bab5-05857e17751b)
-![DSCF1655](https://github.com/fablab-wue/piTelex/assets/74686345/66593ecb-235e-4a9b-839e-f3e833bda20a)
+
+![DSCF1654](https://github.com/fablab-wue/piTelex/assets/74686345/a1faad78-b6bd-4a71-bab5-05857e17751b)![DSCF1655](https://github.com/fablab-wue/piTelex/assets/74686345/66593ecb-235e-4a9b-839e-f3e833bda20a)
 
 #### Schematics
 ![pitelex](https://github.com/fablab-wue/piTelex/assets/74686345/560c03b7-abcc-4dcd-a2e5-eb860b24f034)
