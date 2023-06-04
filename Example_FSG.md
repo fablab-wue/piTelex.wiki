@@ -1,6 +1,6 @@
 # Raspberry Pi in a control device / replacing a control device (FSG)
 
-If you are missing a CCU (FSG) or your CCU is defective, it is also possible to mimic/replace the CCU behaviour via piTelex in a special mode, so that you can connect a current loop teleprinter directly to piTelex and use it with full CCU functionality.
+If you do not have a CCU (FSG) or your CCU is defective, it is also possible to mimic/replace the CCU behaviour via piTelex in a special mode, so that you can connect a current loop teleprinter directly to piTelex and use it with full CCU functionality.
 
 ## Hardware
 
@@ -38,7 +38,7 @@ This example uses the same hardware as the example "[TW39 Raspberry Pi](Example_
 <img src="img/FSG3.jpg" width="320px">
 <img src="img/FSG4.jpg" width="320px">
 
-The FL/A connector as solderes on the Raspberry Pi Zero W to connect an external antenne - a metal case is not WLAN-friendly.
+The FL/A connector is soldered on the Raspberry Pi Zero W to connect an external antenna - a metal case is not WLAN-friendly.
 
 ##### Power
 
