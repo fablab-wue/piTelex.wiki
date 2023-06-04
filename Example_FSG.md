@@ -72,7 +72,7 @@ Two industrial power supplies are added to source 5 volt for the RPi and 24 volt
 ### Example 2
 
 This is a fully DYI solution with a custom circuit layout.
-<img src="img/74686345/a1faad78-b6bd-4a71-bab5-05857e17751b" width=320>
+<img src="assets/74686345/a1faad78-b6bd-4a71-bab5-05857e17751b" width=320>
 ![DSCF1654](https://github.com/fablab-wue/piTelex/assets/74686345/a1faad78-b6bd-4a71-bab5-05857e17751b)
 ![DSCF1655](https://github.com/fablab-wue/piTelex/assets/74686345/66593ecb-235e-4a9b-839e-f3e833bda20a)
 
@@ -92,11 +92,9 @@ This is a fully DYI solution with a custom circuit layout.
       "pin_relay": 6,
       "inv_relay": false,
       "pin_number_switch": -1, # we use the definition in RPiCtrl, therefore deactivate it here
-      "pin_dir": 0,
       "baudrate": 50,
       "coding": 0,
       "loopback": true,
-      "double_WR": true,
       "use_observe_line": false 
     },
     "RPiCtrl": {
@@ -110,7 +108,6 @@ This is a fully DYI solution with a custom circuit layout.
       "pin_button_LT": 8,
       "pin_LED_A": 23,
       "pin_LED_WB": 24,
-      "pin_LED_WB_A": 0,
       "pin_LED_LT": 16,
       "pin_LED_status_R": 0, # unused
       "pin_LED_status_G": 0, # unused
