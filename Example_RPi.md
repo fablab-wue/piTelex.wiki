@@ -1,7 +1,5 @@
 # Example with Raspberry Pi for teletypes with FSG
 
-TODO...
-
 ## Hardware for TW39 High Voltage
 
 <img src="img/RPiTW39.JPG" width="400px">
@@ -82,11 +80,9 @@ For Installation see [SW_Install](SW_Install)
 
 This electronic is handled by the software module [RPiTTY](SW_DevRPiTTY).
 
-Start the program with arguments `-G` on RPi:
+Start the program: Change to the piTelex directory and enter
     
-    telex.py -G
+    ./telex.py 
 
-> *Note: Add the argument `-I 2342` to start the i-Telex [client](SW_DevITelexClient) and [server](SW_DevITelexSrv) at port 2342.*
-
-
-TODO
+> *Note: Add the argument `-I 2342` to start the i-Telex [client](SW_DevITelexClient) and [server](SW_DevITelexSrv) at port 2342.
+Or better configure i-Telex functionality directly in the configuration file (default `telex.json`). See [Configuration File](SW_ConfigJSON)
