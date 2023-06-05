@@ -6,9 +6,9 @@ If you do not have a CCU (FSG) or your CCU is defective, it is also possible to 
 
 * The relay for switching the loop polarity is replaced by a power relay switching the mains power for the teletype (230 volts).
 
-* Furthermore, three additional pushbuttons, connected to the RPi's GPIO, take over the functionality of `AT`, `ST` and `LT` buttons of the CCU. 
+* Furthermore, three additional pushbuttons, connected from the RPi's GPIO to GND, take over the functionality of `AT`, `ST` and `LT` buttons of the CCU. 
 
-* The state of the CCU can be indicated via the LEDs `LED_A` (line active), `LED_WB` (ready to dial, "**W**ähl**B**ereit"), `LED_LT` (local mode). 
+* The state of the CCU can be indicated via the LEDs `LED_A` (line active), `LED_WB` (ready to dial, "**W**ähl**B**ereit"), `LED_LT` (local mode), which are connected from RPi GPIO pins to GND with a series resistor of 1kOhm. 
 
 * ALternatively you may concentrate all that to a minimalistic single pushbutton `1T` which will cycle through the states, and one dual color LED `LED_status_R`(red terminal) and `LED_status_G`(green terminal). 
 
@@ -26,8 +26,8 @@ This is done by modifying the `RPiTTY` device enries a bit and, most important, 
 
 
 ### Example 1
-
-This example uses the same hardware as the example "[TW39 Raspberry Pi](Example_RPi)" except using a SSR for power switching.
+Here piTelex is installed in the gutted housing of a defective original CCU unit. Number switch and buttons are still used to control piTelex.
+This example uses the same piTelex hardware as the example "[TW39 Raspberry Pi](Example_RPi)" except using a SSR for power switching.
 
 <img src="img/FSG1.jpg" width="645px">
 
@@ -71,7 +71,20 @@ Two industrial power supplies are added to source 5 volt for the RPi and 24 volt
 
 ### Example 2
 
-This is a fully DYI solution with a custom circuit layout.
+This is a fully DYI solution with a custom circuit layout. The ULN driver IC has been replaced by a few cheap BC337 and some resistors. TIP50 isn't really needed, transistor types with lower U_CEmax values will do (we just have 25V as loop voltage...).
+
+Power supply uses two industrial hybrid modules, one provides 5V for the logic and the other one delivers 24V loop voltage. This solution has significantly less power loss and stays therefore cooler than a linear 7805 to reduce 24V to 5V but is in fact a bit more expensive. There are many ways to Rome...
+
+The number switch is taken from an old phone. NSI and NSR are used to form the dial impulses, NSA is unused.
+
+The pushbuttons contain built in LEDs which are assigned as follows:
+
+
+|button|LED|
+|------|---|
+|`AT`| `LED_WB`|
+|`ST`| `LED_A`|
+|`LT`| `LED_LT`|
 
 ![DSCF1654](https://github.com/fablab-wue/piTelex/assets/74686345/a1faad78-b6bd-4a71-bab5-05857e17751b)![DSCF1655](https://github.com/fablab-wue/piTelex/assets/74686345/66593ecb-235e-4a9b-839e-f3e833bda20a)
 
