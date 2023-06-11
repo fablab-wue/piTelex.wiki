@@ -12,7 +12,7 @@ piTelex tries to minimize the hardware efforts. The following sections describe 
 
 The section about built examples shows the flexibility of piTelex concerning hardware interfaces and also gives some hints for a succesful interaction of the hard- and software components.
 
-For those who prefer to have ready-made PCB's there is a supplemental project [piTelex.supplement](https://github.com/fablab-wue/piTelex.supplement) where they can find many ressources for the hardware part of the project.
+**For those who prefer to have ready-made PCB's there is a supplemental project [piTelex.supplement](https://github.com/fablab-wue/piTelex.supplement) where they can find many ressources for the hardware part of the project.**
 
 > N.B. If you have developed alternative or additional hardware circuits, PCB's or anything else that you want to share in teh context of piTelex: Feel free to contact the developers!
 
