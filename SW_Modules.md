@@ -11,7 +11,7 @@ The following device modules are available. The links in the table lead to a mor
 | [ED1000](SW_DevED1000) | Connect ED1000 TTY devices | all |
 | [i-Telex](SW_DevITelex) | Connect to i-Telex Net as a Client (outgoing connections)<br> and Server (incoming connections) | all | 
 | [Terminal](SW_DevTerminal) | Connect POS terminal devices | all (USB, RS232) | 
-| [KeyPad](SW_DevKeyPad)| Connect numeric keypad via USB|  |
+| [KeyPad](SW_DevKeyPad)| Connect numeric keypad via USB| Linux only |
 | [News](SW_DevNews) | use the TTY as a printer for selectable RSS feeds |all|
 | [IRC](SW_DevIRC) | IRC Client | all | 
 | [Twitter](SW_DevTwitter) | Twitter client |all|
