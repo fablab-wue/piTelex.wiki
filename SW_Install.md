@@ -56,12 +56,12 @@ verified for Raspberry Pi OS _**bullseye**_
 
       $ sudo systemctl start pigpiod
 
-* Check if daemon is running:
+* Check if daemon is running: _(Raspberry Pi only)_
 
       $ sudo systemctl status pigpiod
     should say "running"...
 
-* Enable pigpio daemon to start at boot:
+* Enable pigpio daemon to start at boot: _(Raspberry Pi only)_
 
       $ sudo systemctl enable pigpiod
 
