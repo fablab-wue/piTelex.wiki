@@ -27,7 +27,7 @@
 
 |Parameter| Default | Type/Range | Description|
 |---------|---------|------------|------------|
-|mode|"TW39"|string |"TW39" for TTY‘s with current loop and number switch,<br> "TW39H" if using H-bridge hardware,<br> "TWM" for keyboard dialling,<br> "V10" for machines with V.10 interface (mainly TeKaDe FS200 / FS220),<br>"AGT" for use with austrian AGT and SEU-M|
+|mode|"TW39"|string |"TW39" for TTY‘s with current loop and number switch,<br> "TW39H" if using H-bridge hardware,<br> "TWM" for keyboard dialling,<br> "V10" for machines with V.10 interface (mainly TeKaDe FS200 / FS220),<br>"AGT" for use with austrian AGT and SEU-M (will be replaced by "AGT-TWM" and "AGT-TW39" in a future release)|
 |baudrate|50|38 ... 50 … 200|Baud rate
 |bytesize|5|5 … 8|# of databits
 |stopbits|1.5|1 / 1.5 / 2|# of stopbits
