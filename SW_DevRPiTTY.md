@@ -99,6 +99,25 @@ Last but not least, in V.10 mode the module is able to control a directly connec
           "loopback": true
         },
     
+       # TeKaDe FS200 or FS220 over V.10 interface (new pinout)
+        "RPiTTY_FS200_V10_new": {
+          "type": "RPiTTY",
+          "enable": true,
+          "mode": "V10",
+          "pin_txd": 27,               # Pin13
+          "pin_rxd": 17,               # Pin11
+          "pin_relay": 0,
+          "inv_relay": true,
+          "pin_power": 9,              # Pin21
+          "inv_power": false,
+          "use_observe_line": true,
+          "pin_observe_line": 22,      # Pin15
+          "inv_observe_line": true,
+          "nZZ_observe_line": false,   # observe LIN-button in deep sleep mode. Should be 'true' if SSR is used
+          "baudrate": 200,             # 50, 75, 100, 200
+          "coding": 0,                 # 0=ITA2
+          "loopback": false
+        },
 
 ```
 More configuration examples are provided in the telex.json example files (look in your piTelex installation directory).
