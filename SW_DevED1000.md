@@ -41,6 +41,29 @@ TODO...
 |send\_f1|700|number|TX frequency 1 in Hz (Z level)
 |zcarrier|false|false / true|If true, piTelex will send continous A level in idle state. Most teleprinters don‘t need this.
 
+### Example config file section
+
+```JSON
+       # Module type "ED1000"
+        # requirements: numpy scipy
+    
+        # ED1000 teletype over USB-sound-card
+        "ED1000": {
+          "type": "ED1000",
+          "enable": false,
+          "devindex": null,            # null=auto, 1=1st audio device, 2=2nd... (use alsamixer to check devices)
+          "zcarrier": false,           # true=send frequency in idle mode
+          "baudrate": 50,
+          "send_f0": 500,
+          "send_f1": 700,
+          "recv_f0": 2250,
+          "recv_f1": 3150,
+          "recv_squelch": 100,
+          "recv_debug": false,
+          "unres_threshold": 100
+        },
+
+```
 ## Description
 This module is needed to connect to more modern teletypes which use the [ED1000 protocol](P_ED1000). It makes use of a sound card (either built in PC soundcard or some cheap usb cards available for about 10$ to set up the freqency driven connection to the ED100 printer.
 
