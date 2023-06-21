@@ -49,3 +49,5 @@ ay   cursor off   vert. scroll
           }
         },
 ```
+
+More configuration examples are provided in the telex.json example files in your piTelex' installation directory.
