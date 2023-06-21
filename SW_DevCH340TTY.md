@@ -69,6 +69,36 @@ Using an adapter board (or adapter cable - for V.10) based on the chip CH340 the
 
 With the Python library "PySerial" all necessary settings can be done to handle 50 baud, 5 data-bits and 1.5 stop-bits. Also, the handshake pins RTS and DTR can be set by this library.
 
+## Example config file section:
+
+```JSON
+        # Module type "CH340TTY"
+        # requirements: pyserial (Linux: sudo apt install python3-serial)
+        # TW39 or V10 teletype over USB-serial-adapter with CH340 chip or UART which supports 50 Baud
+    
+        "CH340TTY": {
+          "type": "CH340TTY",
+          "enable": false,
+          "portname": "COM5",          # Windows:"COMx" Linux:"/dev/ttyUSBx"
+          "baudrate": 50,              # 50, 75, 100, 110, 200
+          "mode": "EDS",               # modes: "TW39", "TWM", "V10", "EDS"
+          "coding": 0,                 # 0=ITA2
+          "loopback": false
+        },
+    
+        # TeKaDe FS200 or FS220 over V.10 interface (new pinout) with UART for Banana Pi, Orange Pi, ... (Allwinner H2, H3, H5, not H53x)
+        # Pins on 40p/26p connector for onboard UART 2: RXT:11, TXD:13, CTS:15, RTS:22
+        "CH340TTY": {
+          "type": "CH340TTY",
+          "enable": false,
+          "portname": "/dev/ttyS2",    # onboard UART 2
+          "baudrate": 200,             # 50, 75, 100, 200
+          "mode": "V10",
+          "coding": 0,                 # 0=ITA2
+          "loopback": false
+        }, 
+```
+
 ### RTS/CTS Hack for TW39
 
 To decode the TW39 protocol correctly, it is necessary to detect a permanent low and high level on the RXD pin. Neither the CH340 chip nor the drivers drivers can handle that. The hack is to use a separate input pin (CTS) to detect the state of the line.
