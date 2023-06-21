@@ -35,7 +35,7 @@ TODO...
 |unres\_threshold|100|positive integer|Duration in ms that piTelex waits for the teleprinter, after it started sending Z level, until the teleprinter returns the Z level to signal readiness state. Raise if the teleprinter needs more time to start up for special setups, e.g. when switching mains using ESC-TP0/TP1 commands.
 |recv\_f0|2250|number|RX frequency 0 in Hz (A level)
 |recv\_f1|3150|number|RX frequency 1 in Hz (Z level)
-|devindex|null|null or positive integer (0 included)|pyaudio‘s device index for the intended audio device; use ED1000/audiotest.py to list currently available devices.
+|devindex|null|null or positive integer (0 included)|pyaudio‘s device index for the intended audio device;  use ED1000/audiotest.py to list currently available devices (0=auto, 1=1st device, 2=2nd ...).
 |baudrate|50|50, 75, 100|Baud rate
 |send\_f0|500|number|TX frequency 0 in Hz (A level)
 |send\_f1|700|number|TX frequency 1 in Hz (Z level)
