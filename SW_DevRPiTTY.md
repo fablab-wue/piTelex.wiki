@@ -1,6 +1,17 @@
 # Device Module "RPiTTY"
 
-## Module Information
+## Description
+
+This module is used to control TW39/V10 machines connected via the corresponding [TW39](HW_ILoop) or [V.10](HW_V10) hardware  to the GPIO-interface of a Raspberry Pi running Raspbian OS. It is not suitable for standard computers running Windows, MAC OS or Linux.
+
+The RPi's built in UART cannot cope with 50 baud transmission speed. But, the correct timing can be formed jitter-free with the library “PiGPIO”. Receiving can be handled by asynchronous callbacks implemented in this library. This enables a Linux based computer like the RPi to handle precise and reliable timings.
+
+In TW39 mode, the module can operate together with a CCU (Fernschaltgerät, FSG); in this case, `pin_relay` drives a relay which alters polarity depending on the connection state (see [HW_ILoop](HW_ILoop)). 
+
+The module can also be used to connect a teletype with 40mA current loop directly (CAUTION: DO NOT APPLY FULL LINE VOLTAGE TO THE TELETYPE! 24 Volts will be sufficient to feed the coil via regulated current loop, see [HW_ILoop](HW_ILoop). A polarity relay is not applicable in this case; but when operating the machine e.g. as i-Telex-client, `pin_relay` may be used to drive a relay to switch on mains supply for the teletype on incoming connections and outgoing connections dialled via number switch. This operation mode requires some additional features from [RPiCtrl-module](SW_Dev_RPiCtrl), especially `pin_number_switch`, `pin_button_at`, `pin_button_st` and `pin_button_lt` (see there).
+
+Last but not least, in V.10 mode the module is able to control a directly connected teletype with V.10 interface (mostly TeKaDe FS200/FS220), no FAG200 is needed. For the corresponding interface hardware see [HW_V10](HW_V10).
+
 
 ### System
 
@@ -52,16 +63,42 @@
 |WB\_pulse\_length|40|number|set length of WB pulse in milliseconds
 |double\_WR|false|false / true|if true, add an extra \<CR\> to give the old machines more time to move to the start of the line
 
+### Config file examples
 
-## Description
+```JSON
+       # standard, minimal example for a teletype with FSG
+        "RPiTTY_typical": {
+          "type": "RPiTTY",
+          "enable": false,
+          "mode": "TW39",
+          "pin_txd": 17,
+          "pin_rxd": 27,
+          "pin_relay": 22,
+          "pin_number_switch": 6,      # classic layput: 6   new layout: 10
+          "baudrate": 50,
+          "loopback": true
+        },
+    
+        # standard example for a teletype without FSG. Dialing by keyboard
+        # Note: Use user buttons in module 'RPiCtrl' for AT-button and ST-button
+ (or 1T-button)
+        "RPiTTY_noFSG": {
+          "type": "RPiTTY",
+          "enable": false,
+          "mode": "TWM",
+          "pin_txd": 17,
+          "pin_rxd": 27,
+          "pin_relay": 22,
+          "inv_relay": false,
+          "pin_online": 0,
+          "pin_dir": 0,
+          "pin_number_switch": 0,
+          "baudrate": 50,
+          "coding": 0,                 # 0=ITA2
+          "use_observe_line": false,
+          "loopback": true
+        },
+    
 
-This module is used to control TW39/V10 machines connected via the corresponding [TW39](HW_ILoop) or [V.10](HW_V10) hardware  to the GPIO-interface of a Raspberry Pi running Raspbian OS. It is not suitable for standard computers running Windows, MAC OS or Linux.
-
-The RPi's built in UART cannot cope with 50 baud transmission speed. But, the correct timing can be formed jitter-free with the library “PiGPIO”. Receiving can be handled by asynchronous callbacks implemented in this library. This enables a Linux based computer like the RPi to handle precise and reliable timings.
-
-In TW39 mode, the module can operate together with a CCU (Fernschaltgerät, FSG); in this case, `pin_relay` drives a relay which alters polarity depending on the connection state (see [HW_ILoop](HW_ILoop)). 
-
-The module can also be used to connect a teletype with 40mA current loop directly (CAUTION: DO NOT APPLY FULL LINE VOLTAGE TO THE TELETYPE! 24 Volts will be sufficient to feed the coil via regulated current loop, see [HW_ILoop](HW_ILoop). A polarity relay is not applicable in this case; but when operating the machine e.g. as i-Telex-client, `pin_relay` may be used to drive a relay to switch on mains supply for the teletype on incoming connections and outgoing connections dialled via number switch. This operation mode requires some additional features from [RPiCtrl-module](SW_Dev_RPiCtrl), especially `pin_number_switch`, `pin_button_at`, `pin_button_st` and `pin_button_lt` (see there).
-
-Last but not least, in V.10 mode the module is able to control a directly connected teletype with V.10 interface (mostly TeKaDe FS200/FS220), no FAG200 is needed. For the corresponding interface hardware see [HW_V10](HW_V10).
-
+```
+More configuration examples are provided in the telex.json example files (look in your piTelex installation directory).
