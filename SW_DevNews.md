@@ -1,6 +1,10 @@
 # Device Module "News"
 
-## Module Information
+
+## Description
+The news device monitors a configurable directory for new entries and prints the content of such files at the teleprinter. 
+It is only useful in conjunction with the tool [rssFileWriter.py](SW_RSS-FileWriter) from the RSS subdirectory which collects and provides printable files for the news module from configurable RSS-feeds.
+Be careful to specify the same `pathname` as for [rssFileWriter.py](SW_RSS-FileWriter). 
 
 ### System
 
@@ -28,12 +32,13 @@
 | :--- | --- | :--- |
 | pathname | 'news'| Directory to be monitored for printable files
 
-## Description
-The news device monitors a configurable directory for new entries and prints the content of such files at the teleprinter. 
-It is only useful in conjunction with the tool [rssFileWriter.py](SW_RSS-FileWriter) from the RSS subdirectory which collects and provides printable files for the news module from configurable RSS-feeds.
-Be careful to specify the same `pathname` as for [rssFileWriter.py](SW_RSS-FileWriter)
-
-
+```JSON
+       "news": {
+            "type": "news",
+            "enable": false,
+            "newspath": "/home/pi/piTelex/RSS-feed/news/"
+          },      
+```
 
 ## Implementation
 
