@@ -45,12 +45,12 @@
 |use\_observe\_line|true|false / true|If true, monitor *pin\_observe\_line* for state changes of >0,5s
 |pin\_observe\_line|[pin\_rxd]|number|GPIO# of pin to observe
 |inv\_observe\_line|[inv\_rxd]|false / true|If true, use inverted signal on pin
+|nZZ_observe_line|false|false / true| (For TeKaDE FS2X0): Observe `LIN` button in deep sleep mode, should be `true` if power relay is used`|
 |coding|0|0,1,2,3|0:ITA2=CCITT2, 1:US, 2:MKT2, 3:ZUSE (see txCode.md) 
 |loopback|true|false / true|if true, sent characters are removed from receive buffer
 |timing\_rxd|false|false / true|?
 |WB\_pulse\_length|40|number|set length of WB pulse in milliseconds
 |double\_WR|false|false / true|if true, add an extra \<CR\> to give the old machines more time to move to the start of the line
-|nZZ_observe_line|false|false / true| if true, ignore line observing when sleeping in "ZZ" state
 
 
 ## Description
