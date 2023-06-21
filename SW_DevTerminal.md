@@ -13,7 +13,7 @@ None
 ### Config file parameters
 TBD... see below        
 
-
+### Example config file entries
 
 ```JSON
 # Terminal FULL EXAMPLE
