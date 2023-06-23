@@ -13,7 +13,7 @@ Combination with power transistor on heatsink
 <img src="img/pyTelexPCBt.png" width="314px">
 <img src="img/pyTelexPCBb.png" width="314px">
 
-2-sided PCB. Design files can be found in project folder /PCB/
+2-sided PCB. Design files can be found in project [https://github.com/fablab-wue/piTelex.supplement](https://github.com/fablab-wue/piTelex.supplement)
 
 ### Schematics
 
