@@ -10,11 +10,13 @@ When your piTelex is finally configured to your needs and everything is working 
 
         $ sudo apt install screen byobu
 
-  * Change to piTelex' subdirectory `systemd`and edit `pitelex.service` to configure piTelex path (WorkingDirectory=,ExecStart=) and user (User=), if needed
+  * Change to piTelex' subdirectory `systemd`and edit `pitelex.service` to configure piTelex path (WorkingDirectory=,ExecStart=) and user (User=), if needed. (For a standard raspbian installation, the defaults should be OK and need no change.) 
 
          $ cd ~/piTelex/systemd
          $ vi pitelex.service
-        
+
+      Chances are that `vi` ist not your favourite text editor. Don't panic: any text editor will do, e.g. `nano` is a good choice.
+
   * Install the service file: 
 
          $ sudo cp pitelex.service /lib/systemd/system/
