@@ -41,12 +41,13 @@ This method installs pitelex as a system service that can be managed with `syste
 
         >Note: The suspicious can furthermore check if piTelex is running as follows:
         >
-        >      $ ps ax | grep telex
+        >      $ ps x | grep telex
         >
         >should give you something like
+        > 
+        >     400 ?        Ss    16:01 SCREEN -T screen -c /usr/share/byobu/profiles/byoburc -d -m -S piTelex /home/pi/piTelex/telex.py
+        >     401 pts/0    Ssl+ 3658:15 /usr/bin/python3 /home/pi/piTelex/telex.py
         >
-        >      24189 pts/1    S      0:00 sudo -u pi ./telex.py
-        >      24190 pts/1    Sl     0:10 /usr/bin/python3 ./telex.py
 
   If everything is fine, piTelex is now running transparently in the background.
 
@@ -71,16 +72,17 @@ This method installs pitelex as a system service that can be managed with `syste
      * Edit `/etc/rc.local` as superuser with e.g. `sudo nano /etc/rc.local`
      * Before `exit 0` at end insert the line `cd /home/pi/piTelex && sudo -u pi ./telex.py  2>&1 &`
      * reboot the system: `sudo shutdown -r now`
-     * Check if piTelex is running: `ps x | grep telex` should give you something like
+     * Check if piTelex is running: `ps ax | grep telex` should give you something like
+
+              24189 pts/1    S      0:00 sudo -u pi ./telex.py
+              24190 pts/1    Sl     0:10 /usr/bin/python3 ./telex.py
        
-            400 ?        Ss    16:01 SCREEN -T screen -c /usr/share/byobu/profiles/byoburc -d -m -S piTelex /home/pi/piTelex/telex.py
-            401 pts/0    Ssl+ 3658:15 /usr/bin/python3 /home/pi/piTelex/telex.py
         
   1. **crontab**:
      * Edit the system crontab file as superuser with `sudo crontab -e`
      * At the bottom add the line `@reboot (cd /home/pi/piTelex && sudo -u pi ./telex.py  2>&1 &)`
        >Note: Depending on your crontab version, the exact syntax may vary
      * Reboot the system: `sudo shutdown -r now`
-     * Check if piTelex is running: `ps x | grep telex` (see above)
+     * Check if piTelex is running: (see above)
  
 ---
