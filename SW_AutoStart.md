@@ -6,59 +6,82 @@ When your piTelex is finally configured to your needs and everything is working 
 
 (recommended; tested on _buster_ and _bullseye_):
 
+This method installs pitelex as a system service that can be managed with `systemctl` like any other system service like e.g. cups or samba. Furthermore it provides the possibility to hook up to a running piTelex session using `byobu` for debugging purposes or just to use piTelex' console `screen`. The installation part is somewhat more complex than with the other methods (see below), but the usability is more convenient with `systemd`. Here we go:
+
   * Make sure byobu and screen are installed: 
 
         $ sudo apt install screen byobu
 
-  * Change to piTelex' subdirectory `systemd`and edit `pitelex.service` to configure piTelex path (WorkingDirectory=,ExecStart=) and user (User=), if needed. (For a standard raspbian installation, the defaults should be OK and need no change.) 
+  * Look for a subdirectory `systemd`in the piTelex tree. Change to this directory and check the contents of the service file `pitelex.service`. Ths is a text file and contains some definitions for the service.
+    If necessary use a text editor of your choice to edit `pitelex.service` to ONLY configure in section `[Service]` the defintions:
 
-         $ cd ~/piTelex/systemd
-         $ vi pitelex.service
+        User=pi
+        Group=pi
+        WorkingDirectory=/home/pi/piTelex/
 
-      Chances are that `vi` ist not your favourite text editor. Don't panic: any text editor will do, e.g. `nano` is a good choice.
+    > Note: For a standard raspbian installation, these defaults should be OK and need no change.
 
   * Install the service file: 
 
          $ sudo cp pitelex.service /lib/systemd/system/
 
-  * Configure pitelex to be started on boot: 
+  * Enable the piTelex service to be started on boot: 
 
          $ sudo systemctl enable pitelex.service
 
-  * Start pitelex service now: 
+  * Start piTelex service now (or reboot the system to start the service at boot time): 
 
          $ sudo systemctl daemon-reload && sudo systemctl start pitelex.service
 
-  * Test: 
+  * Test if the service is running: 
 
-     * `$ systemctl status pitelex.service` should say _active (running)_.
+     * `$ systemctl status pitelex.service` should list piTelex as _active (running)_.
 
      * `$ byobu-screen -list` should show the piTelex session as _detached_.
 
-  If everything is fine up to now, piTelex is now running transparently in the background.
-  Connect to the console at any time using
+        >Note: The suspicious can furthermore check if piTelex is running as follows:
+        >
+        >      $ ps x | grep telex
+        >
+        >should give you something like
+        >
+        >     400 ?        Ss    16:01 SCREEN -T screen -c /usr/share/byobu/profiles/byoburc -d -m -S piTelex /home/pi/piTelex/telex.py
+        >     401 pts/0    Ssl+ 3658:15 /usr/bin/python3 /home/pi/piTelex/telex.py
+        >
 
-         $ byobu-screen
+  If everything is fine, piTelex is now running transparently in the background.
 
-  Detach using `F6`, piTelex will continue to run.
-
-  Start, restart and stop piTelex using systemd service commands:
+  You can now start, restart and stop piTelex using systemd service commands:
 
         $ sudo systemctl [start|stop|restart|status] pitelex.service
 
-  Inside byobu, piTelex can also be terminated using `CTRL-C`, `CTRL-C`. The byobu
-  session will also quit. systemd will restart everything after 10 s.
+
+  To connect to your running piTelex service, call byobu from the commandline:
+
+         $ byobu-screen
+
+  This will connect you to the `screen` of piTelex just as if you had started it from commandline. 
+  
+  You can detach from  the session using `F6`. This returns you to the shell, but piTelex will continue to run.
+  
+  >Note: Inside byobu, piTelex can also be terminated using `CTRL-C`, `CTRL-C` or `<ESC>`exit`<Enter>`. The byobu session will also quit. systemd will restart everything after 10 s.
 
 ### Alternative Methods:
 
   1. **rc.local**:
-     * Edit rc.local with `sudo vi /etc/rc.local`
-     * Before `exit 0` at end add `sudo /home/pi/piTelex/telex.py &`
-
+     * Edit `/etc/rc.local` as superuser with e.g. `sudo nano /etc/rc.local`
+     * Before `exit 0` at end insert the line `sudo /home/pi/piTelex/telex.py &`
+     * reboot the system: `sudo shutdown -r now`
+     * Check if piTelex is running: `ps x | grep telex` should give you something like
+       
+            400 ?        Ss    16:01 SCREEN -T screen -c /usr/share/byobu/profiles/byoburc -d -m -S piTelex /home/pi/piTelex/telex.py
+            401 pts/0    Ssl+ 3658:15 /usr/bin/python3 /home/pi/piTelex/telex.py
+        
   1. **crontab**:
-     * Edit system crontab file with `sudo crontab -e`
-     * Add at end `@reboot /home/pi/piTelex/telex.py -G`
-       > Note: See [here](SW_ConfigCmdLine) for more args
+     * Edit the system crontab file as superuser with `sudo crontab -e`
+     * At the bottom add the line `@reboot /home/pi/piTelex/telex.py`
+     * Reboot the system: `sudo shutdown -r now`
+     * Check if piTelex is running: `ps x | grep telex` (see above)
 
 
 ---
