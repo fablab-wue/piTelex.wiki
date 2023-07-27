@@ -69,6 +69,7 @@ This method installs pitelex as a system service that can be managed with `syste
 ### Alternative Methods:
 
   1. **rc.local**:
+     + Edit `telex.json`: disable module `screen` to avoid I/O problems
      * Edit `/etc/rc.local` as superuser with e.g. `sudo nano /etc/rc.local`
      * Before `exit 0` at end insert the line `cd /home/pi/piTelex && sudo -u pi ./telex.py  2>&1 &`
      * reboot the system: `sudo shutdown -r now`
@@ -79,10 +80,12 @@ This method installs pitelex as a system service that can be managed with `syste
        
         
   1. **crontab**:
+     + Edit `telex.json`: disable module `screen` to avoid I/O problems
      * Edit the system crontab file as superuser with `sudo crontab -e`
      * At the bottom add the line `@reboot (cd /home/pi/piTelex && sudo -u pi ./telex.py  2>&1 &)`
        >Note: Depending on your crontab version, the exact syntax may vary
      * Reboot the system: `sudo shutdown -r now`
      * Check if piTelex is running: (see above)
  
+>Note: Values for paths and usernames are correct for standard installations under raspbian and user pi and must be adapted for non-standard installations.
 ---
