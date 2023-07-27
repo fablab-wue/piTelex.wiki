@@ -41,13 +41,12 @@ This method installs pitelex as a system service that can be managed with `syste
 
         >Note: The suspicious can furthermore check if piTelex is running as follows:
         >
-        >      $ ps x | grep telex
+        >      $ ps ax | grep telex
         >
         >should give you something like
         >
-        >     400 ?        Ss    16:01 SCREEN -T screen -c /usr/share/byobu/profiles/byoburc -d -m -S piTelex /home/pi/piTelex/telex.py
-        >     401 pts/0    Ssl+ 3658:15 /usr/bin/python3 /home/pi/piTelex/telex.py
-        >
+        >      24189 pts/1    S      0:00 sudo -u pi ./telex.py
+        >      24190 pts/1    Sl     0:10 /usr/bin/python3 ./telex.py
 
   If everything is fine, piTelex is now running transparently in the background.
 
