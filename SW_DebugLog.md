@@ -74,7 +74,7 @@ Or try to disable all but hardware modules (Log,i-Telex,Twitter,....) and monito
 
 ### ... you are unable to set piTelex to a functional Baud rate when using Raspberry's GPIO
 
-This is a very rare problem, but has indeed been reported. The daemon PIGPIOD, which does the timing for the baud rate in this configuration, uses a hardware timer that may be used and changed by another (unknown) process, so that piTelex uses a wrong timing base. The solution is to tell piTelex to use a different hardware timer. The option -t can be used to achieve this. From the manual page:
+This is a very rare problem, but has indeed been reported. The daemon PIGPIOD, which does the timing for the baud rate in this setup, uses a hardware timer that may be used and changed by another (unknown) process, so that piTelex uses a wrong timing base. The solution is to tell piTelex to use a different hardware timer. The option -t can be used to achieve this. From the manual page:
 
 ```
        -t value
