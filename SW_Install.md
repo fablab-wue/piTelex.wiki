@@ -4,15 +4,10 @@
 
 verified for Raspberry Pi OS _**bullseye**_ 
 
-### Set up the OS _(Raspberry Pi only)_:
+### Install the OS _(Raspberry Pi only)_:
 
 
-* **Recommended Method:** 
-  * Download the tool **`raspberrypi imager`** from https://raspberrypi.com/software and start it
-  * Select the type of image (32bit/64bit depending on your hardware). 
-
-    For use with piTelex, the **Lite Version** of the Raspberry Pi OS is recommended, since we just need the "bare metal", no desktop, no graphics, no office apps, no movie players :-) 
-
+  * Download the tool **`raspberrypi imager`** from https://raspberrypi.com/software. It is available for Windows, linux and Mac.
     See [here](SW_imager) for details on how to configure your download.
 
   * **Download and flash** the OS image to a MicroSD-Card (min. 8GB) using the download tool
@@ -29,9 +24,9 @@ verified for Raspberry Pi OS _**bullseye**_
      * Menu "**Localisation Options**":
          * Generate locales as needed
 
-* > **Alternative Method:** [step by step](SW_InstallPiStepbyStep) (not really recommended, but nevertheless cool ...)
+  > **Alternative Method:** [step by step](SW_InstallPiStepbyStep) (not really recommended, but nevertheless cool ...)
 
-* **Update your OS:**
+### Update your OS (all Debian _bullseye_ platforms):
 
       $ sudo apt update
       $ sudo apt upgrade
