@@ -18,7 +18,8 @@
   * [Devices](SW_Modules)
   * [Initial Setup](SW_ConfigInitial)
   * [Summary of Config Params](SW_ConfigParams)
-* [Debugging/Logging](SW_DebugLog)
+* [Logging](SW_DebugLog)
+* [Debugging tips](SW_Debug)
 * __Use cases__
   * [News ticker](SW_RSS-feed)
 * [Tools & Gadgets](SW_Gadgets)
