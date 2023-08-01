@@ -7,10 +7,10 @@ verified for Raspberry Pi OS _**bullseye**_
 ### Install the OS _(Raspberry Pi only)_:
 
 
-  * Download the tool **`raspberrypi imager`** from https://raspberrypi.com/software. It is available for Windows, linux and Mac.
-    See [here](SW_imager) for details on how to configure your download.
-
-  * **Download and flash** the OS image to a MicroSD-Card (min. 8GB) using the download tool
+  * **Download the tool `raspberrypi imager`** from https://raspberrypi.com/software. It is available for Windows, linux and Mac.
+    
+  * **Download and flash** the OS image to a MicroSD-Card (min. 8GB) using the download tool.
+See [here](SW_imager) for details on how to configure your download.
 
   * **Boot the RPi** from this freshly flashed µSD-Card (First boot will take its time, so stay relaxed...)
 
