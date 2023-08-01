@@ -1,4 +1,4 @@
-### Step by step installation of the Raspbrry Pi OS
+### Step by step installation of the Raspberry Pi OS
 
 * Download RASPBIAN image and flash to MicroSD card (min. 8GB)
    * See: https://www.raspberrypi.com/software/
