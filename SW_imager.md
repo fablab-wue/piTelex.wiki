@@ -2,21 +2,21 @@
 
 All Raspberries support 32-bit images. For piTelex, this is sufficient. Furthermore, the Lite Version is recommended especially for use with smaller Raspis. Downloads and system upgrades will take significantly less time with the light version, and piTelex really only uses the "naked system" without any desktop apps.
 
-* ## Call the imager tool and klick "Select OS":
+* ## Call the imager tool and click "Select OS":
 
   ![Imager Main window](img/Imager_main.png)
 
-* ## Select "Other OS"
+* ## Select "Other Raspberry OS"
 
   ![How to select the OS version](img/Imager_select-OS-other.png)
 
-* ## Now Select the Lite Version:
+* ## Select the Lite Version:
 
   ![How to select the Lite Version](img/Imager_select-OS-lite.png)
 
 * ## Configure the download image for use with your environment:
 
-  Klick the gear wheel button to enter the configuration window.
+  Click the gear wheel button to enter the configuration window.
 
   ![How to configure the download (1)](img/Imager_select-setup.png)
 
@@ -40,6 +40,6 @@ All Raspberries support 32-bit images. For piTelex, this is sufficient. Furtherm
 
   ![How to select the SD Card](img/Imager_select-card.png)
 
-* ## Now everything should be prepared for a succesful download.
+* ## Now everything should be prepared for a succesful download. Click "Write" to start the Transfer.
 
   ![Write](img/Imager_select_Write.png)
