@@ -8,13 +8,14 @@ verified for Raspberry Pi OS _**bullseye**_
 
 
 * **Recommended Method:** 
-  * **Download and flash the OS image** to a MicroSD-Card (min. 8GB) using the download tool `raspberrypi imager` from https://raspberrypi.com/software;
-    here you can configure several needed options at download time:
-     * select the type of image (pi os lite version is sufficient)
-     * set hostname, username, password
-     * activate the ssh server
-     * configure WiFi (SSID and credentials)
-     * configure timezone and locale
+  * Download the tool **`raspberrypi imager`** from https://raspberrypi.com/software and start it
+  * Select the type of image (32bit/64bit depending on your hardware). 
+
+    For use with piTelex, the **Lite Version** of the Raspberry Pi OS is recommended, since we just need the "bare metal", no desktop, no graphics, no office apps, no movie players :-) 
+
+    See [here](SW_imager) for details on how to configure your download.
+
+  * **Download and flash** the OS image to a MicroSD-Card (min. 8GB) using the download tool
 
   * **Boot the RPi** from this freshly flashed µSD-Card (First boot will take its time, so stay relaxed...)
 
@@ -28,7 +29,7 @@ verified for Raspberry Pi OS _**bullseye**_
      * Menu "**Localisation Options**":
          * Generate locales as needed
 
-* **Alternative Method:** [step by step](SW_InstallPiStepbyStep) (not really recommended, but nevertheless cool ...)
+* > **Alternative Method:** [step by step](SW_InstallPiStepbyStep) (not really recommended, but nevertheless cool ...)
 
 * **Update your OS:**
 
