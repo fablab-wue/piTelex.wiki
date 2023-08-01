@@ -13,6 +13,7 @@ The order of the device sections as well as the order of the entries within a se
 
 If `commentjson` is installed, the file may contain comments according to `commentjson`-rules; otherwise, an error will be thrown when pitelex starts up.
 
+**Note: Remember to restart piTelex when the configuration file has been altered. piTelex reads the file only at startup.**
 
 ### Devices section
 
