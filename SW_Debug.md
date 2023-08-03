@@ -25,6 +25,7 @@ instead of
 
 piTelex will discard the line and silently use the default baud rate of 50Bd without warning.
 
+---
 
 ## What to do if...
 
@@ -53,6 +54,8 @@ If piTelex throws error messages after initial installation, check the following
 
 * Try to disable all hardware device modules, so that a mere software telex (module screen) is left, and monitor the change in behaviour.
 Or try to disable all but hardware modules (Log,i-Telex,Twitter,....) and monitor the change in behaviour. This might give you a better idea of the error reason (hopefully...).
+
+---
 
 ### ... you are unable to set piTelex to a functional Baud rate when using Raspberry's GPIO
 
