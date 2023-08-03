@@ -8,7 +8,7 @@ If piTelex refuses to work properly, it is generally a good idea to use the logg
 
 A common reason for a malfunction are syntax errors in the config file (`telex.json` by default).
 * Check exactly the correct bracket pairings! Often the first opening bracket (just before "devices") got deleted by accident.
-* Also make sure that entries within a bracket pair must be separated by a comma except the last one which is followed by the closing bracket. This applies to all nesting levels!
+* Also make sure that entries within a bracket pair must be separated by a comma except the last one which is followed immediately by the closing bracket. This applies to all nesting levels!
 * strings must be enclosed in quotes, numbers and logical values `true`, `false` not. E.g.
 
       "option_name" : "String",
@@ -32,7 +32,8 @@ piTelex will discard the line and silently use the default baud rate of 50Bd wit
 
 If piTelex throws error messages after initial installation, check the following items:
 
-* Try to generate a tailored `telex.json` according to the [Configuration Guide](SW_ConfigInitial). Be sure to call `telex.py` from the directory it lives in; this directory must also contain the actual `telex.json` by default. If location or name of your configuration file differs from this default, you must specify it by the cmdline arg `-c <path-to-cfg-file>`.
+* Try to generate a tailored `telex.json` according to the [Configuration Guide](SW_ConfigInitial). Be sure to call `telex.py` from the directory it lives in; this directory must also contain the actual `telex.json` by default. If location or name of your configuration file differs from this default, you must specify it by the cmdline arg 
+`-c <path-to-cfg-file>`.
 
 * Chances are that the default (file and directory) paths in the default `telex.json` and even in your newly generated configuration file do not meet your local environment. Be sure to adapt them to your needs: edit the file by hand.
 
