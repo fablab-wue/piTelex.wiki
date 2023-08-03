@@ -27,6 +27,8 @@
   * [Punch human readable tapes](SW_FontMode)
   * [Multiple piTelex Instances](SW_MultipleInstances)
   * [Auto Start at Boot](SW_AutoStart)
+  * [Mail notification on new telex](SW_NotifyMail)
+
 ### Build Examples
 
 * __TW39__ (current loop)
