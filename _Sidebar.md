@@ -29,7 +29,7 @@
 
   * [Acccess SD-Card from Windows](SW_WinSDcard)
   * [Show INET Address in Console](SW_ShowNetAddr)
-  * [Off-button for RPi](SW_Off-Button-RPi)
+  * [Off-button for RPi](SW_OffButtonRPi)
   * [Command line interface](SW_CmdLine)
   * [Punch human readable tapes](SW_FontMode)
   * [Multiple piTelex Instances](SW_MultipleInstances)
