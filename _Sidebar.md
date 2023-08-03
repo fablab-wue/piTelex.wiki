@@ -3,6 +3,7 @@
 ## [PiTelex Wiki Start Page](Home)
 
 ### Hardware
+
 * [Overview](HW)
 * [Electronics for __TW39__ Current Loop](HW_ILoop)
   * [Power supply for Current Loop](HW_ILoop_Power)
@@ -10,6 +11,7 @@
 * [Electronics for __V.10__](HW_V10)
 
 ### Software
+
 * [Overview](SW)
 * [Installation](SW_Install)
 * [Configuration](SW_Config)
@@ -20,14 +22,21 @@
   * [Summary of Config Params](SW_ConfigParams)
 * [Logging](SW_DebugLog)
 * [Debugging tips](SW_Debug)
-* __Use cases__
-  * [News ticker](SW_RSS-feed)
-* [Tools & Gadgets](SW_Gadgets)
+
+### Tools & Gadgets around piTelex
+
+  * [Acccess SD-Card from Windows](SW_WinSDcard)
+  * [Show Inet Address in Console](SW_ShowNetAddr)
+  * [Off-button for RPi](SW_Off-Button-RPi)
   * [Command line interface](SW_CmdLine)
   * [Punch human readable tapes](SW_FontMode)
   * [Multiple piTelex Instances](SW_MultipleInstances)
   * [Auto Start at Boot](SW_AutoStart)
   * [Mail notification on new telex](SW_NotifyMail)
+
+### Use cases
+
+  * [News ticker](SW_RSS-feed)
 
 ### Build Examples
 
