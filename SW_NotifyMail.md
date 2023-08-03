@@ -28,11 +28,11 @@ It works under Debian-based linux distributions.
 
        chmod +x notify-new-telex.sh
 
-  It can be called as ordinary user or as root. If called as ordinary user be sure that this user has read access to the piTelex archive directory and the files therein.
+  The script can be called as ordinary user or as root. If called as ordinary user be sure that this user has read access to the piTelex archive directory and the files therein.
   
   If the script doesn't work as expected, edit the source code and delete the two "-q" Options temporarily. This makes the output more verbose and helps to find the mistake, hopefully.
 
-* To start the script automatically at system boot, edit `/etc/rc.local` and **before** the line `exit 0` add a line like:
+* To start the script automatically at system boot, edit `/etc/rc.local` as root user (`sudo nano /etc/rc.local`) and **before** the line `exit 0` add a line like:
 
        /path/to/notify-new-telex.sh 2>&1 &
 
@@ -48,7 +48,7 @@ It works under Debian-based linux distributions.
 
 And finally, here the source code:
 
-```
+```BASH
 #!/bin/bash
 #
 # For Debian based linux distros
@@ -90,7 +90,7 @@ WATCH="/home/pi/piTelex-archive" 	# Directory where piTelex puts messages
 FM="telex@mailprovider.de"		# From Address
 TO="toaddress@maildomain.de"		# destination mailaddress 
 U="username@mailprovider.de"		# user
-P="password für $U "			# password
+P="password for $U"			# password
 S="smtphost.mailprovider.de:port"	# mailhost and port
                                         #
 MSG=''					# wether or not to attach the
@@ -110,7 +110,6 @@ inotifywait -q -m $WATCH -e create  |
 		fi
 		sendemail -q -f "$FM" -t "$TO" -xu "$U" -xp "$P" -s "$S" -u "New telex message arrived at $HOST" -m "$TEXT" 
 	fi
-
     done
 ```
 
