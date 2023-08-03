@@ -19,7 +19,7 @@ The [RSS reader](SW_RSS-FileWriter) reads messages from RSS-feed URL's, formats 
 `...piTelex/RSS-feed/newsfeeds.cfg` is the default configuration file. Change to this directory and specify the feeds to monitor:
     
     $ cd RSS-feed
-    $ edit newsfeeds.cfg
+    $ nano newsfeeds.cfg
 
 
 
