@@ -25,7 +25,7 @@
 * [Auto Start at Boot](SW_AutoStart)
 
 
-### Tools & Gadgets around piTelex
+### Tools & Gadgets
 
   * [Acccess SD-Card from Windows](SW_WinSDcard)
   * [Show INET Address in Console](SW_ShowNetAddr)
