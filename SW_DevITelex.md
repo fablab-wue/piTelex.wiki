@@ -68,21 +68,22 @@ and include the following information:
 You will receive a confirmation message after the entry has been created; furthermore, your telex station will be listed and searchable at 
 [http://tlnserv.teleprinter.net/](http://tlnserv.teleprinter.net/), together with all other i-Telex participants.
 
-> Notes:
->1. Depending on your local network configuration, it might be necessary to "drill a hole" through your router firewall and set up a port forwarding rule for connections coming in from outside at piTelex' port to `pitelexhost:pitelexport`.
->1. Up to now, pi-Telex cannot cope with IPv6-addresses, an IPv4 address is mandatory for your host (or router, see above). If you only have a "DS-Lite" connection , you need to look for a way to tunnel your connections ( ... or join the team and make piTelex IPv6 aware :) 
-Look [here](https://www.telexforum.de/viewtopic.php?p=20809#p20809) for an idea to create such a tunnel (german language).
->1. Dynamic addresses are supported via `tns_dynip_number` but must be agreed on with and configured by the TNS admins. 
 
 
-### WARNING WARNING WARNING WARNING !!!
 
-**Do not touch the setting `tns_dynip_number: 0` in `telex.json` without authorization by the TNS admins!**
+#### Dynamic addresses are supported via `tns_dynip_number` but must be agreed on with and configured by the TNS admins. 
 
-Setting tns_dynip_number to anything but 0 will enable dynamic IP updates with i-Telex TNS (Teilnehmerserver, Subscriber Server).
-Change to your subscriber number **if and only if**
-* you've got your number approved by i-Telex administrators, and
-* you've chosen dynamic IP update and told i-Telex administrators so, and
-* you've set your `tns_pin: <11111>` properly.
+> [!WARNING]
+> **Do not touch the setting `tns_dynip_number: 0` in `telex.json` without authorization by the TNS admins!**
+>
+> Setting tns_dynip_number to anything but 0 will enable dynamic IP updates with i-Telex TNS (Teilnehmerserver, Subscriber Server).
+>
+> Change to your subscriber number **if and only if**
+> * you've got your number approved by i-Telex administrators, and
+> * you've chosen dynamic IP update and told i-Telex administrators so, and
+> * you've set your `tns_pin: <11111>` properly.
 
-
+> [!NOTE]
+> 1. Depending on your local network configuration, it might be necessary to "drill a hole" through your router firewall and set up a port forwarding rule for connections coming in from outside at piTelex' port to `pitelexhost:pitelexport`.
+> 1. Up to now, pi-Telex cannot cope with IPv6-addresses, an IPv4 address is mandatory for your host (or router, see above). If you only have a "DS-Lite" connection , you need to look for a way to tunnel your connections ( ... or join the team and make piTelex IPv6 aware :) 
+Look [here](SW_DS-Lite) for an idea to create such a tunnel.
