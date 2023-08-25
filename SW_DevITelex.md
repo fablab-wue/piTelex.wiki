@@ -36,10 +36,10 @@ The i-Telex device modules allow for connection to other TTYs using the i-Telex-
 
 
 ### Outgoing connections
-When the module is enabled in the config file with the default values, you should be instantly able to connect to every i-Telex client as long as your piTelex knows the hostname and port of the remote system. The transformation from the subscriber number you dial at your CCU to `hostname:port` of the remote system is done in a first step via local "phonebook" that defaults to `userlist.csv` in the piTelex directory; and if there is no matching entry, by a query to the "TNS" dictionnary server network (TNS = "**T**eil**N**ehmer**S**erver" = subscriber server), whose addresses are hardcoded in the piTelex sources. 
+When the module is enabled in the config file with the default values, you should be instantly able to connect to every i-Telex client as long as your piTelex knows the hostname and port of the remote system. The transformation from the subscriber number you dial at your CCU to `hostname:port` of the remote system is done in a first step via local "phonebook" that defaults to `userlist.csv` in the piTelex directory. If there is no matching entry, piTelex tries to resolve the request via internet connection to the "TNS" dictionnary server network (TNS = "**T**eil**N**ehmer**S**erver" = subscriber server), whose addresses are hardcoded in the piTelex sources. Without connection to the internet your local phonebook allows you to connect to i-Telex devices in your local LAN.
 
 An example of the required file structure of `userlist.csv` is given in `userlist_example.csv`in the piTelex directory.
-`userlist.csv`can also be used for speed dials, as entries in this local phonebook always take precedence over TNS queries. But be aware not to use shortcuts that overlap with real numbers. If you have a shortcut "83" in your `userlist.csv` that resolves to a specific hostname, all numbers starting with "83" will be masked and become unreachable.
+`userlist.csv`can also be used for speed dials, as entries in this local phonebook always take precedence over TNS queries. But be aware not to use shortcuts that overlap with real i-telex subscriber numbers. If you have a shortcut "83" in your `userlist.csv` that resolves to a specific hostname, all numbers starting with "83" will be masked and become unreachable.
 
 There are several variants of how piTelex evaluates and processes the dialled number. This can be configured via the global parameter `dial_timeout` and is described in [SW_ConfigJSON#dialing](https://github.com/fablab-wue/piTelex/wiki/SW_ConfigJSON#dialing).
 
@@ -79,8 +79,8 @@ Look [here](https://www.telexforum.de/viewtopic.php?p=20809#p20809) for an idea 
 
 **Do not touch the setting `tns_dynip_number: 0` in `telex.json` without authorization by the TNS admins!**
 
-Setting tns_dynip_number to anything except 0 will enable dynamic IP updates with i-Telex TNS (Teilnehmerserver, Subscriber Server).
-Change to something nonzero **if and only if**
+Setting tns_dynip_number to anything but 0 will enable dynamic IP updates with i-Telex TNS (Teilnehmerserver, Subscriber Server).
+Change to your subscriber number **if and only if**
 * you've got your number approved by i-Telex administrators, and
 * you've chosen dynamic IP update and told i-Telex administrators so, and
 * you've set your `tns_pin: <11111>` properly.
