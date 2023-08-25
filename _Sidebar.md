@@ -34,6 +34,7 @@
   * [Punch human readable tapes](SW_FontMode)
   * [Multiple piTelex Instances](SW_MultipleInstances)
   * [Mail notification on new telex](SW_NotifyMail)
+  * [Circumvent DS-Lite restrictions](SW_DS-Lite)
 
 ### Use cases
 
