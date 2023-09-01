@@ -9,6 +9,7 @@
   * [Power supply for Current Loop](HW_ILoop_Power)
 * [Electronics for __ED1000__](HW_ED1000)
 * [Electronics for __V.10__](HW_V10)
+* [PCB Layouts](https://github.com/fablab-wue/piTelex.supplement)
 
 ### Software
 
