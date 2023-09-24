@@ -12,7 +12,7 @@ If you do not have a CCU (FSG) or your CCU is defective, it is also possible to 
 
 * ALternatively you may concentrate all that to a minimalistic single pushbutton `1T` which will cycle through the states, and one dual color LED `LED_status_R`(red terminal) and `LED_status_G`(green terminal). 
 
-* If you want to dial via number switch, connect it to a pin `pin_number_switch` of the RPi.
+* If you want to dial via number switch, connect the nsi/nsr contacts between a pin `pin_number_switch` of the RPi and Ground (0V).
 
 For the current loop power supply, a voltage of about 24V= will be sufficient, because we only have to feed the TTY's receiver coil, no CCU in line.
 
