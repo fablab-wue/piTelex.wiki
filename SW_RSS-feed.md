@@ -25,10 +25,12 @@ The [RSS reader](SW_RSS-FileWriter) reads messages from RSS-feed URL's, formats 
 
 Example:
 
+    # Identifier    URL                                             Polling interval in seconds (optional, default=10)
+    #--------------+-----------------------------------------------+--------------------------------------------------                 
     # FAZ 		https://www.faz.net/rss/aktuell/
 
-    # SZ 		https://rss.sueddeutsche.de/rss/Topthemen/
-    ARD-Tagesschau	https://www.tagesschau.de/xml/rss2 60
+    # SZ 		https://rss.sueddeutsche.de/rss/Topthemen/     500
+    ARD-Tagesschau	https://www.tagesschau.de/xml/rss2             60
     Warnmeldungen	https://warnung.bund.de/api31/mowas/rss/053340000000.rss 60
 
 
