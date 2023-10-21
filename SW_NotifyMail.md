@@ -114,4 +114,10 @@ inotifywait -q -m $WATCH -e create  |
 ```
 
 
-
+> [!IMPORTANT]
+> Debian 12 (bookworm) based systems using version 2.081-2 of `libio-socket-ssl-perl`: 
+>
+> File `/usr/share/perl5/IO/Socket/SSL.pm` has a modification which is incompatible with `sendemail` if SSL is enabled.
+>
+> Workaraound:
+> Either switch off SSL ( `sendemail`-option `-o TLS:off`) or use the file `SSL.pm`from version 2.069-1 of package `libio-socket-ssl-perl` shipped with Debian 11 (bullseye).
