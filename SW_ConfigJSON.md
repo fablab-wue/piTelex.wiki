@@ -7,21 +7,20 @@ Path and file name can be overriden by [command line parameter](SW_ConfigCmdLine
 All configuration entries are optional (with one exception: see devices section). 
 Missing parameters will be substituted by their defaults, as listed here and in the respective module description.
 
-The order of the device sections as well as the order of the entries within a section do not matter.
-
-**Caution:** Invalid entries ( e.g. unknown parameters, mis-typed entries) are ignored without warning.
-
 If `commentjson` is installed, the file may contain comments according to `commentjson`-rules; otherwise, an error will be thrown when pitelex starts up.
 
-**Note: Remember to restart piTelex when the configuration file has been altered. piTelex reads the file only at startup.**
+The order of the device sections as well as the order of the entries within a section do not matter. 
+>[!Important]
+>Invalid entries ( e.g. unknown parameters, mis-typed entries) are ignored without warning.
+
+>[!Note]
+> Remember to restart piTelex when the configuration file has been altered. piTelex reads the file only at startup.**
 
 ### Devices section
 
 The file consists of a mandatory dictionary of devices which are under control of piTelex, followed by an (optional) global section containing some steering variables / settings. The device dictionary object has the name `devices{}`. 
 
-Each device definition herein is again a named JSON object; the device names can be chosen freely, e.g. `myFavouriteTeletype`or whatever name you prefer. 
-
-> Note: It is common practice to give the devices the names of the corresponding modules, as long as there is no conflict with other definitions.
+Each device definition herein is again a named JSON object; the device names can be chosen freely, e.g. `myFavouriteTeletype`or whatever name you prefer. It is however common practice to give the devices the names of the corresponding modules, as long as there is no conflict with other definitions.
 
 Furthermore, there are two mandatory properties for each device:
 
