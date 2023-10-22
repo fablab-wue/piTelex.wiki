@@ -2,9 +2,9 @@
 
 ## Debian based Linux systems including Raspberry Pi OS
 
-verified for Raspberry Pi OS _**bullseye**_ 
+verified for Raspberry Pi OS _**bullseye**_ and _**bookworm**_
 
-### Install the OS _(Raspberry Pi only)_:
+### 1. Install the OS _(Raspberry Pi only)_:
 
 
   * **Download the tool `raspberrypi imager`** from https://raspberrypi.com/software. It is available for Windows, linux and Mac.
@@ -15,7 +15,8 @@ See [here](SW_imager) for details on how to configure your download.
   * **Boot the RPi** from this freshly flashed µSD-Card (First boot will take its time, so stay relaxed...)
 
   * **Log in to your RPi** via SSH (username/password as configured at download time)
-    > Note: On Windows system use program Putty
+    > [!Note]
+      On Windows system use program Putty
   * **Use `sudo raspi-config`** to set the following remaining options:
      * Menu "**Interface options**":
          * Disable `SPI`
@@ -26,13 +27,13 @@ See [here](SW_imager) for details on how to configure your download.
 
   > **Alternative Method:** [step by step](SW_InstallPiStepbyStep) (not really recommended, but nevertheless cool ...)
 
-### Update your OS (all Debian _bullseye_ platforms):
+### 2. Update your OS (all Debian _bullseye_ platforms):
 
       $ sudo apt update
       $ sudo apt upgrade
 
 
-### Install required software (all Debian _bullseye_ platforms)
+### 3. Install required software (all Debian _bullseye_ platforms)
 
 
 * Python 3 should be already installed by default; if not, install it manually:
@@ -73,15 +74,15 @@ See [here](SW_imager) for details on how to configure your download.
 
       $ sudo apt -y install git
       
-### Download and install `piTelex`
+### 4. Download and install `piTelex`
 * Clone the github repository as normal user, i.e. _without_ **sudo**
       
       $ git clone https://github.com/fablab-wue/piTelex.git
 
   This will put the complete software tree in a directory `piTelex` in your home directory.
 
-  > If you plan not to use the master branch, select your favourite branch with
-  >
+  > [!Note]
+  > If you plan not to use the master branch, select your favourite branch with<br>
   > `git clone -b <name_of_the_branch> https://github.com/fablab-wue/piTelex.git`
 
 * Make the python file executable 
@@ -107,7 +108,8 @@ See [here](SW_imager) for details on how to configure your download.
 * Stop piTelex with Ctrl-C (possibly twice) or by entering `<ESC>`exit`<Enter>`
 
 
-> Note: Remember to restart `telex.py` after changes have been made to the configuration file.
+> [!Note] 
+> Remember to restart `telex.py` after changes have been made to the configuration file.
 
 
 
@@ -143,7 +145,8 @@ See [here](SW_imager) for details on how to configure your download.
 
       python telex.py <args>
 
-> Note: Depending on your python environment/setup you have to use the programs `python3` and `pip3` instead.
+> [!Note]
+> Depending on your python environment/setup you have to use the programs `python3` and `pip3` instead.
 
   Ideally, your terminal will present you a freshly blanked screen and after a couple of seconds a line "**-=TELEX=-**" and a flashing prompt.
   If this happens, sit back and go for a cup of coffee :1st_place_medal:  . 
@@ -155,5 +158,6 @@ See [here](SW_imager) for details on how to configure your download.
   * Stop piTelex with Ctrl-C (possibly twice) or by entering `<ESC>`exit`<Enter>`
 
 
-> Note: Remember to restart `telex.py` after changes have been made to the configuration file.
+> [!Note]
+> Remember to restart `telex.py` after changes have been made to the configuration file.
 
