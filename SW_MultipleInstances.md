@@ -16,4 +16,4 @@ It is possible to run more than one piTelex process simultaneously on the same h
       ./telex.py -c fs220.json
       ./telex.py -c t68d.json
 
-See [here](https://github.com/fablab-wue/piTelex/wiki/SW_Install#set-up-automatic-start-of-telex-service-at-boot) for ideas on how to manage these instances as simultaneous background processes which automagically start at boot time. 
+See [here](https://github.com/fablab-wue/piTelex/wiki/SW_Autostart) for ideas on how to manage these instances as simultaneous background processes which automagically start at boot time. 
