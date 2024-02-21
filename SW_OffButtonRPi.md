@@ -1,6 +1,6 @@
 ## OFF-button on Raspberry Pi
 
-If you plan to use an Raspberry Pi of any kind and plan not to power it up all the time, it is heavily recommended to use this option, to ensure to not mess up your SD-card, your linux-installation and last but not least your Pi.
+If you plan to use a Raspberry Pi of any kind and plan not to power it up all the time, it is heavily recommended to use this option, to ensure to not mess up your SD-card, your linux-installation and last but not least your Pi. A power off button allows to shutdown the Rpi properly before cutting the power
 
 > IMPORTANT: For using this functionality, it is important, to enable the "secure power off" feature of the Raspberry Pi on first startup.
 
