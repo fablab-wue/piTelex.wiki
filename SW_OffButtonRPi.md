@@ -10,5 +10,5 @@ First, navigate to `/boot/config.txt`, then insert the code-lines below in secti
 # Shutdown-button
 dtoverlay=gpio-shutdown,gpio_pin=#
 ```
-Replace '#' with the GPIO number to be used, not the pin number. The [GPIO pin numbering scheme](https://www.raspberrypi.com/documentation/computers/os.html#gpio-and-the-40-pin-header) is not in numerical order.
+Replace '#' with the GPIO number to be used, not the pin number. The GPIO pin numbering scheme is not in numerical order; see https://www.raspberrypi.com/documentation/computers/images/GPIO-Pinout-Diagram-2.png 
 
