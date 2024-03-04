@@ -50,10 +50,11 @@
 * __ED1000__ (FSK modulation)
   * [with USB sound card](Example_ED1000)
 * __V.10__ (TeKaDe FS200, FS220)
+  * [FS200Z/FS220Z Short HOWTO](HOWTO_FS200) 
   * [with CH340](Example_V10) (Win.PC)
   * [with Raspberry Pi GPIO](Example_V10RPi)
   * [with Raspberry Pi GPIO and MAX232 line driver](Example_V10RPiV2)
-  * [FS200Z/FS220Z HOWTO](HOWTO_FS200)
+
 * __SEU-M-board based__
   * [with Austrian AGT](Example_SEU-M_OeAGT) (Ö-AGT, current loop)
   * [inside LO2000, LO2001, LO3000](Example_SEU-M_LO2000) (SEU-B replace)
