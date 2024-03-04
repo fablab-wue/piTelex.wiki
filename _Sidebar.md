@@ -52,7 +52,7 @@
 * __V.10__ (TeKaDe FS200, FS220)
   * [with CH340](Example_V10) (Win.PC)
   * [with Raspberry Pi GPIO](Example_V10RPi)
-  * [with Raspberry Pi V2 GPIO](Example_V10RPiV2)
+  * [with Raspberry Pi GPIO and MAX232 line driver](Example_V10RPiV2)
   * [FS200Z/FS220Z HOWTO](HOWTO_FS200)
 * __SEU-M-board based__
   * [with Austrian AGT](Example_SEU-M_OeAGT) (Ö-AGT, current loop)
