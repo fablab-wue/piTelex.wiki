@@ -14,26 +14,32 @@ See [here](SW_imager) for details on how to configure your download.
 
   * **Boot the RPi** from this freshly flashed µSD-Card (First boot will take its time, so stay relaxed...)
 
-  * **Log in to your RPi** via SSH (username/password as configured at download time)
-    > [!Note]
-      On Windows system use program Putty
-  * **Use `sudo raspi-config`** to set the following remaining options:
+  * **Log in to your RPi** via secure shell: `ssh pi@newpi`.
+
+     use hostname and username/password as configured at flashing time.
+      On Windows systems you may use program `putty` as terminal software
+
+  * **Set Raspberry Options**
+
+      Logged in to the RPi, use `sudo raspi-config` to set the following remaining options:
      * Menu "**Interface options**":
          * Disable `SPI`
      * Menu "**System**":
          * Enable `Wait for network at boot`
      * Menu "**Localisation Options**":
          * Generate locales as needed
+   > [!NOTE]
+   > Depending on the OS version, the menu structure may vary.
+   
+  > **Alternative step by step installation method:** [step by step](SW_InstallPiStepbyStep) (not really recommended, but nevertheless cool ...)
 
-  > **Alternative Method:** [step by step](SW_InstallPiStepbyStep) (not really recommended, but nevertheless cool ...)
-
-### 2. Update your OS (all Debian _bullseye_ platforms):
+### 2. Update your OS:
 
       $ sudo apt update
       $ sudo apt upgrade
 
 
-### 3. Install required software (all Debian _bullseye_ platforms)
+### 3. Install required software:
 
 
 * Python 3 should be already installed by default; if not, install it manually:
@@ -44,6 +50,14 @@ See [here](SW_imager) for details on how to configure your download.
 
       $ sudo apt -y install python3-commentjson
 
+* Install github
+
+      $ sudo apt -y install git
+      
+
+### 4. Optional prerequisites
+
+#### a) Only for a RaspBerry Pi:
 * Install GPIO libs _(Raspberry Pi only)_
 
       $ sudo apt -y install python3-pigpio
@@ -62,19 +76,22 @@ See [here](SW_imager) for details on how to configure your download.
 
       $ sudo systemctl enable pigpiod
 
-* Install additional python lib for serial communication _(only if module CH340 is to be used)_
+
+#### b) Only if module CH340 is to be used (all hardware platforms):
+* Install additional python lib for serial communications
 
       $ sudo apt -y install python3-serial
 
-* Install python libs for handling FSK _(only if module ED1000 is to be used)_
+#### c) Only if module ED1000 is to be used (all hardware platforms):
+* Install python libs for handling FSK
 
       $ sudo apt -y install python3-numpy python3-scipy python3-pyaudio
 
-* Install github
+>[!NOTE] 
+>The software dependencies listed here are sufficient for "normal" piTelex use. 
+>More specific piTelex modules may require further python packages which are listed on the resp. [module page](https://github.com/fablab-wue/piTelex/wiki/SW_Modules).
 
-      $ sudo apt -y install git
-      
-### 4. Download and install `piTelex`
+### 5. Download and install `piTelex`
 * Clone the github repository as normal user, i.e. _without_ **sudo**
       
       $ git clone https://github.com/fablab-wue/piTelex.git
@@ -111,6 +128,8 @@ See [here](SW_imager) for details on how to configure your download.
 > [!Note] 
 > Remember to restart `telex.py` after changes have been made to the configuration file.
 
+
+***
 
 
 ## PC-Windows
