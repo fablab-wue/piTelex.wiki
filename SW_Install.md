@@ -98,9 +98,9 @@ See [here](SW_imager) for details on how to configure your download.
 
   This will put the complete software tree in a directory `piTelex` in your home directory.
 
-  > [!Note]
-  > If you plan not to use the master branch, select your favourite branch with<br>
-  > `git clone -b <name_of_the_branch> https://github.com/fablab-wue/piTelex.git`
+> [!NOTE]
+> If you plan not to use the master branch, select your favourite branch with<br>
+> `git clone -b <name_of_the_branch> https://github.com/fablab-wue/piTelex.git`
 
 * Make the python file executable 
 
