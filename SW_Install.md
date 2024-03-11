@@ -94,7 +94,7 @@ See [here](SW_imager) for details on how to configure your download.
 ### 5. Download and install `piTelex`
 * Clone the github repository as normal user, i.e. _without_ **sudo**
       
-      $ git clone https://github.com/fablab-wue/piTelex.git
+      $ cd ; git clone https://github.com/fablab-wue/piTelex.git
 
   This will put the complete software tree in a directory `piTelex` in your home directory.
 
