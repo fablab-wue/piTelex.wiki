@@ -31,19 +31,20 @@
   * [Acccess SD-Card from Windows](SW_WinSDcard)
   * [Show INET Address in Console](SW_ShowNetAddr)
   * [Off-button for RPi](SW_OffButtonRPi)
-  * [Command line interface](SW_CmdLine)
-  * [Punch human readable tapes](SW_FontMode)
   * [Multiple piTelex Instances](SW_MultipleInstances)
   * [Mail notification on new telex](SW_NotifyMail)
   * [Circumvent DS-Lite restrictions](SW_DSLite)
 
-### Use cases
+### Using piTelex
 
-  * [News ticker](SW_RSS-feed)
+  * [First test: Local mode](SW_LocalMode)
+  * [Command line interface](SW_CmdLine)
+  * [Punch human readable tapes](SW_FontMode)
+  * [Setting up a news ticker](SW_RSS-feed)
 
 ### Build Examples
 
-* __TW39__ (current loop)
+  * __TW39__ (current loop)
   * [as Compact USB](Example_USB) (PC)
   * [RPi(GPIO) providing TW39 for a CCU (FSG)](Example_RPi)
   * [RPi(GPIO) replacing a real CCU (FSG)](Example_FSG)
