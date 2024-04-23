@@ -29,9 +29,13 @@
 
 ### Using piTelex
 
+* __Local use__
   * [First test: Local mode](SW_LocalMode)
   * [Command line interface](SW_CmdLine)
   * [Punch human readable tapes](SW_FontMode)
+* __i-Telex__
+  * tbd
+* __Advanced Topics__
   * [Setting up a news ticker](SW_RSS-feed)
 
 ### Tools & Gadgets
@@ -45,7 +49,7 @@
 
 ### Build Examples
 
-  * __TW39__ (current loop)
+* __TW39__ (current loop)
   * [as Compact USB](Example_USB) (PC)
   * [RPi(GPIO) providing TW39 for a CCU (FSG)](Example_RPi)
   * [RPi(GPIO) replacing a real CCU (FSG)](Example_FSG)
