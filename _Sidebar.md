@@ -26,6 +26,14 @@
 * [Auto Start at Boot](SW_AutoStart)
 
 
+
+### Using piTelex
+
+  * [First test: Local mode](SW_LocalMode)
+  * [Command line interface](SW_CmdLine)
+  * [Punch human readable tapes](SW_FontMode)
+  * [Setting up a news ticker](SW_RSS-feed)
+
 ### Tools & Gadgets
 
   * [Acccess SD-Card from Windows](SW_WinSDcard)
@@ -34,13 +42,6 @@
   * [Multiple piTelex Instances](SW_MultipleInstances)
   * [Mail notification on new telex](SW_NotifyMail)
   * [Circumvent DS-Lite restrictions](SW_DSLite)
-
-### Using piTelex
-
-  * [First test: Local mode](SW_LocalMode)
-  * [Command line interface](SW_CmdLine)
-  * [Punch human readable tapes](SW_FontMode)
-  * [Setting up a news ticker](SW_RSS-feed)
 
 ### Build Examples
 
