@@ -148,7 +148,7 @@ See [TW39 Raspberry Pi](Example_RPi)
     # TW39-teletype using an Austrian AGT (OeAGT) with SEU-M-card as controller
     "RPiTTY_SEU-M_Oe-AGT": {
       "type": "RPiTTY",
-      "enable": false,
+      "enable": true,
       "mode": "AGT",
       "pin_txd": 17,
       "pin_rxd": 27,
