@@ -33,10 +33,11 @@ See [here](SW_imager) for details on how to configure your download.
    
   > **Alternative step by step installation method:** [step by step](SW_InstallPiStepbyStep) (not really recommended, but nevertheless cool ...)
 
-### 2. Update your OS:
+### 2. Update your OS and reboot:
 
       $ sudo apt update
       $ sudo apt upgrade
+      $ sudo shutdown -r now
 
 
 ### 3. Install required software:
@@ -50,9 +51,7 @@ See [here](SW_imager) for details on how to configure your download.
 
       $ sudo apt -y install python3-commentjson
 
-* Install github
 
-      $ sudo apt -y install git
       
 
 ### 4. Optional prerequisites
@@ -92,6 +91,13 @@ See [here](SW_imager) for details on how to configure your download.
 >More specific piTelex modules may require further python packages which are listed on the resp. [module page](https://github.com/fablab-wue/piTelex/wiki/SW_Modules).
 
 ### 5. Download and install `piTelex`
+
+#### a) using git
+
+* Install github
+
+      $ sudo apt -y install git
+
 * Clone the github repository as normal user, i.e. _without_ **sudo**
       
       $ cd ; git clone https://github.com/fablab-wue/piTelex.git
@@ -101,6 +107,18 @@ See [here](SW_imager) for details on how to configure your download.
 > [!NOTE]
 > If you plan not to use the master branch, select your favourite branch with<br>
 > `git clone -b <name_of_the_branch> https://github.com/fablab-wue/piTelex.git`
+
+#### b) Using a release archive
+    
+* Download the desired zip- or tar.gz-Archive from https://github.com/fablab-wue/piTelex/releases and extract it to the home directory of user pi:
+
+         $ cd; unzip <releasefile.zip> 
+
+  --or--
+
+         $ cd; tar xfvz <releasefile>.tar.gz
+
+### 6. Finalize the installation
 
 * Make the python file executable 
 
