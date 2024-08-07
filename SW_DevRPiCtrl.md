@@ -6,7 +6,7 @@
 
 | System | Comments |
 | --- | --- |
-| RPi | All boards with Raspbian
+| RPi | All boards with Raspberry Pi OS
 | PC Linux | n/a
 | PC Windows | n/a
 | Mac | n/a
