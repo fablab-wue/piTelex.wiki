@@ -12,17 +12,29 @@ It works under Debian-based linux distributions.
 * Install some dependencies:
 
       sudo apt install sendemail inotify-tools libio-socket-ssl-perl libnet-ssleay-perl
+
 > [!IMPORTANT]
 > Debian 12 (bookworm) based systems using version 2.08* of `libio-socket-ssl-perl`: 
+>
+>      sudo apt install sendemail inotify-tools libio-socket-ssl-perl libnet-ssleay-perl libinotifytools0 perl-openssl-abi-3 libio-socket-inet6-perl libsocket6-perl
+>
 >
 > File `/usr/share/perl5/IO/Socket/SSL.pm` has a modification which is incompatible with `sendemail` if SSL is enabled.
 >
 > Workaraound:
-> Either switch off SSL ( `sendemail`-option `-o TLS:off`) or use the file `SSL.pm`from the package `libio-socket-ssl-perl` shipped with Debian 11 (bullseye). A functional version of the package is included in the subdirectory for convenience :)
+> * Either switch off SSL ( `sendemail`-option `-o TLS:off`) (not recommended since most mailers require SSL/TLS)
+>
+> * or use the package `libio-socket-ssl-perl` shipped with Debian 11 (bullseye). A functional version of the package is included in the subdirectory `mail-notify` for convenience :)
+>
+>       sudo dpkg -i libio-socket-ssl-perl_2.074-2_all.deb
+>
+>   To avoid overwriting this package by future upgrade operations, you may consider pinning the version of the package:
+> 
+>       sudo apt-mark hold libio-socket-ssl-perl
 
 ### Installation and Configuration
 
-* Look for a subdirectory of piTelex called `mail-notify`. 
+* Look for a subdirectory of piTelex called `mail-notify` and change to it. 
 * Make the script file executable:
        
        chmod +x ...mail-notify/txnotify.sh 
@@ -32,8 +44,8 @@ It works under Debian-based linux distributions.
 * Set `WATCH` to the path of the piTelex archive directory
 * Check that the archive module is enabled in piTelex and working, for the script relies on the archive messages of piTelex.
 * Ensure that the user account which runs the script has read access to the `WATCH`-directory and the files therein.
-  
-  If the script doesn't work as expected, edit the source code and delete the two "-q" Options temporarily. This makes the output more verbose and helps to find the mistake, hopefully.
+> [!TIP]
+> If the script doesn't work as expected, edit the source code and delete the two "-q" Options temporarily. This makes the output more verbose and helps to find the mistake, hopefully.
 
 ### Auto start at boot time
 * To start the script automatically at system boot, edit `/etc/rc.local` as root user (`sudo nano /etc/rc.local`) and **before** the line `exit 0` add a line like:
