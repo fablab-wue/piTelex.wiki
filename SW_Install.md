@@ -10,14 +10,18 @@ verified for Raspberry Pi OS _**bullseye**_ and _**bookworm**_
   * **Download the tool `raspberrypi imager`** from https://raspberrypi.com/software. It is available for Windows, linux and Mac.
     
   * **Download and flash** the OS image to a MicroSD-Card (min. 8GB) using the download tool.
-See [here](SW_imager) for details on how to configure your download.
+See [here](SW_imager) for details.
 
   * **Boot the RPi** from this freshly flashed µSD-Card (First boot will take its time, so stay relaxed...)
 
-  * **Log in to your RPi** via secure shell: `ssh pi@newpi`.
+  * **Log in to your RPi** via secure shell: 
 
-     use hostname and username/password as configured at flashing time.
-      On Windows systems you may use program `putty` as terminal software
+     * linux systems: `ssh <user>@<hostname>`
+
+     * windows systems: use e.g. program `putty` as terminal software for logging in via ssh
+
+     Use `<hostname>` and `<user>` as well as the password as configured at flashing time.
+
 
   * **Set Raspberry Options**
 
