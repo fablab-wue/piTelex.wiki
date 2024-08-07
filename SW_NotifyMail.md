@@ -55,7 +55,7 @@ It works under Debian-based linux distributions.
   Take care to copy the redirections and ampersands correctly. After rebooting, check if the script is running:
 
       $ ps ax | grep notify
-        628 ?        S      0:00 /bin/bash /home/pi/piTelex-utils/notify-new-telex.sh
+        628 ?        S      0:00 /bin/bash /home/pi/piTelex-utils/txnotify.sh
         630 ?        S      0:00 inotifywait -q -m /home/pi/piTelex-archive -e create
-        631 ?        S      0:00 /bin/bash /home/pi/piTelex-utils/notify-new-telex.sh
+        631 ?        S      0:00 /bin/bash /home/pi/piTelex-utils/txnotify.sh
    
