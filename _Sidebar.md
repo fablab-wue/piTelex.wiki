@@ -63,7 +63,7 @@
 
 * __SEU-M-board based__
   * [with Austrian AGT](Example_SEU-M_OeAGT) (Ö-AGT, current loop)
-  * [inside LO2000, LO2001, LO3000](Example_SEU-M_LO2000) (SEU-B replace)
+  * [as replacement for SEU-B card inside LO2000, LO2001, LO3000](Example_SEU-M_LO2000)
 
 ### Additional Information
 
