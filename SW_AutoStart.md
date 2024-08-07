@@ -12,14 +12,13 @@ This method installs pitelex as a system service that can be managed with `syste
 
         $ sudo apt install screen byobu
 
-  * Look for a subdirectory `systemd`in the piTelex tree. Change to this directory and check the contents of the service file `pitelex.service`. Ths is a text file and contains some definitions for the service.
+  * Look for a subdirectory `systemd`in the piTelex tree. Change to this directory and check the contents of the service file `pitelex.service`. Ths is a text file which contains some definitions for the service. For a standard Raspberry Pi OS installation, the defaults should be OK.
     If necessary use a text editor of your choice to edit `pitelex.service` to ONLY configure in section `[Service]` the defintions:
 
         User=pi
         Group=pi
         WorkingDirectory=/home/pi/piTelex/
 
-    > Note: For a standard raspbian installation, these defaults should be OK and need no change.
 
   * Install the service file: 
 
@@ -39,15 +38,17 @@ This method installs pitelex as a system service that can be managed with `syste
 
      * `$ byobu-screen -list` should show the piTelex session as _detached_.
 
-        >Note: The suspicious can furthermore check if piTelex is running as follows:
-        >
-        >      $ ps x | grep telex
-        >
-        >should give you something like
-        > 
-        >     400 ?        Ss    16:01 SCREEN -T screen -c /usr/share/byobu/profiles/byoburc -d -m -S piTelex /home/pi/piTelex/telex.py
-        >     401 pts/0    Ssl+ 3658:15 /usr/bin/python3 /home/pi/piTelex/telex.py
-        >
+     
+       > **Note:**  
+       > The suspicious can furthermore check if piTelex is running as follows:
+       >
+       >      $ ps x | grep telex
+       >
+       > should give you something like
+       > 
+       >     400 ?        Ss    16:01 SCREEN -T screen -c /usr/share/byobu/profiles/byoburc -d -m -S piTelex /home/pi/piTelex/telex.py
+       >     401 pts/0    Ssl+ 3658:15 /usr/bin/python3 /home/pi/piTelex/telex.py
+       
 
   If everything is fine, piTelex is now running transparently in the background.
 
@@ -64,7 +65,8 @@ This method installs pitelex as a system service that can be managed with `syste
   
   You can detach from  the session using `F6`. This returns you to the shell, but piTelex will continue to run.
   
-  >Note: Inside byobu, piTelex can also be terminated using `CTRL-C`, `CTRL-C` or `<ESC>`exit`<Enter>`. The byobu session will also quit. systemd will restart everything after 10 s.
+  > [!TIP]
+  > Inside byobu, piTelex can also be terminated using `CTRL-C`, `CTRL-C` or `<ESC>`exit`<Enter>`. The byobu session will also quit. systemd will restart everything after 10 s.
 
 ### Alternative Methods:
 
@@ -80,12 +82,13 @@ This method installs pitelex as a system service that can be managed with `syste
        
         
   1. **crontab**:
-     + Edit `telex.json`: disable module `screen` to avoid I/O problems
+     * Edit `telex.json`: disable module `screen` to avoid I/O problems
      * Edit the system crontab file as superuser with `sudo crontab -e`
      * At the bottom add the line `@reboot (cd /home/pi/piTelex && sudo -u pi ./telex.py  2>&1 &)`
-       >Note: Depending on your crontab version, the exact syntax may vary
+       >Note: Depending on your crontab version, the exact syntax may vary; see the corresponding man page
      * Reboot the system: `sudo shutdown -r now`
      * Check if piTelex is running: (see above)
  
->Note: Values for paths and usernames are correct for standard installations under raspbian and user pi and must be adapted for non-standard installations.
+> [!IMPORTANT]
+> Values for paths and usernames are correct for standard installations under RaspBerry Pi OS and user pi and must be adapted for non-standard installations.
 ---
