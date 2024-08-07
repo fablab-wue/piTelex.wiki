@@ -1,7 +1,7 @@
 # Software
 
 ## Overview
-piTelex software is completely written in Python and should therefore run on several platforms. Whereas the main target system is a raspberry pi running Raspbian OS, the software can also be run on a PC running Windows or Linux. 
+piTelex software is completely written in Python and should therefore run on several platforms. Whereas the main target system is a RaspBerry pi running Raspberry Pi OS, the software can also be run on a PC running Windows or Linux. 
 
 <img src="img/SW_Modules.png" width="1330px">
 
