@@ -1,4 +1,4 @@
-## How to use and print predefined textblocks
+## How to use and print predefined text blocks
 
 Sometimes (e.g. at exhibitions) it is helpful if the teleprinter can print out information about itself or other ready-made text modules at the touch of a button. 
 Or you may want to be able to insert fixed text blocks such as your signature or other standard texts into your telexes.
