@@ -34,7 +34,6 @@ None.
 |pin\_button\_LT|0|number|GPIO# of button LT (optional) Button connects to GND
 |pin\_button\_1T|0|number|GPIO# of Single button (optional), press button 1T repeatedly to cycle through states Offline,  Active, WB
 |pin\_button\_PT|0|number|GPIO# of power button PT (optional) Button connects to GND
-|pin\_wakeup|0|number|GPIO# of button to trigger wakeup from sleeping ZZ (optional) Button connects to GND
 |||||
 |delay\_AT|0|non-neg. int|delay in seconds before reacting on button AT pressed|
 |delay\_ST|0|non-neg. int|delay in seconds before reacting on button ST pressed|
@@ -91,7 +90,11 @@ To make use of its functions, create a device entry in the config file (Default:
 
 * `pin_button_PT` allows to switch the connected equipment on or off manually; toggles the state of `pin_power`. 
 
-* `pin_wakeup` connects to a push button (to GND) that triggers the system from `ZZ` (deep sleep) to `Z` (standby) state
+<!-- * `pin_wakeup` connects to a push button (to GND) that triggers the system from `ZZ` (deep sleep) to `Z` (standby) state
   >Note: should perhaps be renamed to pin_button_wakeup for compatibility reasons...
+-->
 
 * `pin_button_U[1..4]` Allow you to create hardware shortcut buttons. Pressing push buttons connected from these pins to ground will output the corresponding text defined in `text_button_U[1..4]`.
+
+<!-- |pin\_wakeup|0|number|GPIO# of button to trigger wakeup from sleeping ZZ (optional) Button connects to GND 
+-->
