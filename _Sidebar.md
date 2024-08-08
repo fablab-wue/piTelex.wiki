@@ -47,7 +47,7 @@
   * [Show INET Address in Console](SW_ShowNetAddr)
   * [Off-button for RPi](SW_OffButtonRPi)
   * [Circumvent DS-Lite restrictions](SW_DSLite)
-  * [Mail notification on new telex](SW_NotifyMail)
+  * [E-Mail notification for new telex](SW_NotifyMail)
 
 ### Build Examples
 
