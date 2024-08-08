@@ -37,6 +37,7 @@
   * tbd
 * __Advanced Topics__
   * [Setting up a news ticker](SW_RSS-feed)
+  * [Print predefined texts](SW_TextBlocks)
 
 ### Tools & Gadgets
 
