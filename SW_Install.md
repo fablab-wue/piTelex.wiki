@@ -96,7 +96,7 @@ See [here](SW_imager) for details.
 
 ### 5. Download and install `piTelex`
 
-#### a) using git
+#### a) Using git
 
 * Install github
 
@@ -116,11 +116,21 @@ See [here](SW_imager) for details.
     
 * Download the desired zip- or tar.gz-Archive from https://github.com/fablab-wue/piTelex/releases and extract it to the home directory of user pi:
 
-         $ cd; unzip <releasefile.zip> 
+         $ cd; unzip /path/to/<releasefile.zip> 
 
   --or--
 
-         $ cd; tar xfvz <releasefile>.tar.gz
+         $ cd; tar xfvz /path/to/<releasefile>.tar.gz
+
+  This ends up  with a subdirectory `piTelex-<release>` containing the complete piTelex software.
+
+* Rename `piTelex-<release>` to `piTelex` or put a link to it:
+
+        $ mv piTelex-<release> piTelex
+
+  --or--
+
+        $ ln -s piTelex-<release> piTelex
 
 ### 6. Finalize the installation
 
