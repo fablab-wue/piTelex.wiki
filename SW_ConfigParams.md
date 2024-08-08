@@ -65,7 +65,6 @@ RPiCtrl|pin\_button\_ST|0|number|GPIO# of button ST (optional) Button connects t
 RPiCtrl|pin\_button\_LT|0|number|GPIO# of button LT (optional) Button connects to GND
 RPiCtrl|pin\_button\_1T|0|number|GPIO# of Single button (optional), press button 1T repeatedly to cycle through states Offline,  Active, WB
 RPiCtrl|pin\_button\_PT|0|number|GPIO# of power button PT (optional) Button connects to GND
-RPiCtrl|pin\_wakeup|0|number|GPIO# of button to trigger wakeup from sleeping ZZ (optional) Button connects to GND
 RPiCtrl|delay\_AT|0|non-neg. int|delay in seconds before reacting on button AT pressed|
 RPiCtrl|delay\_ST|0|non-neg. int|delay in seconds before reacting on button ST pressed|
 RPiCtrl|pin\_LED\_A|0|number|GPIO# of LED indicating state „A“ ; LED connects to GND (1kOhm in series!)
