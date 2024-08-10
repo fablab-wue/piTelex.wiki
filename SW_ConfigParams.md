@@ -13,6 +13,7 @@ Module|Parameter|Default|Type or range|Comment
 (Global)|power_off_delay|20|non-neg. int|time in seconds from end-of-conection until switching off TTY power|
 (Global)|power_button_timeout|300| non-neg. int | time in seconds from switching on TTY power by means of button PT until switch off PWR|
 (Global)|dial\_timeout|2.0|'+‘ / float (0.0...55.0)|idle time after last dialled digit to start dial process; <br>if  ‚+‘, „plus-dialling“ selected, <br>if ‚0‘, instant dialling is used (see [Configuration File](https://github.com/fablab-wue/piTelex/wiki/SW_ConfigJSON#dialing) )
+(Global)|welcome_msg|true|false/true|if true, print the welcome msg (DateTime stamp) at connection start
 ||||
 Archive|path|"archive"|string|path to archive directory
 ||||
@@ -45,6 +46,7 @@ IRC|irc\_port|6697|1024 ... 65535|IP port of IRC server
 IRC|irc\_nick|"telextest"|string|Nick name
 IRC|irc\_channel|"#tctesting"|string|IRC Channel to use
 ||||
+ITelex|tns_srv|defaults|list of FQDNs,IPV4-addresses| specify tns-hosts to use, should normally be left at the built in values, use for debugging purposes only|
 ITelexClient|tns\_port|11811|number|TCP port number of tns\_host (tns=“TeilNehmerServer“) 
 ITelexClient|userlist|"userlist.csv"|string|filename of file containing speed dials, syntax see userlist_example.csv
 ||||
@@ -52,6 +54,7 @@ ITelexSrv|port|2342|1024 ... 65535|TCP port number (ports <1024 are privileged a
 ITelexSrv|tns_dynip_number|0|positive integer|Initially 0 (disable dynamic IP update). Set to own i-Telex calling number to enable dynamic IP update – must be agreed on with i-Telex administrators.
 ITelexSrv|number|0|positive integer|alias for tns-dynip-number, deprecated
 ITelexSrv|tns_pin|None|positive integer < 65536|PIN for dynamic IP update; set according to i-Telex administrator‘s instructions
+ITelexSrv|block_ascii|true|false/true|if true, block non-I-Telex connections (ASCII, PortScans,...)
 ||||
 Log|filename|"log.txt"|string|path to logfile
 ||||
@@ -67,12 +70,14 @@ RPiCtrl|pin\_button\_1T|0|number|GPIO# of Single button (optional), press button
 RPiCtrl|pin\_button\_PT|0|number|GPIO# of power button PT (optional) Button connects to GND
 RPiCtrl|delay\_AT|0|non-neg. int|delay in seconds before reacting on button AT pressed|
 RPiCtrl|delay\_ST|0|non-neg. int|delay in seconds before reacting on button ST pressed|
-RPiCtrl|pin\_LED\_A|0|number|GPIO# of LED indicating state „A“ ; LED connects to GND (1kOhm in series!)
-RPiCtrl|pin\_LED\_WB|0|number|GPIO# of LED indicating state „WB“ ; LED connects to GND  
-RPiCtrl|pin\_LED\_WB\_A|0|number|GPIO# of LED indicating state „WB\_A“  ; LED connects to GND (1kOhm in series!)
+RPiCtrl|pin\_LED\_A|0|number|GPIO# of LED indicating status „A“ ; LED connects to GND (1kOhm in series!)
+RPiCtrl|pin\_LED\_WB|0|number|GPIO# of LED indicating status „WB“ ; LED connects to GND  
+RPiCtrl|pin\_LED\_WB\_A|0|number|GPIO# of LED indicating status „WB" or status „A“  ; LED connects to GND (1kOhm in series!)
 RPiCtrl|pin\_LED\_LT|0|number|GPIO# of LED indicating Local Mode ; LED connects to GND (1kOhm in series!)
 RPiCtrl|pin\_LED\_status\_R|0|number|GPIO# of RED status LED ; LED connects to GND  (330Ohm in series!)
 RPiCtrl|pin\_LED\_status\_G|0|number|GPIO# of GREEN status LED ; LED connects to GND  (330Ohm in series!)
+RPiCtrl|pin_LED_Z|0|number| GPIO# of LED indicating status "Z" and "ZZ"; LED connects to GND (1kOhm in series!)
+RPiCtrl|LED_Z_heartbeat|6|number| defines heartbeat duty cycle  for `LED_Z`, off if set to 0 (=> `LED_Z` always on), otherwise `LED_Z` is turned off for (`LED_Z_heartbeat` * 500ms)  and on for 500ms 
 RPiCtrl|pin\_power|0|number|GPIO# of pin for power (save) relay / SSR
 RPiCtrl|inv\_power|false|false / true|If true, use inverted signal on pin
 RPiCtrl|pin\_button\_U1|0|number|GPIO# of button user1 (optional) Button connects to GND
@@ -84,7 +89,7 @@ RPiCtrl|text\_button\_U3|"#" |string|Text associated with button user3
 RPiCtrl|pin\_button\_U4|0|number|GPIO# of button user4 (optional) Button connects to GND
 RPiCtrl|text\_button\_U4|"@"|string|Text associated with button user4
 ||||
-RPiTTY|mode|"TW39"|string |"TW39" for TTY‘s with current loop and number switch,<br> "TW39H" if using H-bridge hardware,<br> "TWM" for keyboard dialling,<br> "V10" for machines with V.10 interface (mainly TeKaDe FS200 / FS220),<br>"AGT" for use with austrian AGT and SEU-M|
+RPiTTY|mode|"TW39"|string |"TW39" for TTY‘s with current loop and number switch,<br> "TW39H" if using H-bridge hardware,<br> "TWM" for keyboard dialling,<br> "V10" for machines with V.10 interface (mainly TeKaDe FS200 / FS220),<br>"AGT" , "AGT-TWM", "AGT-TW39" for use with austrian AGT and SEU-M |
 RPiTTY|baudrate|50|38 ... 50 … 200|Baud rate
 RPiTTY|bytesize|5|5 … 8|# of databits
 RPiTTY|stopbits|1.5|1 / 1.5 / 2|# of stopbits
@@ -108,6 +113,7 @@ RPiTTY|loopback|true|false / true|if true, sent characters are removed from rece
 RPiTTY|timing\_rxd|false|false / true|?
 RPiTTY|WB\_pulse\_length|40|number|set length of WB pulse in milliseconds
 RPiTTY|double\_WR|false|false / true|if true, add an extra \<CR\> to give the old machines more time to move to the start of the line
+RPiTTY|txd_powersave|false|false/true| If true, switch off the loop current in "ZZ" status. Should be used together with `pin_power` option of device RPiCtrl (from Rel 2024-08 on)
 ||||
 Screen|show\_BuZi|true|false / true|If true, show special characters for Bu / Zi on Screen
 Screen|show\_capital|false|false / true|if true, use capital letters on screen
