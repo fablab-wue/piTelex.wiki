@@ -54,7 +54,7 @@ ITelexSrv|port|2342|1024 ... 65535|TCP port number (ports <1024 are privileged a
 ITelexSrv|tns_dynip_number|0|positive integer|Initially 0 (disable dynamic IP update). Set to own i-Telex calling number to enable dynamic IP update – must be agreed on with i-Telex administrators.
 ITelexSrv|number|0|positive integer|alias for tns-dynip-number, deprecated
 ITelexSrv|tns_pin|None|positive integer < 65536|PIN for dynamic IP update; set according to i-Telex administrator‘s instructions
-ITelexSrv|block_ascii|true|false/true|if true, block non-I-Telex connections (ASCII, PortScans,...)
+ITelexSrv|block_ascii|true|false/true|if true, block non-I-Telex connections (ASCII, PortScans,...) (from Rel 2023-07 on)
 ||||
 Log|filename|"log.txt"|string|path to logfile
 ||||
