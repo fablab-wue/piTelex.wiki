@@ -39,11 +39,13 @@ None.
 |delay\_ST|0|non-neg. int|delay in seconds before reacting on button ST pressed|
 |||||
 |pin\_LED\_A|0|number|GPIO# of LED indicating state „A“ ; LED connects to GND (1kOhm in series!)
-|pin\_LED\_WB|0|number|GPIO# of LED indicating state „WB“ ; LED connects to GND  
+|pin\_LED\_WB|0|number|GPIO# of LED indicating state „WB“ ; LED connects to GND (1kOhm in series!)  
 |pin\_LED\_WB\_A|0|number|GPIO# of LED indicating state „WB\_A“  ; LED connects to GND (1kOhm in series!)
 |pin\_LED\_LT|0|number|GPIO# of LED indicating Local Mode ; LED connects to GND (1kOhm in series!)
-|pin\_LED\_status\_R|0|number|GPIO# of RED status LED ; LED connects to GND  (330Ohm in series!)
-|pin\_LED\_status\_G|0|number|GPIO# of GREEN status LED ; LED connects to GND  (330Ohm in series!)
+|pin\_LED\_status\_R|0|number|GPIO# of RED status LED ; LED connects to GND  (1kOhm in series!)
+|pin\_LED\_status\_G|0|number|GPIO# of GREEN status LED ; LED connects to GND  (1kOhm in series!)
+|pin_LED_Z|0|number| GPIO# of LED indicating status "Z" and "ZZ"; LED connects to GND (1kOhm in series!)
+|LED_Z_heartbeat|6|number| defines heartbeat duty cycle  for `LED_Z`, off if set to 0 , otherwise ` LED_Z` is turned off for (`LED_Z_heartbeat` * 500ms)  and on for 500ms 
 |||||
 |pin\_power|0|number|GPIO# of pin for power (save) relay / SSR
 |inv\_power|false|false / true|If true, use inverted signal on pin
