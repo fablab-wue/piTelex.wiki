@@ -62,6 +62,7 @@ Last but not least, in V.10 mode the module is able to control a directly connec
 |timing\_rxd|false|false / true|?
 |WB\_pulse\_length|40|number|set length of WB pulse in milliseconds
 |double\_WR|false|false / true|if true, add an extra \<CR\> to give the old machines more time to move to the start of the line
+|txd_powersave|false|false/true| If true, switch off the loop current in "ZZ" status. Should be used together with `pin_power` option of device RPiCtrl (Rel. 2024-08 ongoing)
 
 ### Config file examples
 
