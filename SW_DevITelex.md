@@ -29,6 +29,8 @@ ITelexClient|userlist|"userlist.csv"|string|filename of file containing speed di
 ITelexSrv|port|2342|1024 ... 65535|TCP port number (ports <1024 are privileged and not accessible for normal users)
 ITelexSrv|tns_dynip_number|0|positive integer|Initially 0 (disable dynamic IP update). Set to own i-Telex calling number to enable dynamic IP update – must be agreed on with i-Telex administrators.
 ITelexSrv|tns_pin|None|positive integer < 65536|PIN for dynamic IP update; set according to i-Telex administrator‘s instructions
+ITelex|tns_srv|<defaults>|list of FQDNs,IPV4-addresses| specify tns-hosts to use, should normally be left at the built in values, use for debugging purposes only|
+ITelexSrv|block_ascii|true|false/true|if true, block non-I-Telex connections (ASCII, PortScans,...)
 
 ## Description
 The i-Telex device modules allow for connection to other TTYs using the i-Telex-protocol. For detailed information on i-Telex see https://www.i-telex.net.
