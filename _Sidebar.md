@@ -39,14 +39,14 @@
   * [Setting up a news ticker](SW_RSS-feed)
   * [Print predefined texts](SW_TextBlocks)
   * [Multiple piTelex Instances](SW_MultipleInstances)
-
+  * [Circumvent DS-Lite restrictions](SW_DSLite)
 
 ### Tools & Gadgets
 
   * [Acccess SD-Card from Windows](SW_WinSDcard)
   * [Show INET Address in Console](SW_ShowNetAddr)
   * [Off-button for RPi](SW_OffButtonRPi)
-  * [Circumvent DS-Lite restrictions](SW_DSLite)
+  * [Manual Type Simulator](SW_HandTypeSimulator)
   * [E-Mail notification for new telex](SW_NotifyMail)
 
 ### Build Examples
