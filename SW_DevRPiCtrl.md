@@ -45,7 +45,7 @@ None.
 |pin\_LED\_status\_R|0|number|GPIO# of RED status LED ; LED connects to GND  (1kOhm in series!)
 |pin\_LED\_status\_G|0|number|GPIO# of GREEN status LED ; LED connects to GND  (1kOhm in series!)
 |pin_LED_Z|0|number| GPIO# of LED indicating status "Z" and "ZZ"; LED connects to GND (1kOhm in series!)
-|LED_Z_heartbeat|6|number| defines heartbeat duty cycle  for `LED_Z`, off if set to 0 , otherwise ` LED_Z` is turned off for (`LED_Z_heartbeat` * 500ms)  and on for 500ms 
+|LED_Z_heartbeat|6|number| defines heartbeat duty cycle  for `LED_Z`, off if set to 0 (=> `LED_Z` always on), otherwise ` LED_Z` is turned off for (`LED_Z_heartbeat` * 500ms)  and on for 500ms 
 |||||
 |pin\_power|0|number|GPIO# of pin for power (save) relay / SSR
 |inv\_power|false|false / true|If true, use inverted signal on pin
@@ -95,6 +95,9 @@ To make use of its functions, create a device entry in the config file (Default:
 <!-- * `pin_wakeup` connects to a push button (to GND) that triggers the system from `ZZ` (deep sleep) to `Z` (standby) state
   >Note: should perhaps be renamed to pin_button_wakeup for compatibility reasons...
 -->
+
+* `pin_LED_Z` together with `LED_Z_heartbeat` can be used for monitoring of piTelex. As long as `LED-Z` is flashing in Standby ("ZZ"), piTelex is healthy, up and running. 
+
 
 * `pin_button_U[1..4]` Allow you to create hardware shortcut buttons. Pressing push buttons connected from these pins to ground will output the corresponding text defined in `text_button_U[1..4]`.
 
