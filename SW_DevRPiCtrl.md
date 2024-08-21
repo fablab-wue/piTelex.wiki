@@ -26,7 +26,7 @@ None.
 
 |Parameter| Default | Type/Range | Description|
 |---------|---------|------------|------------|
-|pin\_number\_switch|0|number|GPIO# of pin connected to number switch of CCU; if 0, use kbd dialling
+|pin\_number\_switch|0|number|GPIO# of pin connected to number switch of CCU (use a pullup resistor 10kOhm to 3.3V); if 0, use kbd dialling
 |inv\_number\_switch|true|false / true|If true, use inverted signal on pin
 |||||
 |pin\_button\_AT|0|number|GPIO# of button AT (optional) Button connects to GND
