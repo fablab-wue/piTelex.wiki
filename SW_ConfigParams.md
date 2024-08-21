@@ -61,7 +61,7 @@ Log|filename|"log.txt"|string|path to logfile
 News|newspath|"./news"|string|path to news file
 News|print\_path|false|false / true|If true, reformat newspath suitable for printing; no functionality by now due to internal affairs…
 ||||
-RPiCtrl|pin\_number\_switch|0|number|GPIO# of pin connected to number switch of CCU; if 0, use kbd dialling
+RPiCtrl|pin\_number\_switch|0|number|GPIO# of pin connected to number switch of CCU; if 0, use kbd dialling; use a pullup resistor 10kOhm to 3.3V
 RPiCtrl|inv\_number\_switch|true|false / true|If true, use inverted signal on pin
 RPiCtrl|pin\_button\_AT|0|number|GPIO# of button AT (optional) Button connects to GND
 RPiCtrl|pin\_button\_ST|0|number|GPIO# of button ST (optional) Button connects to GND
@@ -74,8 +74,8 @@ RPiCtrl|pin\_LED\_A|0|number|GPIO# of LED indicating status „A“ ; LED connec
 RPiCtrl|pin\_LED\_WB|0|number|GPIO# of LED indicating status „WB“ ; LED connects to GND  
 RPiCtrl|pin\_LED\_WB\_A|0|number|GPIO# of LED indicating status „WB" or status „A“  ; LED connects to GND (1kOhm in series!)
 RPiCtrl|pin\_LED\_LT|0|number|GPIO# of LED indicating Local Mode ; LED connects to GND (1kOhm in series!)
-RPiCtrl|pin\_LED\_status\_R|0|number|GPIO# of RED status LED ; LED connects to GND  (330Ohm in series!)
-RPiCtrl|pin\_LED\_status\_G|0|number|GPIO# of GREEN status LED ; LED connects to GND  (330Ohm in series!)
+RPiCtrl|pin\_LED\_status\_R|0|number|GPIO# of RED status LED ; LED connects to GND  (1kOhm in series!)
+RPiCtrl|pin\_LED\_status\_G|0|number|GPIO# of GREEN status LED ; LED connects to GND  (1kOhm in series!)
 RPiCtrl|pin_LED_Z|0|number| GPIO# of LED indicating status "Z" and "ZZ"; LED connects to GND (1kOhm in series!)
 RPiCtrl|LED_Z_heartbeat|6|number| defines heartbeat duty cycle  for `LED_Z`, off if set to 0 (=> `LED_Z` always on), otherwise `LED_Z` is turned off for (`LED_Z_heartbeat` * 500ms)  and on for 500ms 
 RPiCtrl|pin\_power|0|number|GPIO# of pin for power (save) relay / SSR
