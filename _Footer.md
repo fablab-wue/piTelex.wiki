@@ -1,0 +1,1 @@
+Consider using release packages for software installation: https://github.com/fablab-wue/piTelex/releases
