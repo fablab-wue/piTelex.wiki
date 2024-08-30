@@ -1,0 +1,15 @@
+## What is i-telex?
+
+In the past, telex connections were transmitted in separate networks, some of which were hand-switched and some of which were self-dialling. In Germany, in addition to the networks operated by the Bundespost, there were other separate networks in other areas of public service, such as the German armed forces, railways and police.
+
+By the end of the 1990s, TELEX was outdated and almost irrelevant, with only a few banks, airlines and public authorities still using the indestructible but much too slow teleprinter. In 2007, the public TELEX network in Germany was finally switched off. The old teletypewriters could no longer communicate with each other as the necessary network infrastructure was no longer available.
+
+This gap was filled by i-Telex. It emulates a telex network via the Internet, allowing teletypewriters to communicate with each other in self-dialling mode. You can find detailed information on i-Telex at https://www.i-telex.net
+
+i-Telex works in exactly the same way as the public TELEX network did back then. Of course, both machines must be connected to the i-Telex network via special hardware and software. In addition to the "original" i-Telex package described at https://www.i-telex.net/hardware, piTelex is of course also available as a flexible alternative.
+
+Thanks to the modular structure of the piTelex software and the wide range of options for realising the inexpensive hardware, piTelex is suitable for anyone who enjoys tinkering with electronics and is not afraid of installing and configuring software.
+
+
+
+
