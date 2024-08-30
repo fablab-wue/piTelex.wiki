@@ -30,20 +30,25 @@
 ### Using piTelex
 
 * __Local use__
+
   * [First test: Local mode](SW_LocalMode)
   * [Command line interface](SW_CmdLine)
   * [Punch human readable tapes](SW_FontMode)
+
 * __i-Telex__
+
   * [Overview](ITelex_Overview)
   * [Sending telexes](SW_ITelex_TX)
   * [Receiving telexes](SW_ITelex_RX)
+
 * __Advanced Topics__
+
   * [Setting up a news ticker](SW_RSS-feed)
   * [Print predefined texts](SW_TextBlocks)
   * [Multiple piTelex Instances](SW_MultipleInstances)
   * [Circumvent DS-Lite restrictions](SW_DSLite)
 
-### Tools & Gadgets
+* __Tools & Gadgets__
 
   * [Acccess SD-Card from Windows](SW_WinSDcard)
   * [Show INET Address in Console](SW_ShowNetAddr)
