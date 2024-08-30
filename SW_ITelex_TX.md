@@ -6,7 +6,7 @@ If we don't want to receive telexes with this setup, we have to set the i-Telex 
 Below is the most minimal content of `telex.json`:
 
 ```JSON
-# Minimal setup for a software only i-Telex station which will only send, but not receive telexes
+# Minimal setup for a software-only i-Telex station which will only send, but not receive telexes
 {
   "devices": {
     "screen": {
@@ -49,7 +49,7 @@ If we have a teleprinter equipment connected and the teleprinter is equipped wit
   "continue_with_no_printer": false,  # wait for the teleprinter to get ready
   "wru_id": "123456 dummy d",         # our "fallback" id
   "wru_replace_always": false,        # use the fallback id only if the hardware answerback fails
-  "dial_timeout": 0                   # use instant dialing (try a user database lookup after every dialed digit)
+  "dial_timeout": 0                   
 }
 ```
 All other devices (logging, archiving a.s.o. are optional but often useful, but nevertheless not required for a "simple" i-Telex station.
