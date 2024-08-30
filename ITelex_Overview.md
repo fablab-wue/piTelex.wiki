@@ -18,5 +18,5 @@ piTelex can even be run as a software-only telex solution with device `screen` a
 But normally, a teleprinter equipment (usually including a CCU) should be connected and its functionality tested. See "Built Examples" for tested variants.
 
 Regarding software, running piTelex as an i-telex station requires some configuration entries in the configuration file (`telex.json`):
-The i-Telex device must be configured correctly and enabled. Besides that, some global entries in `telex.json` are relevant for full functionality.
+The device `i-Telex` must be configured correctly and enabled. Besides that, some global entries in `telex.json` are relevant for full functionality.
 
