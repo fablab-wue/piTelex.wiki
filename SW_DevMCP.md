@@ -12,18 +12,21 @@
 | PC Windows | OK
 | Mac | OK
 
-### Dependencies
-
-| Python<br>Module | Install | Anaconda |
-| --- | --- | --- |
-| - | ? | ?
-
-### Command Line Arguments
-
-none
 
 ### Config File Parameter
 
+Parameter|Default|Type or range|Comment
+---------|-------|-------------|-------
+devices|{}|dict|Dictionary of device-node-IDs (modules)
+errorlog_path|error_log|string|Directory path for error log
+errorlog_level|"INFO"|"NOTSET", "DEBUG",<br>"INFO", "WARN",<br>"ERROR", "CRITICAL"| verbosity of error log (see python manual)
+wru\_id|[none]|string|Software-WRU-ID
+wru\_replace\_always|false|false / true|if true, always replace Hardware-WRU by Software-WRU
+continue\_with\_no\_printer|true|false / true|if true, ignore missing / faulty printer device; if false, abort connections if teleprinter to start up
+power_off_delay|20|non-neg. int|time in seconds from end-of-conection until switching off TTY power|
+power_button_timeout|300| non-neg. int | time in seconds from switching on TTY power by means of button PT until switch off PWR|
+dial\_timeout|2.0|'+‘ / float (0.0...55.0)|idle time after last dialled digit to start dial process; <br>if  ‚+‘, „plus-dialling“ selected, <br>if ‚0‘, instant dialling is used (see [Configuration File](https://github.com/fablab-wue/piTelex/wiki/SW_ConfigJSON#dialing) )
+welcome_msg|true|false/true|if true, print the welcome msg (DateTime stamp) at connection start
 none
 
 ## Description
@@ -73,10 +76,3 @@ These are messages from different modules. To the left of the colon is the abbre
 |Terminal|Trm|
 |Twitter|Twt|
 |TwitterV2|TwtV2|
-
-
-
-
-## Implementation
-
-TODO
