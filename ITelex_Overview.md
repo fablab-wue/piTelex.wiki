@@ -10,6 +10,13 @@ i-Telex works in exactly the same way as the public TELEX network did back then.
 
 Thanks to the modular structure of the piTelex software and the wide range of options for realising the inexpensive hardware, piTelex is suitable for anyone who enjoys tinkering with electronics and is not afraid of installing and configuring software.
 
+## What is needed to set up an i-telex station with the help of piTelex?
 
+Minimum hardware requirements: a computer or SBC running piTelex under Windows, linux, MacOS, Android (even a mobile phone running Android and a python IDE is suitable).
 
+piTelex can even be run as a software-only telex solution with "screen" as the user interface, without any teleprinter hardware. 
+But normally, a teleprinter equipment (usually including a CCU) should be connected and its functionality tested. See "Built Examples" for tested variants.
+
+Regarding software, running piTelex as an i-telex station requires some configuration entries in the configuration file (`telex.json`):
+The i-Telex device must be configured correctly and enabled. Besides that, some global entries in `telex.json` are relevant for full functionality.
 
