@@ -34,7 +34,9 @@
   * [Command line interface](SW_CmdLine)
   * [Punch human readable tapes](SW_FontMode)
 * __i-Telex__
-  * tbd
+  * [Overview](ITelex_Overview)
+  * [Sending telexes](SW_ITelex_TX)
+  * [Receiving telexes](SW_ITelex_RX)
 * __Advanced Topics__
   * [Setting up a news ticker](SW_RSS-feed)
   * [Print predefined texts](SW_TextBlocks)
