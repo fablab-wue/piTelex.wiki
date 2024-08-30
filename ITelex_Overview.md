@@ -14,7 +14,7 @@ Thanks to the modular structure of the piTelex software and the wide range of op
 
 Minimum hardware requirements: a computer or SBC running piTelex under Windows, linux, MacOS, Android (even a mobile phone running Android and a python IDE is suitable).
 
-piTelex can even be run as a software-only telex solution with "screen" as the user interface, without any teleprinter hardware. 
+piTelex can even be run as a software-only telex solution with device `screen` as the user interface, without any teleprinter hardware. 
 But normally, a teleprinter equipment (usually including a CCU) should be connected and its functionality tested. See "Built Examples" for tested variants.
 
 Regarding software, running piTelex as an i-telex station requires some configuration entries in the configuration file (`telex.json`):
