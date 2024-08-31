@@ -1,6 +1,6 @@
 ## How to configure piTelex for receiving telexes
 
-Starting from the minimal configuration for a send-only-station with connected telerinter, we have to add definitions for the server part of the i-Telex device. First, we need to define a tcp port where piTelex will listen for connections. The commonly agreed standard port is tcp/2342, but any other port is ok. Please take into account that ports below 1024 cannot be accessed by "normal" user processes. 
+Starting from the minimal configuration for a send-only-station with connected telerinter, we have to add definitions for the server part of the i-Telex device. First, we need to define a tcp port where piTelex will listen for connections. The commonly agreed standard port is tcp/2342, but any other port is ok. Please take into account that ports below 1024 cannot be accessed by "normal" user processes. Depending on your local setup / your providers rules, you might have to select a different port and/or 
 
 If you have a local-only setup without internet connection, you must enter the translation between a i-telex-number and a corresponding host ip and port in a local "phonebook" which defaults to the file `userlist.csv`in the piTelex directory. Syntax examples can be found in the file `userlist_example.csv` in the documentation subdirectory of piTelex.
 
