@@ -52,4 +52,11 @@ If we have a teleprinter equipment connected and the teleprinter is equipped wit
   "dial_timeout": 0                   
 }
 ```
+
+If you have a local-only setup without internet connection, you must enter the translation between a i-telex-number and a corresponding host ip and port in a local "phonebook" which defaults to the file `userlist.csv`in the piTelex directory. Syntax examples can be found in the file `userlist_example.csv` in the documentation subdirectory of piTelex.
+
+With internet access, every dialed number will also be looked up in the central user database (TNS) and translated to the corresponding hostname/port pair. Matches in the local phonebook will however take precedence over the results of TNS queries.
+
+
+
 All other devices (logging, archiving a.s.o. are optional but often useful, but nevertheless not required for a "simple" i-Telex station.
