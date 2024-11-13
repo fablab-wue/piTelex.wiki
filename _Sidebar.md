@@ -49,6 +49,7 @@
   * [Acccess SD-Card from Windows](SW_WinSDcard)
   * [Show INET Address in Console](SW_ShowNetAddr)
   * [Off-button for RPi](SW_OffButtonRPi)
+  * [RPi undervoltage problems](SW_RPi_armboost)
   * [Manual Type Simulator](SW_HandTypeSimulator)
   * [E-Mail notification for new telex](SW_NotifyMail)
 
