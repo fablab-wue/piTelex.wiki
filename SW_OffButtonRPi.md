@@ -12,3 +12,6 @@ dtoverlay=gpio-shutdown,gpio_pin=#
 ```
 Replace '#' with the GPIO number to be used, not the pin number. The GPIO pin numbering scheme is not in numerical order; see https://www.raspberrypi.com/documentation/computers/images/GPIO-Pinout-Diagram-2.png 
 
+***
+
+Contributed by [Wolfram Henkel](https://telexforum.de/memberlist.php?mode=viewprofile&u=696) in [telexforum.de](https://telexforum.de)
