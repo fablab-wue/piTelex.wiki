@@ -2,16 +2,16 @@
 
 If your Raspberry PI under a newer Linux image does not boot through e.g. on an SEU-M card, but does so when connected to the original power supply:
 #### Error: 
-Raspi recognises undervoltage (`journalctl -f` results in ‘undervoltage...’ every few moments) and aborts booting without additional power.
+Raspi detects undervoltage (`journalctl -f` results in ‘undervoltage...’ every few moments) and aborts booting without additional power.
 With additional power supply it boots up.
 
 #### Solution: 
 Edit /boot/firmware/config.txt (`sudo nano /boot/firmware/config.txt`), search for `arm_boost=1` and change this to `arm_boost=0` 
 
 #### Cause: 
-`arm_boost=1` instructs the system to run as fast as it can. This leads to higher power consumption and to an undervoltage being recognised during booting, for example. This is particularly the case if the input voltage is below 5.2 volts.
+`arm_boost=1` instructs the system to run as fast as it can. This leads to higher power consumption and to an undervoltage being detected during booting, for example. This is particularly the case if the input voltage is below 5.2 volts.
 5 volts are provided on the SEU-M.  
-By setting `arm_boost=0`, the RPi is not forced to run at maximum speed. This significantly reduces the power consumption and provides a remedy.
+By setting `arm_boost=0`, the RPi is not forced to run at maximum speed. This significantly reduces the power consumption, so that an undervoltage error is less likely.
 
 ***
 
