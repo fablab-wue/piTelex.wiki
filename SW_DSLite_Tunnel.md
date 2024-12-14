@@ -17,7 +17,7 @@ This means that piTelex can be reached only from the local network, and only via
 
      * Add the device for the share -> raspi; Attention, check the suggested IPV6_address (last 4 groups) and correct if necessary!
 
-     * Create a new share for raspi. Since the original port 2432 on the raspi is already occupied by piTelex, we simply take another one, here for example 2343:
+     * Create a new share for raspi. Since the original port 2432 on the raspi is already occupied by piTelex, we simply take a different one, here for example 2343:
 
 
            Application: other
@@ -32,7 +32,7 @@ This means that piTelex can be reached only from the local network, and only via
 
     * Call up the share again and check and remember the computer name displayed. Under this name, the raspi can be reached from the external IPV6 network, and only at port 2343 (iptelex-proxy). For example, it is raspi.abcxyz123.myfritz.net.
 
-* Now the connection between IPV6 connections coming in via the Fritzbox on port 2343 and the IPV4-piTelex software on port 2342 must be created. For this purpose, a tunnel software is used on the raspi, which is installed with
+* Now the connection between IPV6 connections coming in via the Fritzbox on port 2343 and the IPV4-piTelex software listening on port 2342 must be created. For this purpose, a tunnel software is used on the raspi, which is installed with
 
       sudo apt install 6tunnel
 
