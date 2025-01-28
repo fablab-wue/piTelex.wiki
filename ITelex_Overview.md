@@ -20,3 +20,5 @@ But normally, a teleprinter equipment (usually including a CCU) should be connec
 Regarding software, running piTelex as an i-telex station requires some configuration entries in the configuration file (`telex.json`):
 The device `i-Telex` must be configured correctly and enabled. Besides that, some global entries in `telex.json` are relevant for full functionality.
 
+There are settings that affect the ability to [**send** a message](SW_ITelex_TX) as well as to [**receive** messages](SW_ITelex_RX) from other i-Telex stations.
+
