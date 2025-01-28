@@ -39,7 +39,7 @@
   * [Sending telexes](SW_ITelex_TX)
   * [Receiving telexes](SW_ITelex_RX)
   * [Circumvent DS-Lite restrictions](SW_DSLite)
-    * [Centralex](SW_Centralex)
+    * [Centralex](SW_DevITelexCentralex)
     * [IPv4/IPv6 Tunneling](SW_DSLite_Tunnel)
 
 * __Advanced Topics__
