@@ -38,12 +38,13 @@
   * [Overview](ITelex_Overview)
   * [Sending telexes](SW_ITelex_TX)
   * [Receiving telexes](SW_ITelex_RX)
+  * [Circumvent DS-Lite restrictions](SW_DSLite)
 
 * __Advanced Topics__
   * [Setting up a news ticker](SW_RSS-feed)
   * [Print predefined texts](SW_TextBlocks)
   * [Multiple piTelex Instances](SW_MultipleInstances)
-  * [Circumvent DS-Lite restrictions](SW_DSLite)
+  
 
 * __Tools & Gadgets__
   * [Acccess SD-Card from Windows](SW_WinSDcard)
