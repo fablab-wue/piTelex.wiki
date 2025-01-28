@@ -17,6 +17,9 @@ None
 
 None
 
+## Preconditions
+It is essential that your I-telex station has an entry in the TNS **and** that your address mode is **Dynamic IP**. See [SW_DevITelex](SW_DevITelex) for details.
+
 ## Config File Parameters
 
 | Option | Default | type / range | Description |
@@ -29,10 +32,9 @@ None
 This module enables your i-telex station to receive incoming calls from the internet even when your station misses a valid IPv4 address.
 It is part of the I-Telex Server and its configuration options go into the I-Telex section of the configuration file.
 
-## Preconditions
-It is essential that your I-telex station has an entry in the TNS **and** that your address mode is **Dynamic IP**. See [SW_DevITelex](SW_DevITelex) for details.
 
-With centralex enabled (`"centralex": true`), your I-telex station opens an outgoing connection to a centralex server. This server is equipped with an IPv4 address (required by I-Telex) and acts as a relay station. Incoming connections destined at your station will via TNS be redirected to the centralex server, which in turn forwards everything to your station via the formerly established TCP connection between your station and the centralex server. 
+
+With centralex enabled (`"centralex": true`), your I-telex station opens and holds an outgoing connection to a centralex server. This server is equipped with an IPv4 address (required by I-Telex) and acts as a relay station. Incoming connections destined at your station will via TNS be redirected to the centralex server, which in turn forwards everything to your station over the formerly established TCP connection between your station and the centralex server. 
 
 ***
 
