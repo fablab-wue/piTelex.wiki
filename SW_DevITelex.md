@@ -87,5 +87,4 @@ You will receive a confirmation message after the entry has been created; furthe
 
 > [!NOTE]
 > 1. Depending on your local network configuration, it might be necessary to "drill a hole" through your router firewall and set up a port forwarding rule for connections coming in from outside at piTelex' port to `pitelexhost:pitelexport`.
-> 1. Up to now, pi-Telex cannot cope with IPv6-addresses, an IPv4 address is mandatory for your host (or router, see above). If you only have a "DS-Lite" connection , you need to look for a way to tunnel your connections ( ... or join the team and make piTelex IPv6 aware :) 
-Look [here](https://github.com/fablab-wue/piTelex/wiki/SW_DSLite) for an idea to create such a tunnel.
+> 1. Up to now, pi-Telex cannot cope with IPv6-addresses, an IPv4 address is mandatory for your host (or router, see above). If you only have a "DS-Lite" connection , [look here for a way to circumvent these restrictions](https://github.com/fablab-wue/piTelex/wiki/SW_DSLite).
