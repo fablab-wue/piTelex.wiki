@@ -10,7 +10,7 @@ This option enables users without a public IPv4 address to participate in the i-
 >[!IMPORTANT]
 > **Luckily, piTelex now supports the Centralex protocol in (already very well working) beta test mode. It is not yet available in the master branch, but in the branch "Centralex". You are encouraged to test this version and report your experiences.**
 >
-> **Look [here](txDevITelexCentralex) for description and configuration options.**
+> **Look [here](SW_DevITelexCentralex) for description and configuration options.**
 
 ### Use tunneling software
 Because centralex is not implemented in piTelex yet, we have to find a different solution. Goal is to tunnel the piTelex IPv4 packets over an IPv6 network, i.e. encapsulate the piTelex-packets in a IPv6 transport.
