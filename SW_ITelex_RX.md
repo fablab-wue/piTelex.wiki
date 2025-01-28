@@ -43,3 +43,8 @@ Consider getting a "phonebook entry" in the TNS (german: "Teilnehmerserver"), so
 }
 ```
 All other devices (logging, archiving a.s.o.) are optional, very often useful, but nevertheless not required for a basic i-Telex station.
+
+> [!IMPORTANT]
+> i-Telex is not yet IPv6 capable. In order to receive telex messages, your piTelex station must be reachable by an IPv4 address.
+> If your ISP doesn't assign an IPv4 address to you, **DON'T PANIC!**
+> i-Telex, and also piTelex, provide [solutions to circumvent these restrictions](SW_DSLite).
