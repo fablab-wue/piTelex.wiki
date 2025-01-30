@@ -19,6 +19,7 @@ By setting `arm_boost=0`, the RPi is not forced to run at maximum speed. This si
 
 >[!IMPORTANT]
 >This workaround applies only to RPi4 oder higher (e.g. RPi400)!
+> See https://www.raspberrypi.com/documentation/computers/config_txt.html#arm_boost
 
 ***
 
