@@ -15,7 +15,7 @@ Edit /boot/firmware/config.txt (`sudo nano /boot/firmware/config.txt`), search f
 #### Cause: 
 `arm_boost=1` instructs the system to run as fast as it can. This leads to higher power consumption and to an undervoltage being detected during booting, for example. This is particularly the case if the input voltage is below 5.2 volts.
 5 volts are provided on the SEU-M.  
-By setting `arm_boost=0`, the RPi is not forced to run at maximum speed. This significantly reduces the power consumption, so that an undervoltage error is less likely.
+By setting `arm_boost=0`, the RPi is not forced to run at maximum speed. This reduces the power consumption significantly, so that an undervoltage error is less likely.
 
 >[!IMPORTANT]
 >This workaround applies only to RPi4 oder higher (e.g. RPi400)!
