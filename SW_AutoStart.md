@@ -19,6 +19,8 @@ This method installs pitelex as a system service that can be managed with `syste
         Group=pi
         WorkingDirectory=/home/pi/piTelex/
 
+> [!IMPORTANT]
+> Values for paths and usernames are correct for standard installations under RaspBerry Pi OS and user pi and must be adapted for non-standard installations.
 
   * Install the service file: 
 
