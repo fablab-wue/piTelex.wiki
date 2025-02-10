@@ -8,7 +8,7 @@ With DS-Lite, all carrier internal traffice is done via IPv6; transition to IPv4
 This option enables users without a public IPv4 address to participate in the i-Telex network. If this option is activated, the i-Telex   establishes a dedicated connection to a switching server equipped with an IPv4 address. Every incoming connection is then “forwarded” via  this server.  The switching server is also often called Centralex. 
 
 >[!IMPORTANT]
-> **Luckily, piTelex now supports the Centralex protocol in (already very well working) beta test mode. It is not yet available in the master branch, but in the branch "Centralex". You are encouraged to test this version and report your experiences.**
+> **Luckily, piTelex now supports the Centralex protocol in (already very well working) beta test mode. It is not yet available in the master branch, but in the branch "testing". You are encouraged to test this version and report your experiences.**
 >
 > **Look [here](SW_DevITelexCentralex) for description and configuration options.**
 
