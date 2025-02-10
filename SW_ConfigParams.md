@@ -56,9 +56,9 @@ ITelexSrv|number|0|positive integer|alias for tns-dynip-number, deprecated
 ITelexSrv|tns_pin|None|positive integer < 65536|PIN for dynamic IP update; set according to i-Telex administrator‘s instructions
 ITelexSrv|block_ascii|true|false/true|if true, block non-I-Telex connections (ASCII, PortScans,...) (from Rel 2023-07 on)
 ||||
-ITelexCentralex|centralex|false|true/false| if true, use the centralex protocol <br>**(BETA, branch "Centralex" only")**
-ITelexCentralex|centralex\_srv|"tlnserv2.teleprinter.net"|string|FQDN or IP-Address of centralex server <br>**(BETA, branch "Centralex" only)**
-ITelexCentralex|centralex\_port|49491|pos. integer|TCP port number of centralex service <br>**(BETA, branch "Centralex" only)**
+ITelexCentralex|centralex|false|true/false| if true, use the centralex protocol <br>**(BETA, branch "testing" only")**
+ITelexCentralex|centralex\_srv|"tlnserv2.teleprinter.net"|string|FQDN or IP-Address of centralex server <br>**(BETA, branch "testing" only)**
+ITelexCentralex|centralex\_port|49491|pos. integer|TCP port number of centralex service <br>**(BETA, branch "testing" only)**
 ||||
 Log|filename|"log.txt"|string|path to logfile
 ||||
