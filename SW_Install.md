@@ -4,6 +4,8 @@
 
 verified for Raspberry Pi OS _**bullseye**_ and _**bookworm**_
 
+>[!IMPORTANT]
+>These instructions assume that you have set the default user for `piTelex` to be "pi" (and thus have also set the default home directory  "/home/pi"). For different user names or path specs, the values must be adjusted accordingly!
 ### 1. Install the OS _(Raspberry Pi only)_:
 
 
