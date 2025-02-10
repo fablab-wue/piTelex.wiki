@@ -12,15 +12,26 @@ This method installs pitelex as a system service that can be managed with `syste
 
         $ sudo apt install screen byobu
 
-  * Look for a subdirectory `systemd`in the piTelex tree. Change to this directory and check the contents of the service file `pitelex.service`. Ths is a text file which contains some definitions for the service. For a standard Raspberry Pi OS installation, the defaults should be OK.
-    If necessary use a text editor of your choice to edit `pitelex.service` to ONLY configure in section `[Service]` the defintions:
+  * Change to the piTelex subdirectory `utils/systemd`.
+
+        $ pwd
+        /home/pi/piTelex
+        $ cd utils/systemd
+
+Check the contents of the service file `pitelex.service`. This is a text file which contains some definitions for the service. For a standard Raspberry Pi OS installation with `pi` as normal user, the defaults should be OK.
+
+If necessary use a text editor of your choice (e.g. `nano`) to edit `pitelex.service` 
+
+       $ nano pitelex.service
+
+to ONLY configure in section `[Service]` the defintions:
 
         User=pi
         Group=pi
         WorkingDirectory=/home/pi/piTelex/
 
 > [!IMPORTANT]
-> Values for paths and usernames are correct for standard installations under RaspBerry Pi OS and user pi and must be adapted for non-standard installations.
+> Values for paths and usernames are correct for standard installations under RaspBerry Pi OS and user `pi` and must be adapted for non-standard installations.
 
   * Install the service file: 
 
@@ -71,6 +82,8 @@ This method installs pitelex as a system service that can be managed with `syste
   > Inside byobu, piTelex can also be terminated using `CTRL-C`, `CTRL-C` or `<ESC>`exit`<Enter>`. The byobu session will also quit. systemd will restart everything after 10 s.
 
 ### Alternative Methods:
+>[!IMPORTANT]
+>Remember to adapt the values for user and directory if user <> 'pi' and piTelex directory <> '/home/pi/piTelex'
 
   1. **rc.local**:
      + Edit `telex.json`: disable module `screen` to avoid I/O problems
