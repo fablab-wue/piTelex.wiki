@@ -1,4 +1,6 @@
-# Device "ITelexCentralex" **(BETA, branch "Centralex" only")**
+# Module "ITelexCentralex" 
+
+##**(BETA, branch "testing" only")**
 
 ## System
 
@@ -8,14 +10,6 @@
 | PC Linux | BETA
 | PC Windows | BETA
 | Mac | ?
-
-## Dependencies
-
-None
-
-## Command Line Arguments
-
-None
 
 ## Preconditions
 It is essential that your I-telex station has an entry in the TNS **and** that your address mode is **Dynamic IP**. See [SW_DevITelex](SW_DevITelex) for details.
@@ -38,4 +32,4 @@ With centralex enabled (`"centralex": true`), your I-telex station opens and hol
 
 ***
 
-Thanks to Detlef Gerhardt for contributing this piece of software.
+Thanks to Detlef Gerhardt for contributing this fine piece of software.
