@@ -1,6 +1,6 @@
 # Module "ITelexCentralex" 
 
-## **(BETA, branch "testing" only")**
+## **(BETA, branch "testing" only)**
 
 ## System
 
@@ -12,7 +12,8 @@
 | Mac | ?
 
 ## Preconditions
-It is essential that your I-telex station has an entry in the TNS **and** that your address mode is **Dynamic IP**. See [SW_DevITelex](SW_DevITelex) for details.
+>[!IMPORTANT]
+>It is essential that your I-telex station has an entry in the TNS **and** that your address mode is **Dynamic IP**. See [SW_DevITelex](SW_DevITelex) for details.
 
 ## Config File Parameters
 
@@ -30,6 +31,8 @@ It is part of the I-Telex Server and its configuration options go into the I-Tel
 
 With centralex enabled (`"centralex": true`), your I-telex station opens and holds an outgoing connection to a centralex server. This server is equipped with an IPv4 address (required by I-Telex) and acts as a relay station. Incoming connections destined at your station will via TNS be redirected to the centralex server, which in turn forwards everything to your station over the formerly established TCP connection between your station and the centralex server. 
 
+>[!NOTE]
+>Since Centralex does not require an open TCP port for incoming connections, it also eliminates the need for port forwarding on the router, which is otherwise required.
 ***
 
 Thanks to Detlef Gerhardt for contributing this fine piece of software.
