@@ -63,7 +63,6 @@ ITelexCentralex|centralex\_port|49491|pos. integer|TCP port number of centralex 
 Log|filename|"log.txt"|string|path to logfile
 ||||
 News|newspath|"./news"|string|path to news file
-News|print\_path|false|false / true|If true, reformat newspath suitable for printing; no functionality by now due to internal affairs…
 ||||
 RPiCtrl|pin\_number\_switch|0|number|GPIO# of pin connected to number switch of CCU; if 0, use kbd dialling; use a pullup resistor 10kOhm to 3.3V
 RPiCtrl|inv\_number\_switch|true|false / true|If true, use inverted signal on pin
