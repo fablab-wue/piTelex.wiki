@@ -28,7 +28,7 @@ none
 | Param | Default | Description |
 | :--- | --- | :--- |
 | urls | ''| URLs to be monitored, one per line
-| format | '' | Formatting rules, see feedparser docomentation
+| format | '' | Formatting rules, see [feedparser documentation](https://feedparser.readthedocs.io/en/latest/common-rss-elements.html)
 
 ```JSON
     "rss" : {
