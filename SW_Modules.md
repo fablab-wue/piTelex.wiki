@@ -12,7 +12,8 @@ The following device modules are available. The links in the table lead to a mor
 | [i-Telex](SW_DevITelex) | Connect to i-Telex Net as a Client (outgoing connections)<br> and Server (incoming connections) | all | 
 | [Terminal](SW_DevTerminal) | Connect POS terminal devices | all (USB, RS232) | 
 | [KeyPad](SW_DevKeyPad)| Connect numeric keypad via USB| Linux only |
-| [News](SW_DevNews) | use the TTY as a printer for selectable RSS feeds |all|
+| [News](SW_DevNews) | use the TTY as a printer for files that show up in a directory, e.g. selectable RSS feeds |all|
+| [RSS](SW_DevRSS) | print RSS feed messages from configurable feeds (BETA)| all|
 | [IRC](SW_DevIRC) | IRC Client | all | 
 | [Twitter](SW_DevTwitter) | Twitter client |all|
 | [TwitterV2](SW_DevTwitterV2) | Twitter client, newer version | all|
