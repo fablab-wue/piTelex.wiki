@@ -4,8 +4,6 @@
 ## Description
 The news device monitors configurable URLs of RSS services for new entries and prints new entries at the teleprinter. 
 
-It is useful e.g. in conjunction with the tool [rssFileWriter.py](SW_RSS-FileWriter) from the RSS subdirectory which collects and provides printable files for the news module from configurable RSS-feeds.
-Be careful to specify the same `pathname` as for [rssFileWriter.py](SW_RSS-FileWriter). 
 
 ### System
 
