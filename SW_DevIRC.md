@@ -1,5 +1,14 @@
 # Device Module "IRC"
-TODO...
+
+>[!CAUTION]
+>This module is untested! No idea if it works...
+
+
+>[!WARNING]
+> This module is currently NOT maintained or developed.
+
+>[!NOTE]
+>Documentation still tbd...
 
 ## Module Information
 
@@ -7,10 +16,10 @@ TODO...
 
 | System | Comments |
 | --- | --- |
-| RPi | OK
-| PC Linux | OK
-| PC Windows | OK
-| Mac | OK
+| RPi | OK?
+| PC Linux | OK?
+| PC Windows | OK?
+| Mac | OK?
 
 ### Dependencies
 
@@ -25,12 +34,14 @@ TODO
 
 | Param | Default | Description |
 | :--- | --- | :--- |
-| channel | 'server:channel'
+| irc_server | irc.nerd2nerg.org| 
+| irc_port| 6697|
+| irc_channel| #tctesting| 
+| irc_nick| telextest| nickname
+| directed_only | False
 
 ## Description
 
-TODO
+This is an IRC Client module for `piTelex`. Status and functionality unknown.
 
-## Implementation
-
-TODO
+#### Maintainer wanted :-)
