@@ -15,9 +15,9 @@ The following device modules are available. The links in the table lead to a mor
 | [News](SW_DevNews) | use the TTY as a printer for files that show up in a directory, e.g. selectable RSS feeds |all|
 | [RSS](SW_DevRSS) | print RSS feed messages from configurable feeds (BETA)| all|
 | [IRC](SW_DevIRC) | IRC Client | all | 
-| [Twitter](SW_DevTwitter) | Twitter client |all|
-| [TwitterV2](SW_DevTwitterV2) | Twitter client, newer version | all|
-| [Eliza](SW_DevEliza) | Chat with a fun therapist | all |
+| [Twitter](SW_DevTwitter) | Twitter client (discontinued)|all|
+| [TwitterV2](SW_DevTwitterV2) | Twitter client, newer version (discontinued)| all|
+| [Eliza](SW_DevEliza) | Chat with a fun therapist (discontinued) | all |
 | [Log](SW_DevLog) | Log to file | all |
 | [Archive](SW_DevArchive) |save prettyprint copy of all in/outgoing messages | all |
 | CLI| Small command line interface for screen <br>mostly for debugging, see under [Screen](SW_DevScreen)|all|
