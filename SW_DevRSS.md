@@ -42,6 +42,3 @@ none
     }
 ```
 
-## Implementation
-
-TODO: Better formatting of messages (lineup...)
