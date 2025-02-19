@@ -95,4 +95,4 @@ You will receive a confirmation message after the entry has been created; furthe
 >
 > #### Centralex protocol 
 >
-> 1. Up to now, pi-Telex cannot cope with IPv6-addresses; an IPv4 address is mandatory for your host (or router, see above). If you only have a "DS-Lite" connection , you should consider using the centralex protocol. For details on centralex, [look here](https://github.com/fablab-wue/piTelex/wiki/SW_ITelexCentralex).
+> 1. Up to now, pi-Telex cannot cope with IPv6-addresses; an IPv4 address is mandatory for your host (or router, see above). If you only have a "DS-Lite" connection , you should consider using the centralex protocol. For details on centralex, [look here](https://github.com/fablab-wue/piTelex/wiki/SW_DevITelexCentralex).
