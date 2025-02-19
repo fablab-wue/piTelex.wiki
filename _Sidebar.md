@@ -44,7 +44,7 @@
 
 * __Advanced Topics__
   * [Setting up a news ticker via News device](SW_RSS-feed)
-  * [Setting up a news ticker via RSS device](SW_RSS)
+  * [Setting up a news ticker via RSS device](SW_DevRSS)
   * [Print predefined texts](SW_TextBlocks)
   * [Multiple piTelex Instances](SW_MultipleInstances)
   
