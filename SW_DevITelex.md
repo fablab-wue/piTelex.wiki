@@ -27,13 +27,15 @@ ITelexClient|tns\_port|11811|number|TCP port number of tns\_host (tns=“TeilNeh
 ITelexClient|userlist|"userlist.csv"|string|filename of file containing speed dials, syntax see userlist_example.csv
 ||||
 ITelexSrv|port|2342|1024 ... 65535|TCP port number (ports <1024 are privileged and not accessible for normal users)
+ITelexSrv|local_port|2342|1024 ... 65535|local TCP port number (either use `port`or a combination of `local_port`and `public_port`)
+ITelexSrv|public_port|2342|1024 ... 65535|TCP port number on the router (either use `port`or a combination of `local_port`and `public_port`)
 ITelexSrv|tns_dynip_number|0|positive integer|Initially 0 (disable dynamic IP update). Set to own i-Telex calling number to enable dynamic IP update – must be agreed on with i-Telex administrators.
 ITelexSrv|tns_pin|None|positive integer < 65536|PIN for dynamic IP update; set according to i-Telex administrator‘s instructions
 ITelex|tns_srv|<defaults>|list of FQDNs,IPV4-addresses| specify tns-hosts to use, should normally be left at the built in values, use for debugging purposes only|
 ITelexSrv|block_ascii|true|false/true|if true, block non-I-Telex connections (ASCII, PortScans,...)
-ITelexSrv|centralex|false|true/false| if true, use the centralex protocol <br>(betatest, branch "testing" only)
-ITelexSrv|centralex\_srv|"tlnserv2.teleprinter.net"|string|FQDN or IP-Address of centralex server <br>(betatest, branch "testing" only)
-ITelexSrv|centralex\_port|49491|pos. integer|TCP port number of centralex service<br>(betatest, branch "testing" only)
+ITelexCentralex|centralex|false|true/false| if true, use the centralex protocol <br>(betatest, branch "testing" only)
+ITelexCentralex|centralex\_srv|"tlnserv2.teleprinter.net"|string|FQDN or IP-Address of centralex server <br>(betatest, branch "testing" only)
+ITelexCentralex|centralex\_port|49491|pos. integer|TCP port number of centralex service<br>(betatest, branch "testing" only)
 
 ## Description
 The i-Telex device modules allow for connection to other TTYs using the i-Telex-protocol. For detailed information on i-Telex see https://www.i-telex.net.
@@ -90,4 +92,4 @@ You will receive a confirmation message after the entry has been created; furthe
 
 > [!NOTE]
 > 1. Depending on your local network configuration, it might be necessary to "drill a hole" through your router firewall and set up a port forwarding rule for connections coming in from outside at piTelex' port to `pitelexhost:pitelexport`.
-> 1. Up to now, pi-Telex cannot cope with IPv6-addresses; an IPv4 address is mandatory for your host (or router, see above). If you only have a "DS-Lite" connection , you should consider using the centralex protocol. For details on centralex and other possibilities to circumvent DS-Lite restrictions, [look here](https://github.com/fablab-wue/piTelex/wiki/SW_DSLite).
+> 1. Up to now, pi-Telex cannot cope with IPv6-addresses; an IPv4 address is mandatory for your host (or router, see above). If you only have a "DS-Lite" connection , you should consider using the centralex protocol. For details on centralex, [look here](https://github.com/fablab-wue/piTelex/wiki/SW_DSLite).
