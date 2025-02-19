@@ -77,8 +77,8 @@ You will receive a confirmation message after the entry has been created; furthe
 
 
 
-
-#### Dynamic addresses are supported via `tns_dynip_number` but must be agreed on with and configured by the TNS admins. 
+>[!Note]
+>#### Dynamic addresses are supported via `tns_dynip_number` but must be agreed on with and configured by the TNS admins. 
 
 > [!WARNING]
 > **Do not touch the setting `tns_dynip_number: 0` in `telex.json` without authorization by the TNS admins!**
