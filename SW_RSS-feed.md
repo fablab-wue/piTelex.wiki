@@ -16,9 +16,9 @@ In order to use your setup as a news ticker, you have to configure two software 
 ### RSS reader
 
 The [RSS reader](SW_RSS-FileWriter) reads messages from RSS-feed URL's, formats them to a TTY-compliant format and stores the result to a file. <br>
-`...piTelex/RSS-feed/newsfeeds.cfg` is the default configuration file. Change to this directory and specify the feeds to monitor:
+`...piTelex/utils/RSS-feed/newsfeeds.cfg` is the default configuration file. Change to this directory and specify the feeds to monitor:
     
-    $ cd RSS-feed
+    $ cd utils/RSS-feed
     $ nano newsfeeds.cfg
 
 
@@ -38,7 +38,7 @@ Example:
 <!--
 Now have a look at the script file `rss-feed` and check the variables in the top lines:
 
-    RSSROOT=/home/pi/piTelex/RSS-feed
+    RSSROOT=/home/pi/piTelex/utils/RSS-feed
     NEWS=$RSSROOT/news
     LOG=$NEWS/log
     LINELENGTH=65
@@ -69,7 +69,7 @@ managed by piTelex' module [News](SW_DevNews). It must be enabled in `telex.json
     "news": {
       "type": "news",
       "enable": true,
-      "newspath": "/home/pi/piTelex/RSS-feed/news/"
+      "newspath": "/home/pi/piTelex/utils/RSS-feed/news/"
     },
 ```
 
