@@ -33,6 +33,8 @@ With centralex enabled (`"centralex": true`), your I-telex station opens and hol
 
 >[!NOTE]
 >Since Centralex does not require an open TCP port for incoming connections, it also eliminates the need for port forwarding on the router, which is otherwise required.
+>
+> Port numbers specified in the configuration file will be ignored if centralex is enabled.
 ***
 
 Thanks to Detlef Gerhardt for contributing this fine piece of software.
