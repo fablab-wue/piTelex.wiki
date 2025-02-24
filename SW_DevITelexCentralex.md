@@ -13,7 +13,7 @@
 
 ## Preconditions
 >[!IMPORTANT]
->It is essential that your I-telex station has an entry in the TNS **and** that your address mode is **Dynamic IP**. See [SW_DevITelex](SW_DevITelex) for details.
+>It is essential that your i-Telex station has an entry in the TNS **and** that your address mode is **Dynamic IP**. See [SW_DevITelex](SW_DevITelex) for details.
 
 ## Config File Parameters
 
@@ -24,7 +24,7 @@
 |centralex\_port|49491|pos. integer|TCP port number of centralex service
 
 ## Description
-This module enables your i-telex station to use the i-Telex Centralex server and receive incoming calls from the internet even when your station
+This module enables your i-Telex station to use the i-Telex Centralex server and receive incoming calls from the internet even when your station
 misses a valid IPv4 address.
 It is part of the i-Telex Server module and its configuration options go into the i-Telex section of the configuration file.
 
