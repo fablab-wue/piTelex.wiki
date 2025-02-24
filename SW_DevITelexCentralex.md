@@ -21,7 +21,7 @@
 |:----------|:--------|:-------------|:------------|
 |centralex|false|true/false| if true, use the centralex protocol 
 |centralex\_srv|"tlnserv2.teleprinter.net"|string|FQDN or IP-Address of centralex server 
-|centralex\_port|49491|pos. integer|TCP port number of centralex service
+|centralex\_port|49491|pos. integer|TCP port number of Centralex service
 
 ## Description
 This module enables your i-Telex station to use the i-Telex Centralex server and receive incoming calls from the internet even when your station
