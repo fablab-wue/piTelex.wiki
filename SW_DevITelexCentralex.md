@@ -30,7 +30,7 @@ It is part of the i-Telex Server module and its configuration options go into th
 
 
 
-With Centralex enabled (`"centralex": true`), your i-telex station opens and holds an outgoing connection to a Centralex server. This server is equipped with an IPv4 address (required by i-Telex) and acts as a relay station. Incoming connections destined at your station will be redirected via TNS to the Centralex server, which in turn forwards everything to your station over the formerly established TCP connection between your station and the Centralex server. 
+With Centralex enabled (`"centralex": true`), your i-Telex station opens and holds an outgoing connection to a Centralex server. This server is equipped with an IPv4 address (required by i-Telex) and acts as a relay station. Incoming connections destined at your station will be redirected via TNS to the Centralex server, which in turn forwards everything to your station over the formerly established TCP connection between your station and the Centralex server. 
 
 >[!NOTE]
 >Since Centralex does not require an open TCP port for incoming connections, it also eliminates the need for port forwarding on the router, which is otherwise required.
