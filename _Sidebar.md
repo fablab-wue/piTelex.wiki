@@ -1,6 +1,6 @@
 <img src="img/piTelexLogo80.png" width="80px">
 
-## [PiTelex Wiki Start Page](Home)
+## [piTelex Wiki Start Page](Home)
 
 ### Hardware
 
