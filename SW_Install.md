@@ -5,7 +5,12 @@
 verified for Raspberry Pi OS _**bullseye**_ and _**bookworm**_
 
 >[!IMPORTANT]
->These instructions assume that you have set the default user for `piTelex` to be "pi" (and thus have also set the default home directory  "/home/pi"). For different user names or path specs, the values must be adjusted accordingly!
+>These instructions assume that you have set the default user for `piTelex` to be 
+>          `pi` 
+>and thus have also set the default home directory  
+>          `/home/pi`. 
+>For different user names or path specs, the values must be adjusted accordingly!
+
 ### 1. Install the OS _(Raspberry Pi only)_:
 
 
@@ -22,7 +27,7 @@ See [here](SW_imager) for details.
 
      * windows systems: use e.g. program `putty` as terminal software for logging in via ssh
 
-     Use `<hostname>` and `<user>` as well as the password as configured at flashing time.
+     Use `<hostname>` and `<user>` as well as the password as configured at flashing time (default user is `pi`, see above).
 
 
   * **Set Raspberry Options**
@@ -97,6 +102,13 @@ See [here](SW_imager) for details.
 >More specific piTelex modules may require further python packages which are listed on the resp. [module page](https://github.com/fablab-wue/piTelex/wiki/SW_Modules).
 
 ### 5. Download and install `piTelex`
+There are two methods to download and install the piTelex software.
+
+* **Github** provides access to the development repositories of piTelex. Here you can obtain the newest versions of piTelex, but on the other hand, there is a (small) risk to download also the latest bugs :-)
+
+* **Release Archives** are statically packed and tested snaphots of the github repository. This ensures a definite software version which only contains the well known bugs :-)
+
+Decide for yourself...
 
 #### a) Using git
 
@@ -118,21 +130,34 @@ See [here](SW_imager) for details.
     
 * Download the desired zip- or tar.gz-Archive from https://github.com/fablab-wue/piTelex/releases and extract it to the home directory of user pi:
 
-         $ cd; unzip /path/to/<releasefile.zip> 
+         $ cd
+         $ wget https://github.com/fablab-wue/piTelex/archive/refs/tags/<release>.zip
+         $ unzip <release>.zip> 
 
   --or--
 
-         $ cd; tar xfvz /path/to/<releasefile>.tar.gz
+         $ cd
+         $ wget https://github.com/fablab-wue/piTelex/archive/refs/tags/<release>.tar.gz
+         $ tar xfvz <release>.tar.gz
+
+  where \<release\> is \<year\>-\<month\>, e.g. "2025-02".
 
   This ends up  with a subdirectory `piTelex-<release>` containing the complete piTelex software.
 
-* Rename `piTelex-<release>` to `piTelex` or put a link to it:
+* Rename `piTelex-<release>` to `piTelex` or put a symbolic link to it:
 
         $ mv piTelex-<release> piTelex
 
   --or--
 
         $ ln -s piTelex-<release> piTelex
+
+>[!NOTE]
+>Renaming or linking is not mandatory, but all standard instructions assume that the piTelex software is located in the directory `$HOME/piTelex`. If you choose not to rename or link, you must ensure that you adjust the path details where necessary.
+
+>[!NOTE]
+> Putting a link is preferred over renaming, because it allows you to hold different releases under your home directory and to activate a certain release by linking it to "piTelex".
+
 
 ### 6. Finalize the installation
 
@@ -152,18 +177,13 @@ See [here](SW_imager) for details.
 
     **Don't give up :-)**
 
-    Chances are that piTelex' configuration still doesn't meet your hardware environment. You may try to select the correct mode by specifying [command line arguments](SW_ConfigCmdLine), but really fine grained control can only be achieved by editing the [configuration file](SW_ConfigJSON) to reflect your needs. Now it's time to read the pages about the [Configuration](SW_Config) of your system in detail. If the trouble persists, consult the [Debugging section](SW_DebugLog) for further tips. 
+    Chances are that piTelex' configuration still doesn't meet your environment. You may try to select the correct mode by specifying [command line arguments](SW_ConfigCmdLine), but really fine grained control can only be achieved by editing the [configuration file](SW_ConfigJSON) to reflect your needs. Now it's time to read the pages about the [Configuration](SW_Config) of your system in detail. 
 
-    In the meantime you may
+    You can take the actual configuration file `telex.json` as a starting point and develop it to your needs. Another approach is to [let piTelex generate a stripped down initial version](https://github.com/fablab-wue/piTelex/wiki/SW_ConfigInitial) of telex.json (which also needs fine tuning, but might reflect your needs more closely right from the start).
 
-* Stop piTelex with Ctrl-C (possibly twice) or by entering `<ESC>`exit`<Enter>`
+    If the trouble persists, consult the [Debugging section](SW_DebugLog) for further tips. 
+    In the meantime you may stop piTelex with Ctrl-C (possibly twice) or by entering `<ESC>`exit`<Enter>`
 
-
-> [!Note] 
-> Remember to restart `telex.py` after changes have been made to the configuration file.
-
-
-***
 
 
 ## PC-Windows
@@ -209,8 +229,4 @@ See [here](SW_imager) for details.
  In the meantime you may
 
   * Stop piTelex with Ctrl-C (possibly twice) or by entering `<ESC>`exit`<Enter>`
-
-
-> [!Note]
-> Remember to restart `telex.py` after changes have been made to the configuration file.
 
