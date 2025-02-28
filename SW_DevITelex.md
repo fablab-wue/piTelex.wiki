@@ -69,18 +69,23 @@ and include the following information:
 * your telex id (answerback) (e.g. **123456 mytelex d**)
 * Desired subscriber number (at least five digits; should be the first part of your telex id, if possible)
 * machine type (e.g. "Siemens T100")
-* IP-address and port of your piTelex system
+* IPv4 address and port of your piTelex system (or address:port of your router, if piTelex is behind it)
 * address mode (static, dynamic), see below
 
 You will receive a confirmation message after the entry has been created; furthermore, your telex station will be listed and searchable at 
 [http://tlnserv.teleprinter.net/](http://tlnserv.teleprinter.net/), together with all other i-Telex participants.
 
+>[!NOTE]
+> Depending on your local network configuration, it might be necessary to "drill a hole" through your router firewall and set up a port forwarding rule for connections coming in from outside at piTelex' port to `pitelexhost:pitelexport`.
 
+>[!TIP]
+> #### Centralex protocol 
+>
+> Up to now, pi-Telex cannot cope with IPv6-addresses; an IPv4 address is mandatory for your host (or router, see above). If you only have a "DS-Lite" connection , you should consider using the centralex protocol. For details on centralex, [look here](https://github.com/fablab-wue/piTelex/wiki/SW_DevITelexCentralex).
 
->[!Note]
->#### Dynamic addresses are supported via `tns_dynip_number` but must be agreed on with and configured by the TNS admins. 
-
-> [!WARNING]
+> [!CAUTION]
+> **Dynamic addresses are supported via `tns_dynip_number` but must be agreed on with and configured by the TNS admins.**
+>
 > **Do not touch the setting `tns_dynip_number: 0` in `telex.json` without authorization by the TNS admins!**
 >
 > Setting tns_dynip_number to anything but 0 will enable dynamic IP updates with i-Telex TNS (Teilnehmerserver, Subscriber Server).
@@ -90,9 +95,3 @@ You will receive a confirmation message after the entry has been created; furthe
 > * you've chosen dynamic IP update and told i-Telex administrators so, and
 > * you've set your `tns_pin: <11111>` properly.
 
-> [!NOTE]
-> 1. Depending on your local network configuration, it might be necessary to "drill a hole" through your router firewall and set up a port forwarding rule for connections coming in from outside at piTelex' port to `pitelexhost:pitelexport`.
->
-> #### Centralex protocol 
->
-> 1. Up to now, pi-Telex cannot cope with IPv6-addresses; an IPv4 address is mandatory for your host (or router, see above). If you only have a "DS-Lite" connection , you should consider using the centralex protocol. For details on centralex, [look here](https://github.com/fablab-wue/piTelex/wiki/SW_DevITelexCentralex).
