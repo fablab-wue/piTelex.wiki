@@ -7,15 +7,29 @@ If piTelex refuses to work properly, it is generally a good idea to use the logg
 ### Check the config file for errors
 
 A common reason for a malfunction are syntax errors in the config file (`telex.json` by default).
-* Check exactly the correct bracket pairings! Often the first opening bracket (just before "devices") got deleted by accident.
-* Also make sure that entries within a bracket pair must be separated by a comma except the last one which is followed immediately by the closing bracket. This applies to all nesting levels!
-* strings must be enclosed in quotes, numbers and logical values `true`, `false` not. E.g.
+* Check exactly the correct **bracket pairings**! Often the first opening bracket (just before "devices") got deleted by accident.
+* Also make sure that **entries** within a bracket pair **must be separated by a comma** except the last one which is followed immediately by the closing bracket. This applies to all nesting levels!
+
+```JSON
+      "section_one": {
+            "entry_one": "value",            # comma separated entries
+            "last_entry_in_section": "value" # no comma after last entry before closing bracket
+      },                                     # comma separated sections
+      "section_two": {
+            ....
+      },                                     # comma separated sections
+      "last_section": {
+            ....
+      }                                      # no comma after last section
+```
+
+* **option names and strings must be enclosed in quotes**, numbers and logical values `true`, `false` not. E.g.
 
       "option_name" : "String",
       "option_number": 12345,
       "option_bool" : true 
 
-Also take into account that misspelled option names are slightly ignored - without warning or error message. If you set
+Also take into account that **misspelled option names are slightly ignored** - without warning or error message. If you set
 
      "baudrat" : 100,
 
@@ -34,11 +48,12 @@ piTelex will discard the line and silently use the default baud rate of 50Bd wit
 If piTelex throws error messages after initial installation, check the following items:
 
 * Try to generate a tailored `telex.json` according to the [Configuration Guide](SW_ConfigInitial). Be sure to call `telex.py` from the directory it lives in; this directory must also contain the actual `telex.json` by default. If location or name of your configuration file differs from this default, you must specify it by the cmdline arg 
-`-c <path-to-cfg-file>`.
+
+     `./telex.py -c <path-to-cfg-file>`.
 
 * Chances are that the default (file and directory) paths in the default `telex.json` and even in your newly generated configuration file do not meet your local environment. Be sure to adapt them to your needs: edit the file by hand.
 
-* Some device modules require additional python modules to be available. These are documented in the module's source code, in this wiki's module description and also in the full blown examples for `telex.json`. Take care to have all of these modules properly installed.
+* Some device modules require additional python modules to be installed. These are documented in the module's source code, in this wiki's module description and also in the full blown examples for `telex.json`. Take care to have all of these modules properly installed.
 
 * Depending on your OS and distribution, there are several ways to install python modules:
 
