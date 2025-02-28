@@ -26,7 +26,7 @@
 ## Description
 This module enables your i-Telex station to use the i-Telex Centralex server and receive incoming calls from the internet even when your station
 misses a valid IPv4 address.
-It is part of the i-Telex Server module and its configuration options go into the i-Telex section of the configuration file.
+It is a special variant of the i-Telex Server module and its configuration options go into the i-Telex section of the configuration file.
 
 
 
