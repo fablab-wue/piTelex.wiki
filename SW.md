@@ -11,7 +11,7 @@ The software is built up from modules which serve different tasks. Besides the c
 * The first group is needed to connect to the physical typewriter via it's individual transmission protocol. These are:
     * [CH340TTY](SW_DevCH340TTY) to connect a TTY using TW39 protocol via USB-Adapter with CH340 chip  
     * [RPiTTY](SW_DevRPiTTY) to connect a TTY using TW39 or V.10 protocol via Raspberry Pi and GPIO lines
-    * [ED1000](SW_DevED1000) to connect a TTY using ED1000 protocol
+    * [ED1000](SW_DevED1000) to connect a TTY using ED1000 protocol via SoundCard
     * [terminal](SW_DevTerminal) to connect POS devices
 
 Each piTelex installation must enable one of these modules in order to communicate with the TTY. Depending on the TTY type, it is also necessary to build a matching hardware interface between piTelex and the TTY. Details can be found in the [hardware section](https://github.com/fablab-wue/piTelex/wiki/HW) of the wiki.
