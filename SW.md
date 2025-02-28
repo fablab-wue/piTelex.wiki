@@ -14,7 +14,7 @@ The software is built up from modules which serve different tasks. Besides the c
     * [ED1000](SW_DevED1000) to connect a TTY using ED1000 protocol
     * [terminal](SW_DevTerminal) to connect POS devices
 
-Each piTelex installation must enable one of these modules in order to communicate with the TTY.
+Each piTelex installation must enable one of these modules in order to communicate with the TTY. Depending on the TTY type, it is also necessary to build a matching hardware interface between piTelex and the TTY. Details can be found in the [hardware section](https://github.com/fablab-wue/piTelex/wiki/HW) of the wiki.
 
 * The second group establishes connections to "the outside world":
     * [Screen](SW_DevScreen) Allows bidirectional typing and control of the TTY from a computer's terminal screen 
@@ -32,6 +32,10 @@ For an i-Telex station, usually at least `Screen`, `ITelexSrv`, `ITelexClient` a
     * [Log](SW_DevLog) provides logging to a file
     * [Archive](SW_DevArchive) to archive all incoming and outgoing messages in a separate subdirectory
     * ...
+
+The main program `telex.py` starts and coordinates the software modules as configured in the configuration file and by commandline arguments.
+
+How to install the software on different platforms is explained in the [software section](https://github.com/fablab-wue/piTelex/wiki/SW) of the wiki.
 
 How to enable or disable modules and configure their properties is described in section [Configuration](SW_Config).
 
