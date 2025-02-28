@@ -22,7 +22,7 @@ Each piTelex installation must enable one of these modules in order to communica
     * [ITelexSrv](SW_DevITelexSrv): Server for i-Telex and Telnet protocol (for incoming i-Telex connections)
     * [News](SW_DevNews) to connect to RSS servers and print selected RSS-feeds
     * [IRC](SW_DevIRC) to connect to IRC servers
-    * [Twitter](SW_DevTwitter) to handle twitter channels
+<!--    * [Twitter](SW_DevTwitter) to handle twitter channels -->
 
 At least one of them must be enabled; depending on your needs you may enable additional modules.  
 For an i-Telex station, usually at least `Screen`, `ITelexSrv`, `ITelexClient` are needed
@@ -31,6 +31,7 @@ For an i-Telex station, usually at least `Screen`, `ITelexSrv`, `ITelexClient` a
     * [Eliza](SW_DevEliza) a fun therapist which poses questions and handles answers in a funny(?) manner
     * [Log](SW_DevLog) provides logging to a file
     * [Archive](SW_DevArchive) to archive all incoming and outgoing messages in a separate subdirectory
+    * ...
 
 How to enable or disable modules and configure their properties is described in section [Configuration](SW_Config).
 
