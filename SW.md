@@ -20,7 +20,8 @@ Each piTelex installation must enable one of these modules in order to communica
     * [Screen](SW_DevScreen) Allows bidirectional typing and control of the TTY from a computer's terminal screen 
     * [ITelexClient](SW_DevITelexClient): Client for i-Telex protocol (needed for outgoing i-Telex connections)
     * [ITelexSrv](SW_DevITelexSrv): Server for i-Telex and Telnet protocol (for incoming i-Telex connections)
-    * [News](SW_DevNews) to connect to RSS servers and print selected RSS-feeds
+    * [News](SW_DevNews) to print files provided by third party software, e.g. RSS-feeds
+    * [RSS](SW_DevRSS) is a compact client to print messages from RSS channels
     * [IRC](SW_DevIRC) to connect to IRC servers
 <!--    * [Twitter](SW_DevTwitter) to handle twitter channels -->
 
