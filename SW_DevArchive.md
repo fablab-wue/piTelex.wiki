@@ -44,7 +44,28 @@ in a human friendly form.
 
 
 
+>[!IMPORTANT]
+> The information below is only valid for branch `testing`!
 
-## Implementation
+### Sending an e-mail notification every time a telex arrives
+You can advise piTelex to send all incoming messages by e-mail to a configurable e-mail-account. This is a handy feature if you want to read your telexes from elsewhere. Therefore, the archive device must be enabled and sending mails must be configured. The  code snippet below shows the necessary entries in the configuration file.
 
-TODO
+```JSON
+    "archive": {
+      "type": "archive",
+      "enable": true,
+      "path": "./archive/",                             # where to store archived messages
+      "send_email": true,    				# notify via email when a telex has arrived
+      "recipient": "recipient@targetdomain.domain"      # E-Mail address of recipient
+      # now some data of mailaccount to use
+      "email_sender": "sendername@provider.domain",     # E-Mail address of sender
+      "smtp_server": "smtp.mailserver.org",             # FQDN or IP of mailserver
+      "smtp_port": 587,					# TCP port at mailserver (often 25, 465, 587)
+      "smtp_user": "username",		                # username at mail server
+      "smtp_password": "VeryVerySecret",	        # password for username
+    }
+  },
+```
+>[!IMPORTANT]
+>This feature is only available in branch `testing` and is still BETA. 
+>For other branches, a similar functionality is described in https://github.com/fablab-wue/piTelex/wiki/SW_NotifyMail
