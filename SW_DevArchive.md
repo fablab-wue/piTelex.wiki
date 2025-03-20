@@ -23,9 +23,16 @@ Example: telex.py -A
 
 ### Config File Parameter
 
-| Param | Default | Description |
-| :--- | --- | :--- |
-| path | './' | directory for archived files, either absolute or relative to piTelex' directory
+| Param | Default | Type or range| Description |
+| :--- | --- | :--- | :--- |
+|path|"archive"|string|path to archive directory
+|send_email|false|false / true|notify via email when a telex has arrived<br>**(BETA, branch "testing" only")**
+|recipient|none|string|E-Mail address of recipient<br>**(BETA, branch "testing" only")**
+|email_sender|none|string|E-Mail address of sender<br>**(BETA, branch "testing" only")**
+|smtp_server|none|string|FQDN or IP of mailserver<br>**(BETA, branch "testing" only")**
+|smtp_port| 587|pos. integer|TCP port at mailserver (often 25, 465, 587)<br>**(BETA, branch "testing" only")**
+|smtp_user|none|string|username at mail server<br>**(BETA, branch "testing" only")**
+|smtp_password|none|string|password for username<br>**(BETA, branch "testing" only")**
 
 ## Description
 
