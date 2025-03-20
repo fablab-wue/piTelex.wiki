@@ -4,8 +4,11 @@
 
 Sometimes a new telex may arrive on one of the teleprinters without you noticing it. For example, because the teleprinters are in the basement due to noise or because you are not at home but on the road or in the office.
 This small script informs you by e-mail about new telexes and optionally also provides the content of the telex.
-
 It works under Debian-based linux distributions.
+
+
+>[!TIP]
+>For users of the branch `testing`, this functionality is now embedded in piTelex itself. No additional script is needed in this case. See the documentation of the device [`Archive`](https://github.com/fablab-wue/piTelex/wiki/SW_DevArchive) for detailed description.
 
 ### Prerequisites
 
