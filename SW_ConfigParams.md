@@ -15,7 +15,7 @@ Module|Parameter|Default|Type or range|Comment
 (Global)|dial\_timeout|2.0|'+‘ / float (0.0...55.0)|idle time after last dialled digit to start dial process; <br>if  ‚+‘, „plus-dialling“ selected, <br>if ‚0‘, instant dialling is used (see [Configuration File](https://github.com/fablab-wue/piTelex/wiki/SW_ConfigJSON#dialing) )
 (Global)|welcome_msg|true|false/true|if true, print the welcome msg (DateTime stamp) at connection start
 ||||
-Archive|path|"archive"|string|path to archive directory<br>**(BETA, branch "testing" only")**
+Archive|path|"archive"|string|path to archive directory
 Archive|send_email|false|false / true|notify via email when a telex has arrived<br>**(BETA, branch "testing" only")**
 Archive|recipient|none|string|E-Mail address of recipient<br>**(BETA, branch "testing" only")**
 Archive|email_sender|none|string|E-Mail address of sender<br>**(BETA, branch "testing" only")**
