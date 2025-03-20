@@ -15,7 +15,14 @@ Module|Parameter|Default|Type or range|Comment
 (Global)|dial\_timeout|2.0|'+‘ / float (0.0...55.0)|idle time after last dialled digit to start dial process; <br>if  ‚+‘, „plus-dialling“ selected, <br>if ‚0‘, instant dialling is used (see [Configuration File](https://github.com/fablab-wue/piTelex/wiki/SW_ConfigJSON#dialing) )
 (Global)|welcome_msg|true|false/true|if true, print the welcome msg (DateTime stamp) at connection start
 ||||
-Archive|path|"archive"|string|path to archive directory
+Archive|path|"archive"|string|path to archive directory<br>**(BETA, branch "testing" only")**
+Archive|send_email|false|false / true|notify via email when a telex has arrived<br>**(BETA, branch "testing" only")**
+Archive|recipient|none|string|E-Mail address of recipient<br>**(BETA, branch "testing" only")**
+Archive|email_sender|none|string|E-Mail address of sender<br>**(BETA, branch "testing" only")**
+Archive|smtp_server|none|string|FQDN or IP of mailserver<br>**(BETA, branch "testing" only")**
+Archive|smtp_port| 587|pos. integer|TCP port at mailserver (often 25, 465, 587)<br>**(BETA, branch "testing" only")**
+Archive|smtp_user|none|string|username at mail server<br>**(BETA, branch "testing" only")**
+Archive|smtp_password|none|string|password for username<br>**(BETA, branch "testing" only")**
 ||||
 CH340TTY|mode    | "TW39" | "TW39", "TWM", "V10", "EDS" |"TW39": Number Switch Dial<br>"TWM" : keypad Dial, "V10" : FS200/Fs220 mode<br>"EDS" :|
 CH340TTY|portname|"/dev/ttyUSB0"|string|serial port used
@@ -144,6 +151,7 @@ Terminal|show\_BuZi|true|false / true|If true, show special characters for Bu / 
 Terminal|show\_ctrl|true|false / true|if true, show control sequences on terminal
 Terminal|show\_info|false|false / true|if true, show additional info on terminal
 ||||
+<!--
 Twitter|consumer\_key|||?
 Twitter|consumer\_secret|||?
 Twitter|access\_token\_key|||?
@@ -161,4 +169,4 @@ TwitterV2|access_token|none|string|
 TwitterV2|access_token_secret|none|string|
 TwitterV2|bearer_token|none|string|
 TwitterV2|user_mentions|none|string| 
-
+-->
