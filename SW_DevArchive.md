@@ -69,9 +69,8 @@ You can advise piTelex to send all incoming messages by e-mail to a configurable
       "smtp_server": "smtp.mailserver.org",             # FQDN or IP of mailserver
       "smtp_port": 587,					# TCP port at mailserver (often 25, 465, 587)
       "smtp_user": "username",		                # username at mail server
-      "smtp_password": "VeryVerySecret",	        # password for username
+      "smtp_password": "VeryVerySecret"	                # password for username
     }
-  },
 ```
 >[!IMPORTANT]
 >This feature is only available in branch `testing` and is still BETA. 
