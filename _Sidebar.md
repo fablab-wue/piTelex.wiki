@@ -56,6 +56,7 @@
   * [RPi undervoltage problems](SW_RPi_armboost)
   * [Manual Type Simulator](SW_HandTypeSimulator)
   * [E-Mail notification for new telex](SW_NotifyMail)
+  * [Automatic translation of incoming messages](SW_DevBabelfish)
 
 ### Build Examples
 
