@@ -25,7 +25,7 @@ Several software modules provide connection with other [i-Telex](https://www.i-t
 | RPi | CH340 USB-Serial-Adapter TTL<br>+ [I-Loop-Electronic](HW_ILoop) | [TW39](P_TW39) | [CH340TTY](SW_DevCH340TTY) | for mechanical teletypes
 | RPi  | GPIO on RPi<br>+ [I-Loop-Electronic](HW_ILoop) | [TW39](P_TW39) | [RPiTTY](SW_DevRPiTTY) | for mechanical teletypes
 | PC-Linux,<br>PC-Windows | CH340 USB-Serial-Adapter V.24<br>+ [V.10-Cable](HW_V10) | V.10 | [CH340TTY](SW_DevCH340TTY) | for TeKaDe FS200 / FS220
-| PC-Linux,<br>PC-Windows | USB-Sound-Card<br>+ [ED1000-Electronic](HW_ED1000) | [ED1000](P_ED1000) | [ED1000](SW_DevED1000) | for (more) modern electronic teletypes<br>*IN DEVELOPMENT*
+| PC-Linux,<br>PC-Windows | USB-Sound-Card<br>+ [ED1000-Electronic](HW_ED1000) | [ED1000](P_ED1000) | [ED1000](SW_DevED1000) | for (more) modern electronic teletypes
 
 RPi: Raspberry Pi (at least Zero W) with Raspian image
 
