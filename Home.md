@@ -38,7 +38,7 @@ RPi: Raspberry Pi (at least Zero W) with Raspian image
 | Screen | Keyboard + Monitor | [Screen](SW_DevScreen) | for testing and debugging
 | IRC | | [IRC](SW_DevIRC) | IRC Severs
 | News | File based | [News](SW_DevNews) | RSS Servers
-| Twitter | | [Twitter](SW_Twitter)| in development
+| more |and |more | in development :-)
 
 ---
 
