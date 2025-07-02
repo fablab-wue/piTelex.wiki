@@ -45,19 +45,25 @@ The 12V part powers the data side (TX, RX) and the SEU-B device. The voltage is 
 
 For powering a bigger uC (like RPi) it is recommended to use the voltage before the LM7812 regulator (20V) to prevent overheating the LM7812.
 
-> Note: The 60V and 12V parts are galvanic isolated.
+> [!NOTE]
+>
+> The 60V and 12V supplies are galvanically isolated.
 
-> __*IMPORTANT! The 0V-power-level is connected to earth (PE). Using an oscilloscope can damage the circuit!*__
+> [!CAUTION]
+>
+> **The 0V-power-level is connected to earth (PE). Using an oscilloscope can damage the circuit!**
 
-## Power consumptions
 
-- Ö-AGT (without all): 3,8W
-- Ö-AGT + SEU-M + RPi1 (Ruhemodus): 7,5W
-- Ö-AGT + SEU-M + RPi1 (Schreibmodus): 10,0W
-- Ö-AGT + SEU-M + RPiZeroW (Ruhemodus): 6,2W
-- Ö-AGT + SEU-M + RPiZeroW (Schreibmodus): 11,7W
-- Ö-AGT + SEU-M + RPi2B (Ruhemodus): 6,0W
-- Ö-AGT + SEU-M + RPi2B (Schreibmodus): 11,0W
+
+## Power consumption
+
+- Ö-AGT (solo): 3,8W
+- Ö-AGT + SEU-M + RPi1 (standby): 7,5W
+- Ö-AGT + SEU-M + RPi1 (active): 10,0W
+- Ö-AGT + SEU-M + RPiZeroW (standby): 6,2W
+- Ö-AGT + SEU-M + RPiZeroW (active): 11,7W
+- Ö-AGT + SEU-M + RPi2B (standby): 6,0W
+- Ö-AGT + SEU-M + RPi2B (active): 11,0W
 
 ## Optional power saving circuit
 
@@ -79,7 +85,9 @@ If the Ö-AGT is to be expanded to include a power-saving circuit, only a solid-
 | 6 |  | 12V | 12V 
 | 7 |  | GND | GND
 
-> Note: No marking for this connector on the board. Numbering is assumed
+> [!NOTE]
+>
+> No marking for this connector on the board. Numbering is assumed
 
 ### Connector AGT-X2
 
@@ -95,7 +103,11 @@ If the Ö-AGT is to be expanded to include a power-saving circuit, only a solid-
 | 8 | rd | 17 | B+ | 12V 
 | 9 | bk | 19 | B0 | GND
 
-> Note: No marking for this connector on the board. Numbering is assumed
+> [!NOTE]
+>
+> No marking for this connector on the board. Numbering is assumed.
+
+
 
 ### Connector SES-B-card
 
@@ -117,7 +129,11 @@ For this project a 13-pol male connection (starting at pin 9) provides all neces
 | 17 | rd | +B | 12V 
 | 19 | bk | B0 | GND
 
-> Note: The original SES-B-card uses 21 of the 31 pins
+> [!NOTE]
+>
+> The original SES-B-card uses 21 of the 31 pins
+
+
 
 #### Additional on SEU-M-board
 

@@ -9,17 +9,22 @@ In order to use your setup as a news ticker, you have to configure two software 
 
 1. Install the additionally needed python modules:
 
-      `sudo apt install python3-feedparser python3-html2text python3-watchdog`
+      ```bash
+      $ sudo apt install python3-feedparser python3-html2text python3-watchdog
+      ```
+
+      
 
 2. Check that your teleprinter is connected correctly and functional.
 
 ### RSS reader
 
-The [RSS reader](SW_RSS-FileWriter) reads messages from RSS-feed URL's, formats them to a TTY-compliant format and stores the result to a file. <br>
-`...piTelex/utils/RSS-feed/newsfeeds.cfg` is the default configuration file. Change to this directory and specify the feeds to monitor:
+The [RSS reader](SW_RSS-FileWriter) reads messages from RSS-feed URL's, formats them to a TTY-compliant format and stores the result to a file. `...piTelex/utils/RSS-feed/newsfeeds.cfg` is the default configuration file. Change to this directory and specify the feeds to monitor:
     
-    $ cd utils/RSS-feed
-    $ nano newsfeeds.cfg
+```bash
+$ cd utils/RSS-feed
+$ nano newsfeeds.cfg
+```
 
 
 
@@ -28,7 +33,7 @@ Example:
     # Identifier    URL                                             Polling interval in seconds (optional, default=10)
     #--------------+-----------------------------------------------+--------------------------------------------------                 
     # FAZ 		https://www.faz.net/rss/aktuell/
-
+    
     # SZ 		https://rss.sueddeutsche.de/rss/Topthemen/     500
     ARD-Tagesschau	https://www.tagesschau.de/xml/rss2             60
     Warnmeldungen	https://warnung.bund.de/api31/mowas/rss/053340000000.rss 60
@@ -91,5 +96,8 @@ anzukurbeln.
 ++++
 ```
 
-> Note: The newsfeed reader and the device News run independently fom each other.  To stop the printing of RSS feeds, it is sufficient to stop [rssFileWriter.py](SW_RSS-FileWriter) e.g. with `RSS-feed/rss-feed stop`. Device News may remain enabled, piTelex' restart is not required.
+> [!TIP]
+>
+> The newsfeed reader and the device `News` run independently fom each other.  To stop the printing of RSS feeds, it is sufficient to stop [rssFileWriter.py](SW_RSS-FileWriter) e.g. with `RSS-feed/rss-feed stop`. Device News may remain enabled, it is also not necessary to restart  piTelex.
+>
 

@@ -11,7 +11,7 @@ Main features:
 * wired-or (2 diodes and resistor) for printing own typed characters in red and incoming characters in black
 * reconfigurable (solder pads) for V.24 with TXD, RXD, RTS, CTS
 
-Additional (optiona) features:
+Additional (optional) features:
 * I2C connector
 * NeoPixel connector
 * 1 user-button connector (medium cable length)
@@ -57,8 +57,7 @@ This adapter is handled by the software module [RPiTTY](SW_DevRPiTTY).
 
 The settings in the file `telex.json` have to be adapted:
 
-```JSONC
-...
+```JSON
     # TeKaDe FS200 or FS220 over V.10 interface (new pinout)
     "RPiTTY_FS200_V10_new": {
       "type": "RPiTTY",
@@ -78,12 +77,12 @@ The settings in the file `telex.json` have to be adapted:
       "coding": 0,                 # 0=ITA2
       "loopback": false
     },
-...
 ```
 > Note: To use the i-Telex communication module, enable and configure the i-Telex section in `telex.json`.
 
 Start the program `telex.py` with no arguments on RPi-Linux:
 
-    ./telex.py
-
+```bash
+$ ./telex.py
+```
 

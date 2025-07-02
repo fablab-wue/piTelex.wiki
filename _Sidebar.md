@@ -2,14 +2,8 @@
 
 ## [piTelex Wiki Start Page](Home)
 
-### Hardware
 
-* [Overview](HW)
-* [Electronics for __TW39__ Current Loop](HW_ILoop)
-  * [Power supply for Current Loop](HW_ILoop_Power)
-* [Electronics for __ED1000__](HW_ED1000)
-* [Electronics for __V.10__](HW_V10)
-* [PCB Layouts](https://github.com/fablab-wue/piTelex.supplement)
+
 
 ### Software
 
@@ -27,54 +21,64 @@
 
 
 
+### Hardware
+
+* [Overview](HW)
+* [Electronics for __TW39__ Current Loop](HW_ILoop)
+  * [Power supply for Current Loop](HW_ILoop_Power)
+* [Electronics for __ED1000__](HW_ED1000)
+* [Electronics for __V.10__](HW_V10)
+* [PCB Layouts](https://github.com/fablab-wue/piTelex.supplement)
+
+
+
 ### Using piTelex
 
 * __Local use__
   * [First test: Local mode](SW_LocalMode)
   * [Command line interface](SW_CmdLine)
   * [Punch human readable tapes](SW_FontMode)
-
 * __i-Telex__
   * [Overview](ITelex_Overview)
   * [Sending telexes](SW_ITelex_TX)
   * [Receiving telexes](SW_ITelex_RX)
   * [Circumvent DS-Lite restrictions](SW_DSLite)
-    * [Centralex](SW_DevITelexCentralex)
-    * [IPv4/IPv6 Tunneling](SW_DSLite_Tunnel)
-
 * __Advanced Topics__
   * [Setting up a news ticker via News device](SW_RSS-feed)
   * [Setting up a news ticker via RSS device](SW_DevRSS)
   * [Print predefined texts](SW_TextBlocks)
   * [Multiple piTelex Instances](SW_MultipleInstances)
-  
+  * [E-Mail notification for new telex](SW_NotifyMail)
 
-* __Tools & Gadgets__
+* __Tips, Tools & Gadgets__
   * [Acccess SD-Card from Windows](SW_WinSDcard)
   * [Show INET Address in Console](SW_ShowNetAddr)
   * [Off-button for RPi](SW_OffButtonRPi)
   * [RPi undervoltage problems](SW_RPi_armboost)
   * [Manual Type Simulator](SW_HandTypeSimulator)
-  * [E-Mail notification for new telex](SW_NotifyMail)
   * [Automatic translation of incoming messages](SW_DevBabelfish)
+
+
 
 ### Build Examples
 
 * __TW39__ (current loop)
-  * [as Compact USB](Example_USB) (PC)
-  * [RPi(GPIO) providing TW39 for a CCU (FSG)](Example_RPi)
-  * [RPi(GPIO) replacing a real CCU (FSG)](Example_FSG)
+  * [with CH340](Example_USB) (PC)
+  * [with RPi GPIO,  with a CCU (FSG)](Example_RPi)
+  * [with RPi GPIO, without a  CCU (FSG)](Example_FSG)
 * __ED1000__ (FSK modulation)
   * [with USB sound card](Example_ED1000)
 * __V.10__ (TeKaDe FS200, FS220)
   * [FS200Z/FS220Z Short HOWTO](HOWTO_FS200) 
   * [with CH340](Example_V10) (Win.PC)
-  * [with Raspberry Pi GPIO](Example_V10RPi)
-  * [with Raspberry Pi GPIO and MAX232 line driver](Example_V10RPiV2)
+  * [with RPi GPIO](Example_V10RPi)
+  * [with RPi GPIO and MAX232](Example_V10RPiV2)
 
 * __SEU-M-board based__
   * [with Austrian AGT](Example_SEU-M_OeAGT) (Ö-AGT, current loop)
   * [as replacement for SEU-B card inside LO2000, LO2001, LO3000](Example_SEU-M_LO2000)
+
+
 
 ### Additional Information
 

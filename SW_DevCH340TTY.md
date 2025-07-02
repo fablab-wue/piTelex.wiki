@@ -1,6 +1,18 @@
 # Device Module "CH340TTY"
 
-## Module Information
+## Description
+
+
+
+Using an adapter board (or adapter cable - for V.10) based on the chip CH340 the device is detected as normal (virtual) serial interface. In Windows the device is shown as `COMx:`. In Linux it is often shown as `/dev/ttyUSBx` (may vary depending on the OS version...). With the Python library "PySerial" all necessary settings can be done to handle 50 baud, 5 data-bits and 1.5 stop-bits. Also, the handshake pins RTS and DTR can be set by this library.
+
+The TTL output signals of the CH340 chip can drive some interface hardware for a TW39 / TWM / V.10 / EDS teleprinter. Examples can be found [here](Example_USB).
+
+> [!CAUTION]
+>
+> There are several USB/Serial adapters that use different chips. Be aware that ONLY adapters with CH340 chip are compatible with this project. Only the CH340 chip supports a baud rate of 50 Bd!
+
+
 
 ### System
 
@@ -26,8 +38,9 @@ USB-Serial-Adapter (CH340-chip) with base teletype (without dialing device):
 
 USB-Serial-Adapter (CH340-chip) with TW39 teletype (pulse dial):
 
-<!--    -W TTY  is now alias for TwitterV2-->
-    --ttyTW39 TTY
+```
+--ttyTW39 TTY
+```
 
 USB-Serial-Adapter (CH340-chip) with TWM teletype (keypad dial):
 
@@ -41,11 +54,15 @@ USB-Serial-Adapter (CH340-chip) with V.10 teletype (FS200, FS220):
 
 #### Example Windows: 
 
-    telex.py -W COM3
+```bash
+./telex.py -W COM3
+```
 
 #### Example Linux: 
 
-    telex.py -W /dev/ttyUSB0
+```bash
+$ ./telex.py -W /dev/ttyUSB0
+```
 
 ### Config File Parameter
 
@@ -63,11 +80,6 @@ inverse\_dtr|false|false / true|If true, use inverted signal
 inverse\_rts|false|false / true|If true, use inverted signal
 
 
-## Description
-
-Using an adapter board (or adapter cable - for V.10) based on the chip CH340 the device is detected as normal (virtual) serial interface. In Windows the device is shown as 'COMx:'. In Linux it is shown as '/dev/ttyUSBx'.
-
-With the Python library "PySerial" all necessary settings can be done to handle 50 baud, 5 data-bits and 1.5 stop-bits. Also, the handshake pins RTS and DTR can be set by this library.
 
 ## Example config file section:
 
@@ -108,6 +120,4 @@ __Therefore the pin RXD has to be connected to pin CTS of the CH340 chip.__
 Most PCBs with the CH340 chip do not route the CTS pin to a connector. Use a thin wire to connect the pins 3 and 9 directly on the chip.
 
 <img src="img/CH340.png" width="120px">
-
-> Note: There are several USB/Serial adapters that use different chips. Be aware that ONLY adapters with CH340 chip are compatible with this project. Only the CH340 chip supports a baud rate of 50 Bd!
 

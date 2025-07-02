@@ -1,6 +1,4 @@
 # Example with TW39 Compact USB Interface
-TODO...
-
 ## Hardware
 
 <img src="img/USB.JPG" width="320px">
@@ -43,11 +41,15 @@ This electronic is handled by the software module [CH340TTY](SW_DevCH340TTY).
 
 Start the program with arguments -W TTY on Linux:
     
-    telex.py -W /dev/ttyUSB0
+```bash
+$ ./telex.py -W /dev/ttyUSB0
+```
 
 or on Windows:
     
-    telex.py -W COM3
+```bash
+$ ./telex.py -W COM3
+```
 
 Adapt the com/tty port name to your PC/RPi setup.
 

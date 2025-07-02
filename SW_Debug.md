@@ -2,7 +2,7 @@
 
 ### Use logging
 
-If piTelex refuses to work properly, it is generally a good idea to use the logging options described in [SW_DebugLog](SW_DebugLog) to locate the problem. Also increasing the verbosity of log output can be helpful. 
+If piTelex refuses to work properly, it is generally a good idea to use the logging options described in [SW_DebugLog](SW_DebugLog) to locate the problem. Increasing the verbosity of log output can also be helpful. 
 
 ### Check the config file for errors
 
@@ -47,24 +47,27 @@ piTelex will discard the line and silently use the default baud rate of 50Bd wit
 
 If piTelex throws error messages after initial installation, check the following items:
 
-* Try to generate a tailored `telex.json` according to the [Configuration Guide](SW_ConfigInitial). Be sure to call `telex.py` from the directory it lives in; this directory must also contain the actual `telex.json` by default. If location or name of your configuration file differs from this default, you must specify it by the cmdline arg 
+* Try to generate a tailored `telex.json` according to the [Configuration Guide](SW_ConfigInitial). Be sure to call `telex.py` from the directory it lives in; this directory must also contain the actual `telex.json` by default. If the location or the name of your configuration file differs from this default, you must specify it by the cmdline argument
 
-     `./telex.py -c <path-to-cfg-file>`.
+     ```bash
+     ./telex.py --config <path-to-cfg-file>
+     ```
 
-* Chances are that the default (file and directory) paths in the default `telex.json` and even in your newly generated configuration file do not meet your local environment. Be sure to adapt them to your needs: edit the file by hand.
+     Chances are that the default (file and directory) paths in the default `telex.json` and even in your newly generated configuration file do not meet your local environment. Be sure to adapt them to your needs: edit the file by hand.
 
 * Some device modules require additional python modules to be installed. These are documented in the module's source code, in this wiki's module description and also in the full blown examples for `telex.json`. Take care to have all of these modules properly installed.
 
 * Depending on your OS and distribution, there are several ways to install python modules:
 
-     * by system tools (`sudo apt install <pkgname>`)
+  * by system tools (`sudo apt install <pkgname>`)
 
-     * by the python installer `pip` or `pip3` as root user (`sudo pip install <module>`)
+  * by the python installer `pip` or `pip3` as root user (`sudo pip install <module>`)
 
-     * by `pip` or `pip3` as normal user (`pip install <module>`)
+  * by `pip` or `pip3` as normal user (`pip install <module>`)
 
-     * (...)
-   
+  * (...)
+    
+
   If in doubt, you should figure out which of these methods work for your environment .... 
 
 * Try to disable all hardware device modules, so that a mere software telex (module screen) is left, and monitor the change in behaviour.
@@ -86,7 +89,9 @@ To change the timer for `pigpiod`, do the following:
 
 Edit the configuration for the daemon:
 
-       sudo systemctl edit pigpiod
+```bash
+   sudo systemctl edit pigpiod
+```
 
 to add the lines
 
@@ -100,7 +105,6 @@ in the allowed area of the file, so that it finally has the following content:
 ### Anything between here and the comment below will become the new contents of>
 
 [Service]
-ExecStart=
 ExecStart=/usr/bin/pigpiod -l -t 0
 
 ### Lines below this comment will be discarded

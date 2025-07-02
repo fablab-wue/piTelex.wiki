@@ -2,7 +2,7 @@
 
 
 
-As soon as `piTelex` has a functioning connection to the teleprinter / CCU, the devices can be operated in local mode. This mode differs from the local mode that is activated on the CCU with the `LT` button; in this case, the CCU does not establish a connection to piTelex, but only supplies the teleprinter with mains and line voltage.
+As soon as `piTelex` has a working hardware connection to the teleprinter / CCU, the device can be operated in local mode. This mode differs from the local mode that is activated on the CCU with the `LT` button; in the latter case, the CCU does not establish a connection to piTelex, but only supplies the teleprinter with mains and line voltage.
 
 In contrast, the local mode of piTelex simulates an active connection for CCU and teleprinter so that the functions of CCU and teleprinter can be tested.
 

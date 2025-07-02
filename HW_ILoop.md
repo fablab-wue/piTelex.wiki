@@ -49,25 +49,25 @@ To simplify the device an adjustable DC/DC boost converter board (from China) is
 
 <img src="img/TelexCurrent.png" width="432px">
 
-> *Note: The LM317 is designed for a maximal voltage of 35V. A higher voltage can damage the chip*
+> [!CAUTION]
+> The LM317 is designed for a maximal voltage of 35V. A higher voltage can damage the chip*
 
 > *Hack: Use 2 or 3 LM317 (with 33 Ohm resistor) in series to split the voltage. Don't forget to isolate the sink areas*
 
 ### Alternative Current Regulator
 
-With 2 Transistors a current regulator is implemented with a voltage tolerance of 120 volt. The TIP47 works as a linear regulator and must be mounted on a heat sink.
+With 2 Transistors a current regulator can be realized with a voltage tolerance of 120 volt. The TIP47 works as a linear regulator and must be mounted on a heat sink. The regulator can be combined with the transmitter. See examples below.
 
 <img src="img/TelexCurrent2.png" width="195px">
 
-> *Note: At a supply voltage of 60V a continuous power of about 2W have to be handled by the TIP47 and its heat sink*
-
-> *Note: The regulator can be combined with the transmitter. See examples below*
+>[!IMPORTANT] 
+>At a supply voltage of 60V a continuous power of about 2W must be handled by the TIP47 and its heat sink.
 
 ---
 
 ## Telex Transmitters
 
-To send data to the Telex the current loop must be switched. A current of 40mA means High, an open loop (no current) means Low. The simplest way is to use a transistor switching to GND.
+To send data to the Telex, the current loop must be switched. A current of 40mA means High, an open loop (no current) means Low. The simplest way is to use a transistor switching to GND.
 
 The following schematics switches to GND. This simplifies the circuit and reduce the voltage drop on the transistor to less than 1V. Other solutions with the switching transistor in the middle of the loop have a voltage drop of 5V to 10V.
 
@@ -89,7 +89,7 @@ Alternatively, to a bipolar transistor a logic level FET can be used.
 
 ## Telex Receivers
 
-To get data from the Telex the current must be observed. A current of 40mA means High, an open loop (no current) means Low. 
+To get data from the Telex, the current must be observed. A current of 40mA means High, an open loop (no current) means Low. 
 
 ### Telex Receiver with optocoupler
 

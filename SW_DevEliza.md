@@ -30,6 +30,3 @@ Small talk with Eliza for demonstration purposes and also for fun, obviously :)
 
 See [Wikipedia](https://en.wikipedia.org/wiki/ELIZA)
 
-## Implementation
-
-TODO

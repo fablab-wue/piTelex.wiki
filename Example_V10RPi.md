@@ -23,8 +23,7 @@ This adapter is handled by the software module [RPiTTY](SW_DevRPiTTY).
 
 The settings in the file `telex.json` have to be adapted:
 
-```JSONC
-...
+```JSON
    "RPiTTY": {
       "type": "RPiTTY",
       "enable": true,
@@ -41,12 +40,12 @@ The settings in the file `telex.json` have to be adapted:
       "coding": 0,
       "loopback": false
     },
-...
 ```
 > Note: To use the i-Telex communication module, enable and configure the i-Telex section in `telex.json`.
 
 Start the program `telex.py` with no arguments on RPi-Linux:
 
-    ./telex.py
-
+```bash
+$ ./telex.py
+```
 

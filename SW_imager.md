@@ -35,6 +35,7 @@ All Raspberries support 32-bit images. For piTelex, this is sufficient. Furtherm
 
   * activate the ssh server
   
+
 ![09_Preferences](https://github.com/fablab-wue/piTelex/assets/74686345/7ee2f36e-71d3-43d4-bf38-4514f7c01657)
 ![10_SSH](https://github.com/fablab-wue/piTelex/assets/74686345/c82a05f7-cce6-421f-bf94-42cb8d8a856d)
 
@@ -49,45 +50,3 @@ All Raspberries support 32-bit images. For piTelex, this is sufficient. Furtherm
 * Et voila...
 
 ![100_Finished](https://github.com/fablab-wue/piTelex/assets/74686345/5b51c01c-77d1-4447-9d49-e058fccc5355)
-
-<!--
-  ![Imager Main window](img/Imager_main.png)
-
-* ## Select "Other Raspberry OS"
-
-  ![How to select the OS version](img/Imager_select-OS-other.png)
-
-* ## Select the Lite Version:
-
-  ![How to select the Lite Version](img/Imager_select-OS-lite.png)
-
-* ## Configure the download image for use with your environment:
-
-  Click the gear wheel button to enter the configuration window.
-
-  ![How to configure the download (1)](img/Imager_select-setup.png)
-
-  Now enter the values:
-
-  * set hostname 
-
-  * set username (usually "pi") and password for login 
-
-  * activate the ssh server
-
-  * configure WiFi (SSID and credentials, Country)
-
-  * configure timezone and keyboard locale
-
-  **Don't forget to save your settings!**
-
-  ![How to configure the download (2)](img/Imager_config-OS.png)
-
-* ## Select your SD CARD (min. 8 GB in size)
-
-  ![How to select the SD Card](img/Imager_select-card.png)
-
-* ## Now everything should be prepared for a succesful download. Click "Write" to start the Transfer.
-
-  ![Write](img/Imager_select_Write.png)
--->

@@ -2,12 +2,12 @@
 
 ## Debian based Linux systems including Raspberry Pi OS
 
-verified for Raspberry Pi OS _**bullseye**_ and _**bookworm**_
+verified for  Debian 11 (**bullseye**) and Debian 12 (**bookworm**)  and the corresponding Raspberry Pi OS versions
 
 >[!IMPORTANT]
 >These instructions assume that you have set the default user for `piTelex` to be 
 >          `pi` 
->and thus have also set the default home directory  
+>and thus have also set the default home directory to 
 >          `/home/pi`. 
 >For different user names or path specs, the values must be adjusted accordingly!
 
@@ -41,148 +41,180 @@ See [here](SW_imager) for details.
          * Generate locales as needed
    > [!NOTE]
    > Depending on the OS version, the menu structure may vary.
-   
-  > **Alternative step by step installation method:** [step by step](SW_InstallPiStepbyStep) (not really recommended, but nevertheless cool ...)
+
+
 
 ### 2. Update your OS and reboot:
 
-      $ sudo apt update
-      $ sudo apt upgrade
-      $ sudo shutdown -r now
+```bash
+  $ sudo apt update
+  $ sudo apt upgrade
+  $ sudo shutdown -r now
+```
+
 
 
 ### 3. Install required software:
 
 
-* Python 3 should be already installed by default; if not, install it manually:
+* Be sure that Python 3 is installed:
 
-      $ sudo apt -y install python3
+  ```bash
+  $ sudo apt -y install python3
+  ```
 
-* Python lib commentjson allows comments in the configuration file
+  
 
-      $ sudo apt -y install python3-commentjson
+* Python lib commentjson allows comments in the configuration file (not mandatory but VERY useful :-) )
+
+  ```bash
+  $ sudo apt -y install python3-commentjson
+  ```
 
 
-      
+​      
 
 ### 4. Optional prerequisites
 
-#### a) Only for a RaspBerry Pi:
-* Install GPIO libs _(Raspberry Pi only)_
+#### a) RaspBerry Pi: only if GPIO lines will be used to control piTelex' hardware:
+* Install GPIO libs 
 
-      $ sudo apt -y install python3-pigpio
+  ```bash
+  $ sudo apt -y install python3-pigpio
+  ```
 
 
 * Start pigpio daemon _(Raspberry Pi only)_
 
-      $ sudo systemctl start pigpiod
+  ```bash
+  $ sudo systemctl start pigpiod
+  ```
 
 * Check if daemon is running: _(Raspberry Pi only)_
 
-      $ sudo systemctl status pigpiod
+  ```bash
+  $ sudo systemctl status pigpiod
+  ```
+
     should say "running"...
 
 * Enable pigpio daemon to start at boot: _(Raspberry Pi only)_
 
-      $ sudo systemctl enable pigpiod
+  ```bash
+  $ sudo systemctl enable pigpiod
+  ```
 
 
-#### b) Only if module CH340 is to be used (all hardware platforms):
+#### b) All platforms: only if module CH340 is to be used to control piTelex' hardware:
 * Install additional python lib for serial communications
 
-      $ sudo apt -y install python3-serial
+  ```bash
+  $ sudo apt -y install python3-serial
+  ```
 
-#### c) Only if module ED1000 is to be used (all hardware platforms):
+#### c) All platforms: only if module ED1000 is to be used to control piTelex' hardware:
 * Install python libs for handling FSK
 
-      $ sudo apt -y install python3-numpy python3-scipy python3-pyaudio
+  ```bash
+  $ sudo apt -y install python3-numpy python3-scipy python3-pyaudio
+  ```
 
 >[!NOTE] 
 >The software dependencies listed here are sufficient for "normal" piTelex use. 
 >More specific piTelex modules may require further python packages which are listed on the resp. [module page](https://github.com/fablab-wue/piTelex/wiki/SW_Modules).
 
+
+
 ### 5. Download and install `piTelex`
+
 There are two methods to download and install the piTelex software.
 
-* **Github** provides access to the development repositories of piTelex. Here you can obtain the newest versions of piTelex, but on the other hand, there is a (small) risk to download also the latest bugs :-)
-
 * **Release Archives** are statically packed and tested snaphots of the github repository. This ensures a definite software version which only contains the well known bugs :-)
+The archives are ZIP files and are named `<year>-<month>.zip`, e.g. `2025-02.zip` 
+
+* **Github** provides access to the development repositories of piTelex. Here you can obtain the very latest versions of piTelex, but on the other hand, there is a risk to download also the very latest bugs :-)
 
 Decide for yourself...
 
-#### a) Using git
+#### a) Using a release archive
 
-* Install github
+* As user `pi`, download the desired (probably the latest) release archive from https://github.com/fablab-wue/piTelex/releases and extract it in the home directory.  This will put the complete software tree in a directory `piTelex-<year>-<month>` in your home directory. Then rename `piTelex-year>-<month>` to `piTelex`, as piTelex assumes it's home in `$HOME/piTelex`. 
 
-      $ sudo apt -y install git
+  ```bash
+  $ cd
+  $ wget https://github.com/fablab-wue/piTelex/archive/refs/tags/<year>-<month>.zip
+  $ unzip <year>-<month>.zip
+  $ mv piTelex-<year>-<month> piTelex
+  ```
 
-* Clone the github repository as normal user, i.e. _without_ **sudo**
-      
-      $ cd ; git clone https://github.com/fablab-wue/piTelex.git
+#### b) Using git
 
-  This will put the complete software tree in a directory `piTelex` in your home directory.
+* Install git
 
-> [!NOTE]
-> If you plan not to use the master branch, select your favourite branch with<br>
-> `git clone -b <name_of_the_branch> https://github.com/fablab-wue/piTelex.git`
+  ```bash
+  $ sudo apt -y install git
+  ```
 
-#### b) Using a release archive
-    
-* Download the desired zip- or tar.gz-Archive from https://github.com/fablab-wue/piTelex/releases and extract it to the home directory of user pi:
+* Clone the github repository as normal user `pi`, i.e. <u>_without_</u> `sudo ...`
 
-         $ cd
-         $ wget https://github.com/fablab-wue/piTelex/archive/refs/tags/<release>.zip
-         $ unzip <release>.zip> 
+  ```bash
+  $ cd  
+  $ git clone -b master https://github.com/fablab-wue/piTelex.git
+  ```
+  
+  This will put the complete software tree (stable version) in a directory `piTelex` in your home directory. 
 
-  --or--
-
-         $ cd
-         $ wget https://github.com/fablab-wue/piTelex/archive/refs/tags/<release>.tar.gz
-         $ tar xfvz <release>.tar.gz
-
-  where \<release\> is \<year\>-\<month\>, e.g. "2025-02".
-
-  This ends up  with a subdirectory `piTelex-<release>` containing the complete piTelex software.
-
-* Rename `piTelex-<release>` to `piTelex` or put a symbolic link to it:
-
-        $ mv piTelex-<release> piTelex
-
-  --or--
-
-        $ ln -s piTelex-<release> piTelex
-
->[!NOTE]
->Renaming or linking is not mandatory, but all standard instructions assume that the piTelex software is located in the directory `$HOME/piTelex`. If you choose not to rename or link, you must ensure that you adjust the path details where necessary.
-
->[!NOTE]
-> Putting a link is preferred over renaming, because it allows you to hold different releases under your home directory and to activate a certain release by linking it to "piTelex".
-
+  > [!NOTE]
+  > To clone a different branch, just change `master`to the name of the desired branch.
 
 ### 6. Finalize the installation
 
 * Make the python file executable 
 
-         $ cd ~/piTelex
-         $ chmod +x telex.py
+     ```bash
+     $ cd ~/piTelex
+     $ chmod +x telex.py
+     ```
 
-* Now check and adapt the settings in `telex.json` (according to the section "Configuration").
-  Then try to start telex as _normal_ user (i.e. _without_ **sudo**):
+* Then try to start telex as _normal_ user (i.e. _without_ **sudo**):
+  
+  ```bash
+  $ ./telex.py 
+  ```
+  
+  Ideally, your terminal will present you a freshly blanked screen and after some seconds a line 
+  
+  `**-=TELEX=-**` 
+  
+  and a prompt.
+  If this happens: congratulations! Sit back and go for a cup of coffee... 
+  But maybe either nothing happens, or you encounter a bunch of error messages. 
+  
+  **Don't give up :-)**
+  
+  It is very likely that piTelex' initial standard configuration doesn't meet your environment. With luck, it is sufficient to select the correct mode by specifying [command line arguments](SW_ConfigCmdLine), but in most cases it will be necessary to edit the [configuration file](SW_ConfigJSON) to reflect your needs:
+  
+  ```bash
+  $ cd ~/piTelex
+  $ nano telex.json
+  ```
+  
+  > [!NOTE]
+  >
+  >  Nano is a common text editor in linux, but any other will do (emacs, vi, joe, ...).
+  
+  > [!TIP]
+  >
+  > It is strongly recommended to read the section on [Configuration](SW_Config) of your system beforehand, for piTelex offers an overwhelming wealth of configuration options. Sit back and go for a cup of coffee... 
+  >
+  > In the meantime you may stop piTelex with Ctrl-C (possibly twice) or by entering `<ESC>`exit`<Enter>` . 
+  
+  If the trouble persists, consult the [Debugging section](SW_DebugLog) for further tips. 
+  
 
-         $ ./telex.py 
 
-    Ideally, your terminal will present you a freshly blanked screen and after some seconds a line **-=TELEX=-** and a prompt.
-    If this happens: congratulations! Sit back and go for a cup of coffee... 
-    But maybe either nothing happens, or you encounter a bunch of error messages. 
 
-    **Don't give up :-)**
 
-    Chances are that piTelex' configuration still doesn't meet your environment. You may try to select the correct mode by specifying [command line arguments](SW_ConfigCmdLine), but really fine grained control can only be achieved by editing the [configuration file](SW_ConfigJSON) to reflect your needs. Now it's time to read the pages about the [Configuration](SW_Config) of your system in detail. 
-
-    You can take the actual configuration file `telex.json` as a starting point and develop it to your needs. Another approach is to [let piTelex generate a stripped down initial version](https://github.com/fablab-wue/piTelex/wiki/SW_ConfigInitial) of telex.json (which also needs fine tuning, but might reflect your needs more closely right from the start).
-
-    If the trouble persists, consult the [Debugging section](SW_DebugLog) for further tips. 
-    In the meantime you may stop piTelex with Ctrl-C (possibly twice) or by entering `<ESC>`exit`<Enter>`
 
 
 
@@ -198,7 +230,9 @@ Decide for yourself...
 
 * Install python dependencies:
 
-            pip install commentjson
+  ```powershell
+  pip install commentjson
+  ```
 
   * If using USB-Serial-Adapter (TW39, TWM and V.10) additionally install:
 
@@ -221,12 +255,12 @@ Decide for yourself...
 > [!Note]
 > Depending on your python environment/setup you have to use the programs `python3` and `pip3` instead.
 
-  Ideally, your terminal will present you a freshly blanked screen and after a couple of seconds a line "**-=TELEX=-**" and a flashing prompt.
-  If this happens, sit back and go for a cup of coffee :1st_place_medal:  . 
-  But chances are that you will encounter a bunch of error messages. Don't give up :-)
-  piTelex isn't configured yet to meet your hardware environment. You may try to select the correct mode by specifying [command line        arguments](SW_ConfigCmdLine), but really fine grained control can only be achieved by editing the [configuration file](SW_ConfigJSON) to     reflect your needs. Now it's time to read the pages about the [Configuration](SW_Config) of your system. If the trouble persists, consult the [Debugging section](SW_DebugLog) for further tips. 
+Ideally, your terminal will present you a freshly blanked screen and after a couple of seconds a line "**-=TELEX=-**" and a flashing prompt.
+If this happens, sit back and go for a cup of coffee :1st_place_medal:  . 
+But chances are that you will encounter a bunch of error messages. Don't give up :-)
+piTelex isn't configured yet to meet your hardware environment. You may try to select the correct mode by specifying [command line        arguments](SW_ConfigCmdLine), but really fine grained control can only be achieved by editing the [configuration file](SW_ConfigJSON) to     reflect your needs. Now it's time to read the pages about the [Configuration](SW_Config) of your system. If the trouble persists, consult the [Debugging section](SW_DebugLog) for further tips. 
 
- In the meantime you may
+In the meantime you may
 
   * Stop piTelex with Ctrl-C (possibly twice) or by entering `<ESC>`exit`<Enter>`
 

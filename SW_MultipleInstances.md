@@ -12,8 +12,11 @@ It is possible to run more than one piTelex process simultaneously on the same h
 
 * A single software installation is sufficient. Just call `telex.py` with different configuration files for each teletype. For example:
 
-      ./telex.py -c t100.json
-      ./telex.py -c fs220.json
-      ./telex.py -c t68d.json
+  ```bash
+  $ ./telex.py -c t100.json 
+  $ ./telex.py -c fs220.json
+  $ ./telex.py -c t68d.json 
+  ```
 
-See [here](https://github.com/fablab-wue/piTelex/wiki/SW_Autostart) for ideas on how to manage these instances as simultaneous background processes which automagically start at boot time. 
+Since only one process per terminal can be started in foreground, see [here](https://github.com/fablab-wue/piTelex/wiki/SW_Autostart) for ideas on how to manage these instances as simultaneous background processes which automagically start at boot time. 
+

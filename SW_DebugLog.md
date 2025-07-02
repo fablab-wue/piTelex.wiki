@@ -26,10 +26,12 @@ All logged information is saved in a monthly rotating file inside the path given
 The logging level can be set in `telex.json`.
 Available loglevels are NOTSET, DEBUG, INFO, WARN, ERROR, CRITICAL. Only log messages that reach or exceed the configured level will produce an entry in the logfile. Standard log level is INFO.
 
-> Note: Use DEBUG level with care: Depending on the selected modules the error log can grow rapidly! Keep an eye on your logfile :-)  
-
+> [!WARNING]
+>
+> Use DEBUG level with care: Depending on the selected modules the error log can grow rapidly! Keep an eye on your logfile :-)  
 
 ### Module `log`:
+
 The above mentioned error logging is different from the function of the `log` module. It implements a communication trace log (i.e. it logs the data read from all piTelex modules). To use this kind of logging, include and enable the module and specify the filename of the log file. `filename`may be an absolute file path: if given as a relative path, it is related to piTelex' home directory. 
 This file logs all data and commands (`ESC`-*) that run through the central loop, in correct order. 
 

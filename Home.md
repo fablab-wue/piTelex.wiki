@@ -33,8 +33,7 @@ RPi: Raspberry Pi (at least Zero W) with Raspian image
 
 | Type | Protocol | SW-Module | Description |
 | :--- | :--- | :--- | :--- |
-| [i-Telex]( https://www.i-telex.net/) | TCP/IP | [ITelexClient](SW_DevITelexClient)<br>[ITelexSrv](SW_DevITelexSrv) | i-Telex-protocol (baudot) and ASCII
-| Telnet | TCP/IP | [ITelexSrv](SW_DevITelexSrv) | *Now part of i-Telex-Server*
+| [i-Telex]( https://www.i-telex.net/) | TCP/IP | [ITelex](SW_DevITelex) | i-Telex-protocol (baudot) and ASCII
 | Screen | Keyboard + Monitor | [Screen](SW_DevScreen) | for testing and debugging
 | IRC | | [IRC](SW_DevIRC) | IRC Severs
 | News | File based | [News](SW_DevNews) | RSS Servers

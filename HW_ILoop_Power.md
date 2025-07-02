@@ -4,9 +4,6 @@
 ## Historic Current Loop
 
 
-... hand trimmed potentiometer for each line
-
-TODO
 
 <img src="img/TelexCurrentSimple.png" width="430px">
 
@@ -37,15 +34,15 @@ Working supply voltages with interfaces above:
 | T68 | 55V | 85V
 | T100S | 24V | 60V
 
-**TODO** More Details...
+Below are some variants for power supply circuits depending on the use case. 
 
 ## Test and Maintenance Power Supply
 
 <img src="img/TelexPowerTest.png" width="730px">
 
-**TODO** More Details...
+.
 
-## Power Supply for TW39 Interface WITHOUT using a FSG
+## Power Supply for current loop Interface WITHOUT using a FSG
 
 ##### External Supply
 
@@ -64,10 +61,4 @@ Working supply voltages with interfaces above:
 ##### Transformer based
 
 <img src="img/TelexPower4.png" width="460px">
-
-**TODO** More Details...
-
-## 60 Volt DC/DC Hack
-
-**TODO** More Details...
 

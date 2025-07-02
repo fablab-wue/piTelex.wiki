@@ -5,10 +5,9 @@ Or you may want to be able to insert fixed text blocks such as your signature or
 
 For such cases, piTelex offers the option of retrieving predefined text files from Release 2024-08 onwards.
 
-The text files must be located in the piTelex subdirectory `read` and must be plain ASCII-encoded (no `.docx` or something similar...); they are converted into ITA2-compatible form on the fly when retrieved.
-
-A total of 10 files can be processed. The file names must be `0.txt` to `9.txt`. To retrieve a file, enter `WR` (carriage return) five or more times in succession on the teleprinter, followed by the number of the file (`0`..`9`). This inserts the contents of the file into the teletype at the current position. 
+- The text files must be located in the piTelex subdirectory `read` and must be plain ASCII-encoded (no `.docx` or something similar...); they are converted into ITA2-compatible form on the fly when retrieved.
+- A total of 10 files can be processed. The file names must be `0.txt` to `9.txt`. 
+- To retrieve a file, enter five or more subsequent`WR` (carriage return) at  the teleprinter, immediately followed by the number of the file (`0`..`9`). This inserts the contents of the file into the teletype at the current position. 
 
 > [!IMPORTANT]
-> This does not work in the local mode of a ccu controlled teletypewriter, as there is then no connection to piTelex. 
-> To be able to use this feature even without an active teletype connection, simply set up a local pseudo connection by dialling "000".
+> This does not work in the local mode of a ccu controlled teletypewriter, as there is then no connection to piTelex. To use this feature without an active i-telex connection, simply set up a local pseudo connection by dialling "000".

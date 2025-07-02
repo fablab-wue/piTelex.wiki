@@ -19,7 +19,7 @@ None
 |device_name| string |none|part of device name to select a special keyboard/keypad device
 |show_key_name| true/false|true| show key names 
 |KEYS| dictionary |none|Dictionary of key values, consists of the following keys: `KEY_KP[[0..9]\|DOT\|PLUS\|MINUS\|ASTERISK\|SLASH\|ENTER]`|
-          
+
 ### Example config file section
 
 ```JSON
@@ -51,4 +51,4 @@ None
             "KEY_KPENTER": "\\_"       # <CR> <LF>
           }
         },
-``` 
+```

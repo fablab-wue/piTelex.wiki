@@ -50,9 +50,13 @@ This electronic is handled by the software module [ED1000](SW_DevED1000).
 
 Start the program with arguments -E on RPi:
     
-    telex.py -E -I 2342
+```bash
+$ ./telex.py -E -I 2342
+```
 
-> Note: The argument -I is to start the i-Telex [client](SW_DevITelexClient) and [server](SW_DevITelexSrv) at port 2342.  For more args see[SW_ConfigCmdLine](SW_ConfigCmdLine).
+The argument -I is to start the i-Telex client and server at port 2342.  For more args see[SW_ConfigCmdLine](SW_ConfigCmdLine).
+
+
 
 ### Settings for FAG200
 
@@ -60,7 +64,7 @@ Most ED1000 teletypes interpret no-carrier as 'space' if no connection is active
 The FAG200 tests the line on power up and signals an error if no carrier is present.
 To send always a carrier (also at idle times) set the flag `zcarrier` in piTelex.json to `true`.
 
-```JSONC
+```JSON
 {
 "devices": {
     "ED1000": {
@@ -74,7 +78,9 @@ To send always a carrier (also at idle times) set the flag `zcarrier` in piTelex
 
 The default setting for pcm-audio on a RASPIAN image is not suitable for the ED1000 python module und have to be changed.
 
-    sudo nano /etc/asound.conf
+```bash
+$ sudo nano /etc/asound.conf
+```
 
 File: `/etc/asound.conf`                           
 ```CONF
@@ -86,4 +92,6 @@ pcm "hw:1,0"
 }
 ```
 
-> Note: the USB soundcard has to be plugged in **before** powering up the RPi. 
+> [!IMPORTANT]
+>
+> The USB soundcard must be plugged in **before** powering up the RPi. 

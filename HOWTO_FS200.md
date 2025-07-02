@@ -56,17 +56,15 @@ As soon as the FS200 is connected to mains and to a TELEX interface (V.10 or TW3
   * The paper illumination is switched on (if not, press `BEL` for "Beleuchtung").
 * Enter the i-Telex-Number of the remote station on the keyboard.
   * As soon as the number is completely entered and valid, a connection is automatically established.
-     > Hint: If you configured piTelex for "plus-dialing", you have to enter a '+' after the last digit to start dialing.
-  * When the connection has been established, the LED in the adapter cable or in the interface circuit lights up (if present :-) ).
+     >[!NOTE]  
+     >If you configured piTelex for "plus-dialing", you have to enter a '+' after the last digit to start dialing.
+  * When the connection has been established, the LED in the adapter cable or in the interface circuit lights up (if present :-)
 * Type your message...
+
 * To end the connection press `LOK` and wait 1 second.
   * After 1 second, the FS200 terminates the connection automatically.
   * Approx. 40 seconds later the FS200 returns to ready/Standby state; the LED in the `LOK`-key goes out.
-  > Note: There is no explicit `ST`-button.
+  >[!NOTE]
+  >There is no explicit `ST`-button.
 
-For more details see the [FS200 manual](https://www.cryptomuseum.com/telex/tekade/fs220/files/fs200.pdf) (German language)
-
-For more info on i-Telex communication see [i-Telex Net](https://www.i-telex.net/) (German language)
-
-<img src="img/FS220.jpg" width="300px">
-
+For more details see the [FS220 manual](https://archive.org/details/TeKaDeFS220ZManual/) (German language)

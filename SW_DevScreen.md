@@ -1,45 +1,6 @@
 # Device Module "Screen"
 
 
-## Module Information
-
-### System
-
-| System | Comments |
-| --- | --- |
-| RPi | OK
-| PC Linux | OK
-| PC Windows | OK
-| Mac | OK
-
-### Dependencies
-
-Windows:
-| Python<br>Module | Install | Anaconda |
-| --- | --- | --- |
-| colorama | pip install colorama | conda install colorama
-
-Linux:
-| Python<br>Module | Install | Anaconda |
-| --- | --- | --- |
-| termios | ? | ?
-
-### Command Line Arguments
-
-    -S
-    --noscreen
-
-Use this argument to **disable** the screen
-
-### Config File Parameters
-
-| Param | Default | Values | Description |
-| :--- | --- | --- | :--- |
-show\_BuZi|true|false / true|If true, show special characters for `Bu` / `Zi` on Screen
-show\_capital|false|false / true|if true, use capital letters on screen
-show\_ctrl|true|false / true|if true, show control sequences on screen
-show\_info|false|false / true|if true, show additional info on screen
-show\_line|true|false / true|if true, mark the maximum line length by a „\|“ in column 69 on screen
 
 ## Description
 The screen module lets you communicate with the connected teletype over ASCII-terminal and keyboard of the computer running piTelex.
@@ -98,8 +59,48 @@ The following `<cmd>`s can be used, embedded between `<ESC>`and `<Enter>`:
 `<basename>` will be converted to lower case **before** looking for the file, so "PiTelex" and "pITElex" will both refer to a file with basename "pitelex". 
 
 
-> Note: Starting piTelex in foreground (from the shell) will lead you immediately to the screen interface, if enabled. 
-> 
-> If piTelex is running in background, you can connect to it's screen output by means of `screen` or `byobu`. See [Software installation](SW_Install) for details
+> [!TIP]
+> Starting piTelex in foreground (from the shell) will lead you immediately to the screen interface, if enabled. If piTelex is running in background, you can connect to it's screen output by means of `screen` or `byobu`. See [Software installation](SW_Install) for details
 
-> Note: Most of these commands are not directly provided by device `Screen`, but because they will in most cases be used from the screen interface, they are described here for convenience.
+>[!NOTE]
+>Most of these commands are not directly provided by device `Screen`, but because they will in most cases be used from the screen interface, they are described here for convenience.
+>
+## Module Information
+
+### System
+
+| System | Comments |
+| --- | --- |
+| RPi | OK
+| PC Linux | OK
+| PC Windows | OK
+| Mac | OK
+
+### Dependencies
+
+Windows:
+| Python<br>Module | Install | Anaconda |
+| --- | --- | --- |
+| colorama | pip install colorama | conda install colorama
+
+Linux:
+| Python<br>Module | Install | Anaconda |
+| --- | --- | --- |
+| termios | ? | ?
+
+### Command Line Arguments
+
+    -S
+    --noscreen
+
+Use this argument to **disable** the screen
+
+### Config File Parameters
+
+| Param | Default | Values | Description |
+| :--- | --- | --- | :--- |
+show\_BuZi|true|false / true|If true, show special characters for `Bu` / `Zi` on Screen
+show\_capital|false|false / true|if true, use capital letters on screen
+show\_ctrl|true|false / true|if true, show control sequences on screen
+show\_info|false|false / true|if true, show additional info on screen
+show\_line|true|false / true|if true, mark the maximum line length by a „\|“ in column 69 on screen

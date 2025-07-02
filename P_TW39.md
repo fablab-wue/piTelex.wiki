@@ -14,13 +14,13 @@ Legend:
 | _A_ | When the connection to the remote teletype is established, the central office switches polarity to signal the FSG to switch on the power of the teletype
 | _Z_ | When the connection to the remote teletype stopped, the central office switches polarity back to signal the FSG to switch off the power of the teletype
 
-> Note: In software the symbols _'WB'_, _'A'_ and _'Z'_ are used as escape sequences to trigger the state.
+
 
 ## Outgoing Call
 
 If the system is in standby ('idle mode') the FSG reduces the line current by switching a resistor in series to the teletype. A typical current is +5...7mA.
 
-> Note: In the software this is detected as permanent low.
+
 
 ### Begin a Call
 
@@ -77,6 +77,8 @@ To end a call, the user presses the button 'ST' on the FSG. The FSG reduces the 
 If the central office wants to end the call it switches polarity again. The FSG reduces the current and switches off the 'WB'-bulb and the power of the teletype. The system is now back in 'idle mode'
 
 ---
+
+
 
 ## Incoming Call
 

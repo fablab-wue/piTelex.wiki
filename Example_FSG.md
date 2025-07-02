@@ -14,13 +14,14 @@ If you do not have a CCU (FSG) or your CCU is defective, it is also possible to 
 
 * If you want to dial via number switch, connect the nsi/nsr contacts between a pin `pin_number_switch` of the RPi and Ground (0V).
 
-For the current loop power supply, a voltage of about 24V= will be sufficient, because we only have to feed the TTY's receiver coil, no CCU in line.
-
+> [!IMPORTANT]
+> For the current loop power supply, a voltage of about 24V= will be sufficient, because we only have to feed the TTY's receiver coil which normally needs about 15V= at 40mA. There is no CCU  with considerably higher resistance. 
+>Higher supply voltages result in unnecessary high power losses in the control circuit, which requires more cooling.
 ## Software
 
 See [TW39 Raspberry Pi](Example_RPi)
 
-telex.json has to reflect the missing CCU, and must configure piTelex for this special mode.
+`telex.json` has to reflect the missing CCU, and must configure piTelex for this special mode.
 This is done by modifying the `RPiTTY` device enries a bit and, most important, activating the `RPiCtrl` device which allows to specify the pushbuttons and LEDs mentioned above. For Details see [SW_DevRPiCtrl](SW_DevRPiCtrl)
 
 
@@ -43,8 +44,6 @@ The FL/A connector is soldered on the Raspberry Pi Zero W to connect an external
 ##### Power
 
 Two industrial power supplies are added to source 5 volt for the RPi and 24 volt for the current loop.
-
-> *Note: For a teletype without a real control device (FSG) in line a loop voltage is adequate.*
 
 ##### Pin Connection for RPi
 

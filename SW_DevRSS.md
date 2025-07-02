@@ -9,10 +9,10 @@ The news device monitors configurable URLs of RSS services for new entries and p
 
 | System | Comments |
 | --- | --- |
-| RPi |  beta
-| PC Linux | beta
-| PC Windows | beta
-| Mac | beta
+| RPi |  |
+| PC Linux |  |
+| PC Windows |  |
+| Mac |  |
 
 ### Dependencies
 

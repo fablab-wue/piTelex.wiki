@@ -27,7 +27,10 @@ feedparser| pip3  instal feedparser
     ./rssFileWriter.py -f -s 65 -n ARD-Tagesschau  -p ./news/ -u https://www.tagesschau.de/xml/rss2
 
 will collect messages from German TV (ARD) news magazine (Tagesschau), reformat it and store the output under ./news/.
-> Hint: Remember to create the output path before calling rssFileWriter.py
+
+> [!NOTE]
+>
+>  Remember to create the output path **before** calling rssFileWriter.py for the first time.
 
 
 ### Helper Script
@@ -35,13 +38,13 @@ will collect messages from German TV (ARD) news magazine (Tagesschau), reformat 
 The RSS subdirectory contains also a small bash helper script `rss-feed` for Linux that allows you to start/stop several RSS feeds simultaneously.
 It is configured by a few variables you will find in the first lines of code:
 
-Var|default|Description|
+|Var|default|Description|
 |:---|:---|:---|
-RSSROOT|/home/pi/piTelex/RSS-feed | base directory for the RSS news system
-NEWS|$RSSROOT/news| Output files path (where [News](SW_DevNews) looks for messages)
-LOG|$NEWS/log| Directory for logfiles|
-LINELENGTH|65| see -s above
-CFG|$RSSROOT/newsfeeds.cfg| file which holds the information about the RSS feeds to monitor.
+|RSSROOT|/home/pi/piTelex/RSS-feed | base directory for the RSS news system|
+|NEWS|$RSSROOT/news| Output files path (where [News](SW_DevNews) looks for messages)|
+|LOG|$NEWS/log| Directory for logfiles|
+|LINELENGTH|65| see -s above|
+|CFG|$RSSROOT/newsfeeds.cfg| file which holds the information about the RSS feeds to monitor.|
 
 Each line of this file contains a definition of a RSS feed and is divided into three fields:
 
@@ -70,7 +73,9 @@ Finally, the script can be called as follows:
 `rss-feed stop [feedname]`  | stop all or one selected running newsfeed(s)
 `rss-feed help`  | display help 
 
-> Hint: if necessary, make `rss-feed`executable (`chmod +x rss-feed`)
+> [!NOTE]
+>
+> If necessary, make `rss-feed`executable (`chmod +x rss-feed`)
 
 
-    
+​    

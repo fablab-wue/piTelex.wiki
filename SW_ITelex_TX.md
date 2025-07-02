@@ -1,4 +1,4 @@
-## How to configure piTelex for sending telexes
+## How to configure piTelex for sending i-telex messages
 
 Basically, we need to configure and enable the devices `screen` and `i-Telex` as well as a few global entries.
 If we don't want to receive telexes with this setup, we have to set the i-Telex port to "0".
@@ -40,10 +40,10 @@ If we have a teleprinter equipment connected and the teleprinter is equipped wit
       "enable": true,
       "port": 0                      
     },
-  "myteleprinter": {                  # add the definitions for your teleprinter connection
-    "type": "XYZ",
-    "enable": true,
-    .....
+    "myteleprinter": {                # add the definitions for your teleprinter connection
+      "type": "XYZ",
+      "enable": true,
+      .....
     }
   },
   "continue_with_no_printer": false,  # wait for the teleprinter to get ready
@@ -53,10 +53,8 @@ If we have a teleprinter equipment connected and the teleprinter is equipped wit
 }
 ```
 
-If you have a local-only setup without internet connection, you must enter the translation between a i-telex-number and a corresponding host ip and port in a local "phonebook" which defaults to the file `userlist.csv`in the piTelex directory. Syntax examples can be found in the file `userlist_example.csv` in the documentation subdirectory of piTelex.
+If you have a local-only LAN setup without internet connection, you must enter the translation between a i-telex-number and a corresponding host ip and port in a local "phonebook" which defaults to the file `userlist.csv`in the piTelex directory. Syntax examples can be found in the file `userlist_example.csv` in the documentation subdirectory of piTelex.
 
 With internet access, every dialed number will also be looked up in the central user database (TNS) and translated to the corresponding hostname/port pair. Matches in the local phonebook will however take precedence over the results of TNS queries.
 
-
-
-All other devices (logging, archiving a.s.o. are optional but often useful, but nevertheless not required for a "simple" i-Telex station.
+All other devices (logging, archiving a.s.o. are optional, often useful, but nevertheless not required for a "simple" i-Telex station.

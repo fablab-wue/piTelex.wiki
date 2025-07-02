@@ -1,18 +1,22 @@
 ## Configuration by Command Line Arguments
 
-`telex.py` as the main routine of piTelex can be called with a bunch of cmdline arguments.
+`telex.py` as the main routine of piTelex can be called with a bunch of command line arguments.
 These are primarily meant for temporary overriding or generation of the main configuration file, which defaults to `telex.json`.
 Your final configuration should be represented by this file, so that specifying command line arguments should be obsolete, except perhaps `-c` to specify the correct config file (this could be necessary e.g. if you plan to run more than one instance of pitelex from the same account).
 
 Below is a list of all command line parameters together with a short explanation, as well as a link to further corresponding documentation.
 
-You can also get a summary of the command line arguments by calling `telex.py --help`.
+You can also get a summary of the command line arguments by calling 
+
+```bash
+./telex.py --help 
+```
 
 
 ### piTelex Arguments 
 
 #### Teletype interfaces
-| arg<br>short| arg<br>long      | Description                                                 | default | See also                       |
+| arg<br>short| arg<br>long      | Description                                                 | default | See also module                |
 |-------------|------------------|-------------------------------------------------------------|---------|--------------------------------|
 | `-G`        | `--RPiTW39`      | enable GPIO on RPi <br>with TW39 teletype                   | `false` | [RPiTTY](SW_DevRPiTTY)         |
 |             | `--RPiCtrl`      | enable RPi button controls and LEDs                         | `false` | [RPiCtrl](SW_DevRPiCtrl)        |
@@ -27,18 +31,16 @@ You can also get a summary of the command line arguments by calling `telex.py --
 
 #### Gateways to the Outside World
 
-| arg<br>short| arg<br>long       | Description                                                 | default | See also                       |
+| arg<br>short| arg<br>long       | Description                                                 | default | See also module                |
 |-------------|-------------------|-------------------------------------------------------------|---------|--------------------------------|
-| `-I <port>` | `--iTelex <port>` | enable i-Telex client (and server if `<port>` > 0)          | `-1`    | [iTelexClient](SW_DevITelexClient)<br>[iTelexServer](SW_DevITelexSrv) |
+| `-I <port>` | `--iTelex <port>` | enable i-Telex client (and server if `<port>` > 0)          | `-1`    | [iTelex](SW_DevITelex) |
 | `-N <path>` | `--news <path>`   | enable newsticker (news in folder `<path>`)                 | `none`  | [News](SW_DevNews)             |
-| `-T <twa>`  | `--twitter <twa>` | enable twitter client (access details in <twa>, see docs)   | `none`  | [Twitter](SW_DevTwitter)       |
-| `-W <TTY>`  | `--twitterv2 <twa>`| enable twitter client (access details in <twa>, see docs)   | `none`  | [Twitter](SW_DevTwitter)       |
 | `-C <chan>` | `--IRC <chan>`    | enable IRC Client with channel `<chan>`                     | `none`  | [IRC](SW_DevIRC)               |
 | `-R <templ>`| `--REST <templ>`  | enable REST client with Template `<templ>`                  | `none`  | [REST](SW_DevREST)             |
 
 #### Further options
 
-| arg<br>short| arg<br>long       | Description                                                 | default | See also                       |
+| arg<br>short| arg<br>long       | Description                                                 | default | See also                |
 |-------------|-------------------|-------------------------------------------------------------|---------|--------------------------------|
 | `-Z`        | `--eliza`         | enable Eliza chat bot                                       | `false` | [Eliza](SW_DevEliza)           |
 | `-A`        | `--archive`       | enable archive module                                       | `false` | [Archive](SW_DevArchive)        |
@@ -46,8 +48,8 @@ You can also get a summary of the command line arguments by calling `telex.py --
 | `-L <file>` | `--log <file>`    | Log all incoming and outgoing characters to `<file>`        | `none`  | [Log](SW_DevLog) |
 | `-d <level>`| `--debug <level>` | turn on debugging at`<level>`                               | `0`     | deprecated                     |
 | `-c <file>` | `--config <file>` | set name of central confguration file                       | `./telex.json` | [ConfigFile](SW_ConfigJSON)|
-| `-k <id>`   | `--id <id>`       | set machine id ("Kennungsgeber")<br>leave empty to use Hardware ID| `none`   |[ConfigFile](SW_ConfigJSON):<br>wru_id|       
-|          | `--id-fallback  ` | use software id (set with `-k`) <br>in case of hardware failure | `false` | [ConfigFile](SW_DevJSON):<br>wru_replace_always   |                       
+| `-k <id>`   | `--id <id>`       | set machine id ("Kennungsgeber")<br>leave empty to use Hardware ID| `none`   |[ConfigFile](SW_ConfigJSON):<br>wru_id|
+|          | `--id-fallback  ` | use software id (set with `-k`) <br>in case of hardware failure | `false` | [ConfigFile](SW_DevJSON):<br>wru_replace_always   |
 |          | `--errorlogpath <path>`| specify path of errlog directory                           | `./` | [ConfigFile](SW_ConfigJSON):<br>errorlog_path |
 | `-q`        | `--quiet`         | disable status messages to stdout                           | `true` |          |
 | `-s`        | `--save`          | write actual config to configfile                           | `false` |          |

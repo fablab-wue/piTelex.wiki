@@ -1,5 +1,12 @@
 # Device Module "Log"
-TODO...
+## Description
+
+This module logs all commands that go through the main loop  and the behaviour (answers) of the different modules upon them. 
+(Mainly for debugging purposes)
+
+> Maybe Björn or Jochen should add some deeper insights here :-)  ??
+
+
 
 ## Module Information
 
@@ -30,13 +37,3 @@ Example: telex.py -L /data/telex.log
 | :--- | --- | :--- |
 | filename | 'log.txt' | Can be either an absolute path or relative to piTelex' directory
 
-## Description
-
-This module logs all commands that go through the main loop  and the behaviour (answers) of the different modules upon them. 
-(Mainly for debugging purposes)
-
-> Maybe Björn or Jochen should add some deeper insights here :-)  ??
-
-## Implementation
-
-TODO

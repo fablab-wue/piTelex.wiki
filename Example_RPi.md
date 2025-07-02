@@ -81,8 +81,26 @@ For Installation see [SW_Install](SW_Install)
 This electronic is handled by the software module [RPiTTY](SW_DevRPiTTY).
 
 Start the program: Change to the piTelex directory and enter
-    
-    ./telex.py 
+```bash
+$ ./telex.py 
+```
 
-> *Note: Add the argument `-I 2342` to start the i-Telex [client](SW_DevITelexClient) and [server](SW_DevITelexSrv) at port 2342.
-Or better configure i-Telex functionality directly in the configuration file (default `telex.json`). See [Configuration File](SW_ConfigJSON)
+
+
+### i-Telex Connection
+
+> [!TIP]
+>
+> To use the i-Telex communication module start the program with the additional `-I` option:
+>
+> ```bash
+> $ ./telex.py -I 2342 -V COM3
+> ```
+>
+> The argument `-I` starts the i-Telex client ;  the argument `-I <port>` starts client AND the server listening at  `<port>`.
+>
+
+> [!NOTE]
+>
+> Instead of using [command line arguments](SW_ConfigCmdLine), you could also (= should better) adapt the [configuration file](SW_ConfigJSON) to your needs and then call `telex.py`without further arguments.
+

@@ -34,6 +34,7 @@ For use in conjunction with [rssFileWriter.py](SW_RSS-FileWriter), be careful to
 | :--- | --- | :--- |
 | pathname | 'news'| Directory to be monitored for printable files
 
+### Eample Config File snippet
 ```JSON
        "news": {
             "type": "news",
