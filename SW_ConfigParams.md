@@ -53,19 +53,23 @@ IRC|irc\_port|6697|1024 ... 65535|IP port of IRC server
 IRC|irc\_nick|"telextest"|string|Nick name
 IRC|irc\_channel|"#tctesting"|string|IRC Channel to use
 ||||
-ITelex|tns_srv|defaults|list of FQDNs,IPV4-addresses| specify tns-hosts to use, should normally be left at the built in values, use for debugging purposes only. First entry has highest priority, last one has lowest 
-ITelexClient|tns\_port|11811|number|TCP port number of tns\_host (tns=“TeilNehmerServer“) 
+ITelex|tns_srv|""[tlnserv.teleprinter.net,<br />tlnserv2.teleprinter.net,<br />tlnserv3.teleprinter.net]"|list of FQDNs,IPV4-addresses| specify tns-hosts to use. ranking: First entry has highest priority, last one has lowest 
+ITelex|tns\_port|11811|number|TCP port number of tns\_host (tns=“TeilNehmerServer“) 
 ITelexClient|userlist|"userlist.csv"|string|filename of file containing speed dials, syntax see userlist_example.csv
 ||||
 ITelexSrv|port|2342|1024 ... 65535|TCP port number (ports <1024 are privileged and not accessible for normal users)
 ITelexSrv|tns_dynip_number|0|positive integer|Initially 0 (disable dynamic IP update). Set to own i-Telex calling number to enable dynamic IP update – must be agreed on with i-Telex administrators.
 ITelexSrv|number|0|positive integer|alias for tns-dynip-number, deprecated
 ITelexSrv|tns_pin|None|positive integer < 65536|PIN for dynamic IP update; set according to i-Telex administrator‘s instructions
-ITelexSrv|block_ascii|true|false/true|if true, block non-I-Telex connections (ASCII, PortScans,...) (from Rel 2023-07 on)
+ITelexSrv|block_ascii|true|false/true|if true, block non-I-Telex connections (ASCII, PortScans,...)
 ||||
 ITelexCentralex|centralex|false|true/false| if true, use the centralex protocol 
 ITelexCentralex|centralex\_srv|"tlnserv2.teleprinter.net"|string|FQDN or IP-Address of centralex server
 ITelexCentralex|centralex\_port|49491|pos. integer|TCP port number of centralex service
+||||
+KeyPad|device_name| string |none|part of device name to select a special keyboard/keypad device
+KeyPad|show_key_name| true/false|true| show key names 
+KeyPad|KEYS| dictionary |none|Dictionary of key values, consists of the following keys: `KEY_KP[[0..9]\|DOT\|PLUS\|MINUS\|ASTERISK\|SLASH\|ENTER]`
 ||||
 Log|filename|"log.txt"|string|path to logfile
 ||||
@@ -105,7 +109,7 @@ RPiTTY|bytesize|5|5 … 8|# of databits
 RPiTTY|stopbits|1.5|1 / 1.5 / 2|# of stopbits
 RPiTTY|pin\_txd|17|number|GPIO# of TX-Data pin
 RPiTTY|inv\_txd|false|false / true|If true, use inverted signal on TX-Data pin, not possible with PIGPIO
-RPiTTY|txd_powersave|false|false/true| If true, switch off the loop current in "ZZ" status. Should be used together with `pin_power` option of device RPiCtrl (from Rel 2024-08 on)
+RPiTTY|txd_powersave|false|false/true| If true, switch off the loop current in "ZZ" status. Should be used together with `pin_power` option of device RPiCtrl 
 RPiTTY|pin\_dir|0|number|GPIO# of DIR pin. This pin is set to 1 on transmitting each byte for hardware loopback supression
 RPiTTY|pin\_rxd|27|number|GPIO# of RX-Data pin
 RPiTTY|inv\_rxd|false|false / true|If true, use inverted signal on RX-Data pin
