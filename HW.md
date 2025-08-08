@@ -21,6 +21,8 @@ Possible schematics are proposed in the corresponding sections. Feel free to ada
 
 **For those who prefer to have ready-made PCB's there is a supplemental project [piTelex.supplement](https://github.com/fablab-wue/piTelex.supplement) where they can find many ressources for the hardware part of the project.**
 
+For TW39 applications, there is another hardware proposal including PCB layouts and detailed description at https://github.com/rwobrecht/piTelex-contrib .
+
 ### Examples
 The section about built examples shows the flexibility of piTelex concerning hardware interfaces and also gives some hints for a succesful interaction of the hard- and software components.
 
