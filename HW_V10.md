@@ -1,8 +1,12 @@
 # Electronic for V.10 Interface
 
-The German company __TeKaDe__ produced teletypes for the German military (Bundeswehr). The gray office version __FS220(Z)__ was delivered with the well known TW39-interface and was powered with 220 volts. The green portable/outdoor version __FS200(Z)__ comes with  __V.10-interface__ and a power connector for a 24 volt truck battery. This teletype was build to work with the control device (FSG) __FAG200__ which converts the V.10 signal to TW39 or ED1000.
+The German company __TeKaDe__ produced teletypes for the German military (Bundeswehr). The gray office version __FS220(Z)__ was delivered with the well known TW39-interface and was powered with 220 volts. The green portable/outdoor version __FS200(Z)__ comes with  __V.10-interface__ and a power connector for a 24 volt truck battery. This teletype was built to work with the control device (FSG) __FAG200__ which converts the V.10 signal to TW39 or ED1000.
 
-Nowadays the teletypes are not longer used by the military and sold out on eBay and some military shops.
+The interface cards are pluggable and can be exchanged.
+
+If you own a FAG200, you can connect it to piTelex as a standard TW39 resp. ED1000 Teletype.
+
+In addition, piTelex offers several options to connect a V.10 equipped FS2[0,2]0 teletype directly i.e without an FSG.
 
 For FS200 / FS220 images see https://old.fernschreibamt-hausneindorf.de/html/tekade_fs220.html
 
@@ -108,4 +112,7 @@ An optional LED can be connected between relay-output GPIO and ground to display
 
 > [!NOTE]
 >
-> Besides these circuits, there is another solution which uses MAX232 line drivers: [Example_V10RPiV2](Example_V10RPiV2).
+> Besides these circuits, there is another solution which uses MAX232 line drivers. The MAX232 supports the symmetric voltages of the V.10 protocol and avoids the "negative voltages hack"
+
+[Example_V10RPiV2](Example_V10RPiV2).
+
