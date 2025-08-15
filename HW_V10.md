@@ -81,7 +81,7 @@ Optional a LED can be connected between DTR and ground to display an established
 
 ---
 
-## V.10 Interface with Raspberry Pi over GPIO
+## V.10 Interface with Raspberry Pi over GPIO (Version 1)
 
 #### Adapter Schematic with (Hardware) Local Echo
 
@@ -110,9 +110,14 @@ An optional LED can be connected between relay-output GPIO and ground to display
 >
 > See also implementation example: [Example_V10RPi](Example_V10RPi)
 
-> [!NOTE]
->
-> Besides these circuits, there is another solution which uses MAX232 line drivers. The MAX232 supports the symmetric voltages of the V.10 protocol and avoids the "negative voltages hack"
+## V.10 Interface with Raspberry Pi over GPIO (Version 2, uses MAX232 driver)
 
+Besides these circuits, there is another solution. The MAX232 supports the symmetric voltages of the V.10 protocol and avoids the "negative voltages hack".
+
+
+- The full PCB data can be found here:
+  https://github.com/fablab-wue/piTelex.supplement/tree/master/PCB_KiCad/piTelex_V10_1.0.0
+
+- A built example is described here:
 [Example_V10RPiV2](Example_V10RPiV2).
 
