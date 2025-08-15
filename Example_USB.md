@@ -33,7 +33,7 @@ Most PCBs with the CH340 chip do not route the CTS pin to a connector. Use a thi
 
 On some CH340-Adapter boards, the CTS line can be accessed via a soldering point like here:
 
-<img src="img/CH340.png" width="120px">
+<img src="img/CH340-CTS.jpg" width="120px">
 ---
 
 ## Software
