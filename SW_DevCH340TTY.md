@@ -98,17 +98,7 @@ inverse\_rts|false|false / true|If true, use inverted signal
           "loopback": false
         },
     
-        # TeKaDe FS200 or FS220 over V.10 interface (new pinout) with UART for Banana Pi, Orange Pi, ... (Allwinner H2, H3, H5, not H53x)
-        # Pins on 40p/26p connector for onboard UART 2: RXT:11, TXD:13, CTS:15, RTS:22
-        "CH340TTY": {
-          "type": "CH340TTY",
-          "enable": false,
-          "portname": "/dev/ttyS2",    # onboard UART 2
-          "baudrate": 200,             # 50, 75, 100, 200
-          "mode": "V10",
-          "coding": 0,                 # 0=ITA2
-          "loopback": false
-        }, 
+
 ```
 
 ### RTS/CTS Hack for TW39
@@ -117,7 +107,8 @@ To decode the TW39 protocol correctly, it is necessary to detect a permanent low
 
 __Therefore the pin RXD has to be connected to pin CTS of the CH340 chip.__
 
-Most PCBs with the CH340 chip do not route the CTS pin to a connector. Use a thin wire to connect the pins 3 and 9 directly on the chip.
+Most PCBs with the CH340 chip do not route the CTS pin to a connector. Use a thin wire to connect the pins 3 and 9 directly on the chip. Some adapter boards provide a soldering point for the signals RTS and CTS, so you don't have to solder directly at the chip
 
 <img src="img/CH340.png" width="120px">
+<img src="img/CH340CTS.jpg" width="420px">
 
