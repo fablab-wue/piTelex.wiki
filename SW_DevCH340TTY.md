@@ -109,6 +109,6 @@ __Therefore the pin RXD has to be connected to pin CTS of the CH340 chip.__
 
 Most PCBs with the CH340 chip do not route the CTS pin to a connector. Use a thin wire to connect the pins 3 and 9 directly on the chip. Some adapter boards provide a soldering point for the signals RTS and CTS, so you don't have to solder directly at the chip
 
-<img src="img/CH340.png" width="120px">
-<img src="img/CH340CTS.jpg" width="420px">
+<img src="img/CH340.png" width="180px">
+<img src="img/CH340-CTS.jpg" width="320px">
 
