@@ -31,6 +31,7 @@ Most PCBs with the CH340 chip do not route the CTS pin to a connector. Use a thi
 
 <img src="img/CH340.png" width="120px">
 
+
 ---
 
 ## Software
