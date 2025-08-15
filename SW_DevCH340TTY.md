@@ -6,7 +6,7 @@
 
 Using an adapter board (or adapter cable - for V.10) based on the chip CH340 the device is detected as normal (virtual) serial interface. In Windows the device is shown as `COMx:`. In Linux it is often shown as `/dev/ttyUSBx` (may vary depending on the OS version...). With the Python library "PySerial" all necessary settings can be done to handle 50 baud, 5 data-bits and 1.5 stop-bits. Also, the handshake pins RTS and DTR can be set by this library.
 
-The TTL output signals of the CH340 chip can drive some interface hardware for a TW39 / TWM / V.10 / EDS teleprinter. Examples can be found [here](Example_USB).
+TTL output signals of the CH340 PCB can drive some interface hardware for a TW39 / TWM / V.10 / EDS teleprinter. Examples can be found [here](Example_USB).
 
 > [!CAUTION]
 >
