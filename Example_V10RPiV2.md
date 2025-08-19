@@ -1,23 +1,11 @@
-# Example with V.10 at Raspberry Pi V2
+# Second Example with V.10 at Raspberry Pi, using GPIO lines and a MAX232 line driver
 
 
-<img src="img/PCB_V10_V2_overview.jpeg" width="640px">
-<img src="img/PCB_V10_V2_detail.jpeg" width="640px">
-
-For this design a PCB was made.
+The schematics design is based on MAX232 chip to support the full V.10 specification (without negative voltage hack).
 
 Main features:
 * correct V.10 voltage level
-* wired-or (2 diodes and resistor) for printing own typed characters in red and incoming characters in black
-* reconfigurable (solder pads) for V.24 with TXD, RXD, RTS, CTS
-
-Additional (optional) features:
-* I2C connector
-* NeoPixel connector
-* 1 user-button connector (medium cable length)
-* off-button connector (short cable length)
-* duo-color-LED to show the connection status
-* SSR connector for power saving
+* wired-and (2 diodes and resistor) for printing own typed characters in red and incoming characters in black
 
 
 
@@ -30,8 +18,6 @@ All you need is a Raspberry Pi, a MAX232 as driver and a hand full of resistors,
 See PDF-file:
 https://github.com/fablab-wue/piTelex.supplement/blob/master/PCB_KiCad/piTelex_V10_1.0.0/PDF/piTelex_V10_1.0.0.pdf
 
-
-This design is based on MAX232 chip to support the full V.10 specification (without negative voltage hack).
 
 > __For more electronic details see [Electronic for V.10](HW_V10).__
 ---
@@ -48,6 +34,24 @@ This design is based on MAX232 chip to support the full V.10 specification (with
 | 4 | TXD | 3 | D2 | from RPi to teletype
 | 5 | CTS | 4 | S2 | status/observe line. Goes to high if teletype is in LIN-mode
 | 6 | RTS | - | - | not used
+
+
+### Printed circuit board
+A PCB was designed which fulfills the above aspects and provides additional options:
+
+Additional (optional) features:
+* I2C connector
+* NeoPixel connector
+* 1 user-button connector (medium cable length)
+* off-button connector (short cable length)
+* duo-color-LED to show the connection status
+* SSR connector for power saving
+* reconfigurable (solder pads) for V.24 with TXD, RXD, RTS, CTS
+
+<img src="img/PCB_V10_V2_overview.jpeg" width=300px">
+<img src="img/PCB_V10_V2_detail.jpeg" width="300px">
+
+It can be dowloaded from https://github.com/fablab-wue/piTelex.supplement/blob/master/PCB_KiCad/piTelex_V10_1.0.0/
 
 ## Software
 
@@ -77,6 +81,8 @@ The settings in the file `telex.json` have to be adapted:
       "coding": 0,                 # 0=ITA2
       "loopback": false
     },
+
+<!--
 ```
 > Note: To use the i-Telex communication module, enable and configure the i-Telex section in `telex.json`.
 
@@ -85,4 +91,5 @@ Start the program `telex.py` with no arguments on RPi-Linux:
 ```bash
 $ ./telex.py
 ```
+-->
 
