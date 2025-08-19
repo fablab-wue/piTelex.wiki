@@ -1,16 +1,21 @@
-# Electronic for V.10 Interface
+# Electronics for V.10 Interface
 
-The German company __TeKaDe__ produced teletypes for the German military (Bundeswehr). The gray office version __FS220(Z)__ was delivered with the well known TW39-interface and was powered with 220 volts. The green portable/outdoor version __FS200(Z)__ comes with  __V.10-interface__ and a power connector for a 24 volt truck battery. This teletype was built to work with the control device (FSG) __FAG200__ which converts the V.10 signal to TW39 or ED1000.
-
+The German company __TeKaDe__ produced teletypes for the German military (Bundeswehr). The gray office version __FS220Z__ was delivered with the well known TW39-interface and was powered with 220 volts. The green portable/outdoor version __FS200Z__ comes with  __V.10-interface__ and a power connector for a 24 volt truck battery. This teletype was built to work with the control device (FSG) __FAG200__ which converts the V.10 signal to TW39 or ED1000. The teletypes are often named omitting the "Z", which only means "zugelassen" (German for "approved") especially in terms of radiation problems.
 The interface cards are pluggable and can be exchanged.
-
-If you own a FAG200, you can connect it to piTelex as a standard TW39 resp. ED1000 Teletype.
-
-In addition, piTelex offers several options to connect a V.10 equipped FS2[0,2]0 teletype directly i.e without an FSG.
 
 For FS200 / FS220 images see https://old.fernschreibamt-hausneindorf.de/html/tekade_fs220.html
 
-#### V.10 Pin Description
+If you own a FAG200, you can connect it to piTelex as a standard TW39 resp. ED1000 Teletype.
+
+In addition, piTelex offers several options to connect a  FS2[0,2]0 teletype directly i.e without an FSG.
+
+If your FS200/FS220 has a single current interface with an ADo8 plug, the page [piTelex replaces FSG](https://github.com/fablab-wue/piTelex/wiki/Example_FSG) is what you should read.
+
+Those who own a FS200/FS220 with a V.10 interface,continue reading here :)
+
+
+
+## V.10 Pin Description
 
 | Name | Pin* | Description |
 | --- | --- | --- |
@@ -29,13 +34,14 @@ For FS200 / FS220 images see https://old.fernschreibamt-hausneindorf.de/html/tek
 
 ## V.10 Interface with USB-RS232 Adapter
 
-The __FS200__ (or FS220 with V.10-interface-board) can be connected directly to a PC or Raspberry Pi without any FSG. __Only a USB-serial-adapter and some wires are needed__.
+The FS200/FS220 with V.10-interface-board) can be connected directly to a PC or Raspberry Pi without any FSG. 
+__Only a USB-serial-adapter and some wires are needed__.
 
 <img src="img/V.10.JPG" width="320px">
 
 The V.10 definition is near to V.24 (RS-232) with a voltage limit of -6...6V. Modern USB-adapters use a voltage range of about -5...5V. So the two 'worlds' can be connected without any hardware damage.
 
-In online stores one can find adapter cables which convert USB to RS-232 (not TTL) with a 9-pin Sub-D connector.
+In online stores one can find adapter cables which convert USB to RS-232 (not TTL !) with a 9-pin Sub-D connector.
 
 > [!IMPORTANT]
 >
@@ -44,7 +50,7 @@ In online stores one can find adapter cables which convert USB to RS-232 (not TT
 
 
 
-#### Standard Adapter Schematics
+### Version 1: Standard Adapter Schematics
 
 All you need for communication with the teletype are two connectors and wires (the gray connections are optional):
 
@@ -53,7 +59,7 @@ All you need for communication with the teletype are two connectors and wires (t
 This works with the FS220/FS200 set to `Dx` (full duplex) and echoed characters back by software.
 
 
-#### Adapter Schematic with (Hardware) Local Echo Hack
+### Version 2: Adapter Schematic with (Hardware) Local Echo Hack
 
 If you want to have a local echo (seeing own typed character) then switch the FS220/FS200 to `HDx` (half duplex) and use the following hack schematics:
 
@@ -81,9 +87,9 @@ Optional a LED can be connected between DTR and ground to display an established
 
 ---
 
-## V.10 Interface with Raspberry Pi over GPIO (Version 1)
+## V.10 Interface with Raspberry Pi over GPIO (Version 1, low cost)
 
-#### Adapter Schematic with (Hardware) Local Echo
+### Adapter Schematic with (Hardware) Local Echo
 
 If you want to have a local echo (seeing own typed character) then switch the FS220/FS200 to `HDx` (half duplex) and use the following hack schematics:
 
@@ -106,18 +112,17 @@ With this change and duplex switch set to `HDx` the own typed text is printed in
 
 An optional LED can be connected between relay-output GPIO and ground to display ready-for-dial state and an established connection.
 
-> [!TIP]
->
-> See also implementation example: [Example_V10RPi](Example_V10RPi)
+A built example can be found here: [Example_V10RPi](Example_V10RPi)
+
+--- 
 
 ## V.10 Interface with Raspberry Pi over GPIO (Version 2, uses MAX232 driver)
 
-Besides these circuits, there is another solution. The MAX232 supports the symmetric voltages of the V.10 protocol and avoids the "negative voltages hack".
+The more complex version uses the MAX232 which supports the symmetric voltages of the V.10 protocol and avoids the "negative voltages hack".
 
 
-- The full PCB data can be found here:
+- The Schematics and full PCB data can be found here:
   https://github.com/fablab-wue/piTelex.supplement/tree/master/PCB_KiCad/piTelex_V10_1.0.0
 
-- A built example is described here:
-[Example_V10RPiV2](Example_V10RPiV2).
+- A built example is described here: [Example_V10RPiV2](Example_V10RPiV2).
 
