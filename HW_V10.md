@@ -74,19 +74,14 @@ Electronic parts:
  - R<sub>LED</sub> : 1 kOhm
 
 With this change and duplex switch set to `HDx` the own typed text is printed in red and the text from the PC/RPi is printed in black.
+**A software send/echo back does not print in red! The machine is designed to get back each bit immediately for this feature.**
 
-Optional a LED can be connected between DTR and ground to display an established connection or whatever the software signals with the DTR line.
+As an option a LED can be connected between DTR and ground to indicate an established connection or whatever the software signals with the DTR line.
 
 <img src="img/V10AdapterVar2a.jpg" width="320px">
 
-> [!NOTE]
->
-> A software send/echo back does not print in red! The machine is designed to get back each bit immediately for this feature.
+A built example is described in [V.10 example](Example_V10)
 
-> [!TIP]
->
-> See also implementation example [V.10 example](Example_V10)
->
 
 ---
 
