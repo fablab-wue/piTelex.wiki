@@ -1,27 +1,37 @@
-# Example with TW39 Compact USB Interface
+# Current Loop Example with Compact USB Interface
+
 ## Hardware
 
 The idea is to connect a single current teletype to a PC running Windows or Linux using a TTL<->USB adapter in its basic functionality.
 This minimal setup could be expanded to include a high-voltage power supply and polarity reversal relay, enabling true TW39 and allowing an FSG to be connected. However, the hardware requirements are higher and, due to the expanded possibilities, this is more likely to be implemented using a Raspberry Pi GPIO controller.
 
-This can be used with a Windows-PC, Linux-PC, Mac (not tested) and Raspberry Pi.
+The example shown here can be used with a Windows-PC, Linux-PC, Mac (not tested) and Raspberry Pi.
+
+### Block diagram
+Besides the CH340-USB-Adapter and the RX and TX data from the TTY interface circuit, a current regulated power supply for the line loop is required.
+<img src="img/TelexCH340.png" width="504px">
 
 ### Schematics
+This more detailed schematics show a realization example. It uses a step-up coverter to generate a line voltage of about 24V, an LM317 in conjunction with a resistor as current regulator, and finally a BC337 transistor for switching the line for TX data.
 
 <img src="img/TelexUSB3.png" width="518px">
 
 
+
+
+### Assembled circuits
+
+### Version 1
+
+Here is the first approach with a USB to TTL adapter (middle), a DC/DC converter (bottom) and a self-made-board (top) for current regulator, reading and controlling the loop.
+
 <img src="img/USB.JPG" width="320px">
-
-This is the first approach with a USB to TTL adapter (middle), a DC/DC converter (bottom) and a self-made-board (top) for current regulator, reading and controlling the loop.
-
-<img src="img/TelexCH340.png" width="504px">
 
 ### Version 2
 
 <img src="img/USBCase.JPG" width="400px">
 
-The actual version uses the base PCB from the Raspberry Pi project part which is mounted in a lasered plywood case together with a DC/DC converter 5 to 30V and the CH340 board.
+This version uses the base PCB from the Raspberry Pi project part which is mounted in a lasered plywood case together with a DC/DC converter 5 to 30V and the CH340 board.
 
 
 ### RTS/CTS Hack for TW39
@@ -38,6 +48,7 @@ On some CH340-Adapter boards, the CTS line can also be accessed via a soldering 
 
 <img src="img/CH340-CTS.jpg" width="300px" orientation="landscape">
 
+---
 ---
 
 ## Software
