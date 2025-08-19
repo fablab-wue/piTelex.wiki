@@ -9,10 +9,11 @@ The example shown here can be used with a Windows-PC, Linux-PC, Mac (not tested)
 
 ### Block diagram
 Besides the CH340-USB-Adapter and the RX and TX data from the TTY interface circuit, a current regulated power supply for the line loop is required.
+
 <img src="img/TelexCH340.png" width="504px">
 
 ### Schematics
-This more detailed schematics show a realization example. It uses a step-up coverter to generate a line voltage of about 24V, an LM317 in conjunction with a resistor as current regulator, and finally a BC337 transistor for switching the line for TX data.
+The more detailed schematics show a step-up coverter to generate a line voltage of about 24V, an LM317 in conjunction with a resistor as current regulator, and finally a BC337 transistor for switching the line for TX data.
 
 <img src="img/TelexUSB3.png" width="518px">
 
