@@ -51,6 +51,16 @@ Additional (optional) features:
 
 The PCB data be dowloaded from https://github.com/fablab-wue/piTelex.supplement/blob/master/PCB_KiCad/piTelex_V10_1.0.0/
 
+#### Jumpers
+|No. |Use|
+|----|-----|
+| 1,3 | select GPIO input lines for RXD/TXD|
+| 2 | enable/disable hardware loopback|
+| 4 | select full (+/- 9V) or reduced (+/-6V] V.10 voltage|
+| 5 | enabale/disable external power relay (SSR)|
+
+---
+
 ## Software
 
 For piTelex installation see [SW_Install](SW_Install)
