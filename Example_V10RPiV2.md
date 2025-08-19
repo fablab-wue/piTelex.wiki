@@ -3,9 +3,18 @@
 
 The schematics design is based on MAX232 chip to support the full V.10 specification (without negative voltage hack).
 
-Main features:
-* correct V.10 voltage level
-* wired-and (2 diodes and resistor) for printing own typed characters in red and incoming characters in black
+* Main features:
+  * correct V.10 voltage level
+  * wired-and (2 diodes and resistor) for printing own typed characters in red and incoming characters in black
+
+* Additional (optional) features:
+  * I2C connector
+  * NeoPixel connector
+  * 1 user-button connector (medium cable length)
+  * off-button connector (short cable length)
+  * duo-color-LED to show the connection status
+  * SSR connector for power saving
+  * reconfigurable (solder pads) for V.24 with TXD, RXD, RTS, CTS
 
 
 
@@ -16,13 +25,9 @@ All you need is a Raspberry Pi, a MAX232 as driver and a hand full of resistors,
 ### Schematics
 <img src="img/piTelex_V10_1.0.0.png" >
 
+#### Connectors
 
-> __For more electronic details see [Electronic for V.10](HW_V10).__
-
-
-### Connectors
-
-#### J6 - V.10 (V.24) to teletype
+##### J6 - V.10 (V.24) to teletype
 
 | Pin | Name | Pin DSub | V.10 Name | Comment |
 | - | - | - | - |- |
@@ -34,22 +39,6 @@ All you need is a Raspberry Pi, a MAX232 as driver and a hand full of resistors,
 | 6 | RTS | - | - | not used
 
 
-### Printed circuit board
-A PCB was designed which fulfills the above aspects and provides additional options:
-
-Additional (optional) features:
-* I2C connector
-* NeoPixel connector
-* 1 user-button connector (medium cable length)
-* off-button connector (short cable length)
-* duo-color-LED to show the connection status
-* SSR connector for power saving
-* reconfigurable (solder pads) for V.24 with TXD, RXD, RTS, CTS
-
-<img src="img/PCB_V10_V2_overview.jpeg" width="400px">
-<img src="img/PCB_V10_V2_detail.jpeg" width="400px">
-
-The PCB data be dowloaded from https://github.com/fablab-wue/piTelex.supplement/blob/master/PCB_KiCad/piTelex_V10_1.0.0/
 
 #### Jumpers
 |No. |Use|
@@ -58,6 +47,16 @@ The PCB data be dowloaded from https://github.com/fablab-wue/piTelex.supplement/
 | 2 | enable/disable hardware loopback|
 | 4 | select full (+/- 9V) or reduced (+/-6V] V.10 voltage|
 | 5 | enabale/disable external power relay (SSR)|
+
+
+### Printed circuit board
+A PCB is available for the above schematics:
+
+<img src="img/PCB_V10_V2_overview.jpeg" width="400px">
+<img src="img/PCB_V10_V2_detail.jpeg" width="400px">
+
+The PCB data be dowloaded from https://github.com/fablab-wue/piTelex.supplement/blob/master/PCB_KiCad/piTelex_V10_1.0.0/
+
 
 ---
 
