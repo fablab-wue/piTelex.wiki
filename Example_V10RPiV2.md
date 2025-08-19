@@ -14,9 +14,7 @@ Main features:
 All you need is a Raspberry Pi, a MAX232 as driver and a hand full of resistors, capacitors and diodes.
 
 ### Schematics
-
-See PDF-file:
-https://github.com/fablab-wue/piTelex.supplement/blob/master/PCB_KiCad/piTelex_V10_1.0.0/PDF/piTelex_V10_1.0.0.pdf
+<img src="img/piTelex_V10_1.0.0.png" width="600px">
 
 
 > __For more electronic details see [Electronic for V.10](HW_V10).__
