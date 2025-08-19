@@ -1,17 +1,17 @@
 # Electronics for V.10 Interface
 
-The German company __TeKaDe__ produced teletypes for the German military (Bundeswehr). The gray office version __FS220Z__ was delivered with the well known TW39-interface and was powered with 220 volts. The green portable/outdoor version __FS200Z__ comes with  __V.10-interface__ and a power connector for a 24 volt truck battery. This teletype was built to work with the control device (FSG) __FAG200__ which converts the V.10 signal to TW39 or ED1000. The teletypes are often named omitting the "Z", which only means "zugelassen" (German for "approved") especially in terms of radiation problems.
+The german company __TeKaDe__ produced teletypes for the German military (Bundeswehr). The gray office version __FS220Z__ was delivered with the well known TW39-interface and was powered with 220 volts. The green portable/outdoor version __FS200Z__ comes with  __V.10-interface__ (which is similar to RS232 or V.24) and a power connector for a 24 volt truck battery. This teletype was built to work with the control device (FSG) __FAG200__ which converts the V.10 signal to TW39 or ED1000. The teletypes are often named omitting the "Z", which only means "zugelassen" (German for "approved") especially in terms of radiation problems.
 The interface cards are pluggable and can be exchanged.
 
 For FS200 / FS220 images see https://old.fernschreibamt-hausneindorf.de/html/tekade_fs220.html
 
-If you own a FAG200, you can connect it to piTelex as a standard TW39 resp. ED1000 Teletype.
+* If you own a FAG200, you can connect it to piTelex as a standard TW39 resp. ED1000 Teletype.
 
-In addition, piTelex offers several options to connect a  FS2[0,2]0 teletype directly i.e without an FSG.
+**In addition, piTelex offers several options to connect a  FS200/FS220 teletype directly i.e without an FSG.**
 
-If your FS200/FS220 has a single current interface with an ADo8 plug, the page [piTelex replaces FSG](https://github.com/fablab-wue/piTelex/wiki/Example_FSG) is what you should read.
+* If your FS200/FS220 has a single current interface with an ADo8 plug, the page [piTelex replaces FSG](Example_FSG) is what you should read.
 
-Those who own a FS200/FS220 with a V.10 interface,continue reading here :)
+* Those who own a FS200/FS220 with a V.10 interface, please continue reading here :)
 
 
 
