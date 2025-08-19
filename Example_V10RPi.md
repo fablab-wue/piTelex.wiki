@@ -1,4 +1,4 @@
-# Example with V.10 at Raspberry Pi
+# Example with V.10 at Raspberry Pi, using GPIO lines
 
 
 ## Hardware
@@ -41,6 +41,8 @@ The settings in the file `telex.json` have to be adapted:
       "loopback": false
     },
 ```
+<!--
+
 > Note: To use the i-Telex communication module, enable and configure the i-Telex section in `telex.json`.
 
 Start the program `telex.py` with no arguments on RPi-Linux:
@@ -48,4 +50,5 @@ Start the program `telex.py` with no arguments on RPi-Linux:
 ```bash
 $ ./telex.py
 ```
+-->
 
