@@ -70,7 +70,7 @@
   * [with USB sound card](Example_ED1000)
 * __V.10__ (TeKaDe FS200, FS220)
   * [with USB<->RS232 Adapter (CH340)](Example_V10)
-  * [with RPi GPIO](Example_V10RPi)
+  * [with RPi GPIO (low cost)](Example_V10RPi)
   * [with RPi GPIO and MAX232](Example_V10RPiV2)
   * [FS200Z/FS220Z Short HOWTO](HOWTO_FS200)
 
