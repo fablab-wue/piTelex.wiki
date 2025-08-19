@@ -5,7 +5,7 @@ The schematics design is based on MAX232 chip to support the full V.10 specifica
 
 * Main features:
   * correct V.10 voltage level
-  * wired-and (2 diodes and resistor) for printing own typed characters in red and incoming characters in black
+  * wired-or (2 diodes and resistor) for printing own typed characters in red and incoming characters in black
 
 * Additional (optional) features:
   * I2C connector
