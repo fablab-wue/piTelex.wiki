@@ -1,18 +1,21 @@
 # Example with TW39 Compact USB Interface
 ## Hardware
 
-<img src="img/USB.JPG" width="320px">
+The idea is to connect a single current teletype to a PC running Windows or Linux using a TTL<->USB adapter in its basic functionality.
+This minimal setup could be expanded to include a high-voltage power supply and polarity reversal relay, enabling true TW39 and allowing an FSG to be connected. However, the hardware requirements are higher and, due to the expanded possibilities, this is more likely to be implemented using a Raspberry Pi GPIO controller.
 
-This is the first approach with a USB to TTL adapter (middle), a DC/DC converter (bottom) and a self-made-board (top) for current regulator, reading and controlling the loop.
-
-<img src="img/TelexCH340.png" width="504px">
-
+This can be used with a Windows-PC, Linux-PC, Mac (not tested) and Raspberry Pi.
 
 ### Schematics
 
 <img src="img/TelexUSB3.png" width="518px">
 
-This can be used with a Windows-PC, Linux-PC, Mac (not tested) and Raspberry Pi.
+
+<img src="img/USB.JPG" width="320px">
+
+This is the first approach with a USB to TTL adapter (middle), a DC/DC converter (bottom) and a self-made-board (top) for current regulator, reading and controlling the loop.
+
+<img src="img/TelexCH340.png" width="504px">
 
 ### Version 2
 
@@ -31,9 +34,10 @@ Most PCBs with the CH340 chip do not route the CTS pin to a connector. Use a thi
 
 <img src="img/CH340.png" width="120px">
 
-On some CH340-Adapter boards, the CTS line can be accessed via a soldering point like here:
+On some CH340-Adapter boards, the CTS line can also be accessed via a soldering point like here:
 
-<img src="img/CH340-CTS.jpg" width="340px">
+<img src="img/CH340-CTS.jpg" width="300px" orientation="landscape">
+
 ---
 
 ## Software
