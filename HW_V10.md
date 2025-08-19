@@ -16,6 +16,7 @@ For FS200 / FS220 images see https://old.fernschreibamt-hausneindorf.de/html/tek
 
 
 ## V.10 Pin Description
+V.10 uses a DB25 connector with the male version at the teleprinter.
 
 | Name | Pin* | Description |
 | --- | --- | --- |
@@ -29,6 +30,8 @@ For FS200 / FS220 images see https://old.fernschreibamt-hausneindorf.de/html/tek
 | E... | 7, 9, 11, (12, 13, 14) | Ground|
 
 *) Pins on 25 pin Sub-D male plug.
+
+The input circuits of the V.10 interface used in the FS200/FS220 tolerate voltages of +/-9V without damages
 
 ---
 
