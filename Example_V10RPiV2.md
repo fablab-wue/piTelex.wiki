@@ -14,7 +14,7 @@ Main features:
 All you need is a Raspberry Pi, a MAX232 as driver and a hand full of resistors, capacitors and diodes.
 
 ### Schematics
-<img src="img/piTelex_V10_1.0.0.png" width="600px">
+<img src="img/piTelex_V10_1.0.0.png" >
 
 
 > __For more electronic details see [Electronic for V.10](HW_V10).__
