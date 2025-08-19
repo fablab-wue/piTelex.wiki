@@ -13,7 +13,7 @@ Besides the CH340-USB-Adapter and the RX and TX data from the TTY interface circ
 <img src="img/TelexCH340.png" width="504px">
 
 ### Schematics
-The more detailed schematics show a step-up coverter to generate a line voltage of about 24V, an LM317 in conjunction with a resistor as current regulator, and finally a BC337 transistor for switching the line for TX data.
+The more detailed schematics show a step-up converter to generate a line voltage of about 24V, an LM317 in conjunction with a resistor as current regulator, an optocoupler to extract the RX data potential-free from the line and finally a BC337 transistor for switching the line for TX data.
 
 <img src="img/TelexUSB3.png" width="518px">
 
@@ -47,7 +47,7 @@ Most PCBs with the CH340 chip do not route the CTS pin to a connector. Use a thi
 
 On some CH340-Adapter boards, the CTS line can also be accessed via a soldering point like here:
 
-<img src="img/CH340-CTS.jpg" width="300px" orientation="landscape">
+<img src="img/CH340-CTS.jpg" width="300px" style="transform:rotate(90deg);">
 
 ---
 ---
