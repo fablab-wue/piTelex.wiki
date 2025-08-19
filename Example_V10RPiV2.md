@@ -20,7 +20,7 @@ https://github.com/fablab-wue/piTelex.supplement/blob/master/PCB_KiCad/piTelex_V
 
 
 > __For more electronic details see [Electronic for V.10](HW_V10).__
----
+
 
 ### Connectors
 
@@ -48,10 +48,10 @@ Additional (optional) features:
 * SSR connector for power saving
 * reconfigurable (solder pads) for V.24 with TXD, RXD, RTS, CTS
 
-<img src="img/PCB_V10_V2_overview.jpeg" width=300px">
-<img src="img/PCB_V10_V2_detail.jpeg" width="300px">
+<img src="img/PCB_V10_V2_overview.jpeg" width="400px">
+<img src="img/PCB_V10_V2_detail.jpeg" width="400px">
 
-It can be dowloaded from https://github.com/fablab-wue/piTelex.supplement/blob/master/PCB_KiCad/piTelex_V10_1.0.0/
+The PCB data be dowloaded from https://github.com/fablab-wue/piTelex.supplement/blob/master/PCB_KiCad/piTelex_V10_1.0.0/
 
 ## Software
 
@@ -82,8 +82,9 @@ The settings in the file `telex.json` have to be adapted:
       "loopback": false
     },
 
-<!--
+
 ```
+<!--
 > Note: To use the i-Telex communication module, enable and configure the i-Telex section in `telex.json`.
 
 Start the program `telex.py` with no arguments on RPi-Linux:
@@ -91,5 +92,6 @@ Start the program `telex.py` with no arguments on RPi-Linux:
 ```bash
 $ ./telex.py
 ```
+
 -->
 
