@@ -44,23 +44,22 @@ See [here](SW_imager) for details.
 
 
 
-### 2. Update your OS and reboot:
-
-```bash
-  $ sudo apt update
-  $ sudo apt upgrade
-  $ sudo shutdown -r now
-```
+### 2. Update your OS:
+* Update the apt database, then upgrade. Finally, reboot your system
+  ```bash
+    $ sudo apt update
+    $ sudo apt upgrade
+    $ sudo shutdown -r now
+  ```
 
 
 
 ### 3. Install required software:
 
 
-* Be sure that Python 3 is installed:
-
+* Ensure that Python 3 is installed:
   ```bash
-  $ sudo apt -y install python3
+  $ sudo apt install python3
   ```
 
   
@@ -84,13 +83,13 @@ See [here](SW_imager) for details.
   ```
 
 
-* Start pigpio daemon _(Raspberry Pi only)_
+* Start pigpio daemon 
 
   ```bash
   $ sudo systemctl start pigpiod
   ```
 
-* Check if daemon is running: _(Raspberry Pi only)_
+* Check if daemon is running: 
 
   ```bash
   $ sudo systemctl status pigpiod
@@ -98,7 +97,7 @@ See [here](SW_imager) for details.
 
     should say "running"...
 
-* Enable pigpio daemon to start at boot: _(Raspberry Pi only)_
+* Enable pigpio daemon to start at boot: 
 
   ```bash
   $ sudo systemctl enable pigpiod
@@ -148,28 +147,17 @@ Decide for yourself...
   ```
 
 #### b) Using git
-
-* Install git
-
+* First install git, then clone the repository as user `pi` into your home directory. If you want to download a branch other than the master branch, replace ‘master’ with the name of the desired branch.
   ```bash
   $ sudo apt -y install git
-  ```
-
-* Clone the github repository as normal user `pi`, i.e. <u>_without_</u> `sudo ...`
-
-  ```bash
   $ cd  
   $ git clone -b master https://github.com/fablab-wue/piTelex.git
   ```
-  
-  This will put the complete software tree (stable version) in a directory `piTelex` in your home directory. 
 
-  > [!NOTE]
-  > To clone a different branch, just change `master`to the name of the desired branch.
 
 ### 6. Finalize the installation
 
-* Make the python file executable 
+* Ensure that the main python file is executable: 
 
      ```bash
      $ cd ~/piTelex
@@ -183,10 +171,10 @@ Decide for yourself...
   ```
   
   Ideally, your terminal will present you a freshly blanked screen and after some seconds a line 
+
+   `-= TELEX (Rev. 001d 2025-005-20 13:36) =-`
   
-  `**-=TELEX=-**` 
-  
-  and a prompt.
+  and a cursor.
   If this happens: congratulations! Sit back and go for a cup of coffee... 
   But maybe either nothing happens, or you encounter a bunch of error messages. 
   
@@ -215,16 +203,14 @@ Decide for yourself...
 
 
 
-
+---
 
 
 ## PC-Windows
 
 * Install a Python interpreter with version 3.5 or higher (e.g. [Anaconda](https://www.anaconda.com/))
 
-* Download source from https://github.com/fablab-wue/piTelex.git as zip file
-
-* Expand the zip file to your disk (e.g. `C:\piTelex`)
+* Download the desired (probably the latest) release archive (zip file) from https://github.com/fablab-wue/piTelex/releases and extract it to disk.  This will put the complete software tree in a directory `piTelex-<year>-<month>` . Then rename `piTelex-year>-<month>` to `piTelex`, as piTelex assumes it's home in `piTelex`.
 
 * Start a command prompt (or Anaconda prompt) as administrator
 
@@ -244,23 +230,38 @@ Decide for yourself...
 
 * Start a command prompt (or Anaconda prompt) as normal user
 
-* Navigate to the piTelex directory:
+* Navigate to the piTelex directory (assuming \piTelex):
 
-      cd \piTelex
+      cd \piTelex 
 
 * Start program:
 
       python telex.py <args>
 
-> [!Note]
-> Depending on your python environment/setup you have to use the programs `python3` and `pip3` instead.
+  > [!Note]
+  > Depending on your python environment/setup you have to use the programs `python3` and `pip3` instead.
 
-Ideally, your terminal will present you a freshly blanked screen and after a couple of seconds a line "**-=TELEX=-**" and a flashing prompt.
-If this happens, sit back and go for a cup of coffee :1st_place_medal:  . 
-But chances are that you will encounter a bunch of error messages. Don't give up :-)
-piTelex isn't configured yet to meet your hardware environment. You may try to select the correct mode by specifying [command line        arguments](SW_ConfigCmdLine), but really fine grained control can only be achieved by editing the [configuration file](SW_ConfigJSON) to     reflect your needs. Now it's time to read the pages about the [Configuration](SW_Config) of your system. If the trouble persists, consult the [Debugging section](SW_DebugLog) for further tips. 
 
-In the meantime you may
+  Ideally, your terminal will present you a freshly blanked screen and after some seconds a line 
 
-  * Stop piTelex with Ctrl-C (possibly twice) or by entering `<ESC>`exit`<Enter>`
+     `-= TELEX (Rev. 001d 2025-005-20 13:36) =-`
+  
+  and a cursor.
+  If this happens: congratulations! Sit back and go for a cup of coffee... 
+  But maybe either nothing happens, or you encounter a bunch of error messages. 
+  
+   **Don't give up :-)**
+  
+  It is very likely that piTelex' initial standard configuration doesn't meet your environment. With luck, it is sufficient to select the correct mode by specifying [command line arguments](SW_ConfigCmdLine), but in most cases it will be necessary to edit the [configuration file](SW_ConfigJSON) to reflect your needs.
+  
+  > [!TIP]
+  >
+  > It is strongly recommended to read the section on [Configuration](SW_Config) of your system beforehand, for piTelex offers an overwhelming wealth of configuration options. Sit back and go for a cup of coffee... 
+  >
+  > In the meantime you may stop piTelex with Ctrl-C (possibly twice) or by entering `<ESC>`exit`<Enter>` . 
+  
+  If the trouble persists, consult the [Debugging section](SW_DebugLog) for further tips. 
+  
+
+
 
