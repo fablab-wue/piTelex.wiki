@@ -170,9 +170,9 @@ Decide for yourself...
   $ ./telex.py 
   ```
   
-  Ideally, your terminal will present you a freshly blanked screen and after some seconds a line 
+  Ideally, your terminal will present you a freshly blanked screen and after some seconds a line like:
 
-   `-= TELEX (Rev. 001d 2025-005-20 13:36) =-`
+   `-= TELEX (Rev. 001d 2025-05-20 13:36) =-`
   
   and a cursor.
   If this happens: congratulations! Sit back and go for a cup of coffee... 
@@ -242,9 +242,9 @@ Decide for yourself...
   > Depending on your python environment/setup you have to use the programs `python3` and `pip3` instead.
 
 
-  Ideally, your terminal will present you a freshly blanked screen and after some seconds a line 
+  Ideally, your terminal will present you a freshly blanked screen and after some seconds a line like:
 
-     `-= TELEX (Rev. 001d 2025-005-20 13:36) =-`
+     `-= TELEX (Rev. 001d 2025-05-20 13:36) =-`
   
   and a cursor.
   If this happens: congratulations! Sit back and go for a cup of coffee... 
