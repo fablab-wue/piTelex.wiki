@@ -154,23 +154,3 @@ Terminal|replace_esc|{}|char|Sequence to use as ESC character
 Terminal|show\_BuZi|true|false / true|If true, show special characters for Bu / Zi on terminal
 Terminal|show\_ctrl|true|false / true|if true, show control sequences on terminal
 Terminal|show\_info|false|false / true|if true, show additional info on terminal
-||||
-||||
-<!--Twitter-->|<!--consumer\_key-->|||<!--?-->
-<!--Twitter-->|<!--consumer\_secret-->|||<!--?-->
-<!--Twitter-->|<!--access\_token\_key-->|||<!--?-->
-<!--Twitter-->|<!--access\_token\_secret-->|||<!--?-->
-<!--Twitter-->|<!--follow-->|||<!--?-->
-<!--Twitter-->|<!--track-->|||<!--?-->
-<!--Twitter-->|<!--languages-->|||<!--?-->
-<!--Twitter-->|<!--url-->|||<!--?-->
-<!--Twitter-->|<!--host-->|||<!--?-->
-<!--Twitter-->|<!--port-->|||<!--?-->    
-||||
-<!--TwitterV2-->|<!--consumer\_key--> |<!--none-->|<!--string-->|
-<!--TwitterV2-->|<!--consumer_secret-->|<!--none-->|<!--string-->|
-<!--TwitterV2-->|<!--access_token-->|<!--none-->|<!--string-->|
-<!--TwitterV2-->|<!--access_token_secret-->|<!--none-->|<!--string-->|
-<!--TwitterV2-->|<!--bearer_token-->|<!--none-->|<!--string-->|
-<!--TwitterV2-->|<!--user_mentions-->|<!--none-->|<!--string-->|
-||||
