@@ -4,7 +4,7 @@ When your piTelex is finally configured to your needs and everything is working 
 
 ### via `systemd` and  `byobu` 
 
-(recommended; tested on Debian _buster_, _bullseye_ and _bookworm_):
+(recommended; tested on Debian _buster_, _bullseye_, _bookworm_ andt _trixie_):
 
 This method installs piTelex as a system service that can be managed with `systemctl` like any other system service like e.g. cups or samba. Furthermore it provides the possibility to hook up to a running piTelex session using `byobu` for debugging purposes or just to use piTelex' console `screen`. The installation part is somewhat more complex than with the other methods (see below), but the usability is more convenient with `systemd`. Here we go:
 
