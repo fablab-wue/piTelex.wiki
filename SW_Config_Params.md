@@ -1,12 +1,7 @@
-# SW_Config_Params
-
 This is a (mostly) complete list of configuration parameters for telex.json, grouped by modules/devices. 
 
 For more detailed description, see the resp. device page.
-
-
-
-- [ ] 
+ 
   | Module              | Parameter                   | Type/Range                                                 | Default                                                      | Comment                                                      |
   | ------------------- | --------------------------- | ---------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
   | (Global)            | continue\_with\_no\_printer | false / true                                               | true                                                         | if true, ignore missing / faulty printer device<br>if false, abort connections if teleprinter fails to start up |
