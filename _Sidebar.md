@@ -14,7 +14,7 @@
   * [Configuration File](SW_ConfigJSON)
   * [Devices](SW_Modules)
   * [Initial Setup](SW_ConfigInitial)
-  * [Summary of Config Params](SW_ConfigParams)
+  * [Summary of Config Params](SW_Config_Params)
 * [Logging](SW_DebugLog)
 * [Debugging tips](SW_Debug)
 * [Auto Start at Boot](SW_AutoStart)
