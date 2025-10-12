@@ -10,4 +10,4 @@
 
   https://github.com/rwobrecht/piTelex-contrib (with documentation in german)
 
-All proposals are designed with Kicad; the project files are available as well as Gerber-files needed for production.
+  All proposals are designed with Kicad; the project files are available as well as Gerber-files needed for production.
