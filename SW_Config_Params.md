@@ -1,4 +1,4 @@
-This is a (mostly) complete list of configuration parameters for telex.json, grouped by modules/devices. 
+### This is a (mostly) complete list of configuration parameters for telex.json, grouped by modules/devices. 
 
 For more detailed description, see the resp. device page.
  
