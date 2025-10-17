@@ -2,7 +2,7 @@
 
 ## Debian based Linux systems including Raspberry Pi OS
 
-verified for  Debian 11 (**bullseye**) and Debian 12 (**bookworm**)  and the corresponding Raspberry Pi OS versions
+verified for  Debian 11 (**bullseye**), Debian 12 (**bookworm**), Debian 13 (**trixie**)  and the corresponding Raspberry Pi OS versions
 
 >[!IMPORTANT]
 >These instructions assume that you have set the default user for `piTelex` to be 
@@ -21,18 +21,20 @@ See [here](SW_imager) for details.
 
   * **Boot the RPi** from this freshly flashed µSD-Card (First boot will take its time, so stay relaxed...)
 
-  * **Log in to your RPi** via secure shell: 
+  * **Log in to your RPi** 
+     * via secure shell: 
+         * linux systems: `ssh <user>@<hostname>`
+         * windows systems: use e.g. program `putty` as terminal software for logging in via ssh
 
-     * linux systems: `ssh <user>@<hostname>`
-
-     * windows systems: use e.g. program `putty` as terminal software for logging in via ssh
+     * or via USB-Keyboard and Monitor :-)
 
      Use `<hostname>` and `<user>` as well as the password as configured at flashing time (default user is `pi`, see above).
 
-
+<!--
   * **Set Raspberry Options**
 
-      Logged in to the RPi, use `sudo raspi-config` to set the following remaining options:
+      Logged in to the RPi, use `sudo raspi-config` to set options as needed.
+
      * Menu "**Interface options**":
          * Disable `SPI`
      * Menu "**System**":
@@ -41,7 +43,7 @@ See [here](SW_imager) for details.
          * Generate locales as needed
    > [!NOTE]
    > Depending on the OS version, the menu structure may vary.
-
+-->
 
 
 ### 2. Update your OS:
