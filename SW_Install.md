@@ -133,7 +133,7 @@ There are two methods to download and install the piTelex software.
 * **Release Archives** are statically packed and tested snaphots of the github repository. This ensures a definite software version which only contains the well known bugs :-)
 The archives are ZIP files and are named `<year>-<month>.zip`, e.g. `2025-02.zip` 
 
-* **Github** provides access to the development repositories of piTelex. Here you can obtain the very latest versions of piTelex, but on the other hand, there is a risk to download also the very latest bugs :-)
+* **Git** provides access to the development repositories of piTelex. Here you can obtain the very latest versions of piTelex, but on the other hand, there is a risk to download also the very latest bugs :-)
 
 Decide for yourself...
 
