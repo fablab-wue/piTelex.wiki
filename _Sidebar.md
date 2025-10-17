@@ -28,6 +28,7 @@
   * [Power supply for Current Loop](HW_ILoop_Power)
 * [Electronics for __ED1000__](HW_ED1000)
 * [Electronics for __V.10__](HW_V10)
+* [SEU-M Board](https://github.com/fablab-wue/MicroTelex/wiki/Electronic_SEU-M)
 * [PCB Layouts](HW_PCB)
 
 
