@@ -50,6 +50,7 @@
   * [Print predefined texts](SW_TextBlocks)
   * [Multiple piTelex Instances](SW_MultipleInstances)
   * [E-Mail notification for new telex](SW_NotifyMail)
+  * [Switching mains for the teletype](SW_MainsPower)
 
 * __Tips, Tools & Gadgets__
   * [Acccess SD-Card from Windows](SW_WinSDcard)
