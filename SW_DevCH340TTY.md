@@ -68,7 +68,7 @@ $ ./telex.py -W /dev/ttyUSB0
 
 | Param | Default | type/range|Description |
 | :--- | --- | --- | :--- |
-mode    | "TW39" | "TW39", "TWM", "V10", "EDS" |"TW39": current loop / Number Switch Dial<br>"TWM" : keypad Dial, "V10" : FS200/FS220 mode<br>"EDS" : |
+mode    | "TW39" | "TW39", "TWM", "V10", "EDS" |"TW39": current loop / Number Switch Dial<br>"TWM" : keypad Dial, "V10" : FS200/FS220 mode<br>"EDS" : ED1000 |
 portname|"/dev/ttyUSB0"|string|serial port used (COMx: in Windows)
 baudrate|50|50, 75, 100|Baud rate
 bytesize|5|5 … 8|# of Databits
@@ -90,11 +90,13 @@ inverse\_rts|false|false / true|If true, use inverted signal
     
         "CH340TTY": {
           "type": "CH340TTY",
-          "enable": false,
+          "enable": true,
           "portname": "COM5",          # Windows:"COMx" Linux:"/dev/ttyUSBx"
           "baudrate": 50,              # 50, 75, 100, 110, 200
           "mode": "EDS",               # modes: "TW39", "TWM", "V10", "EDS"
           "coding": 0,                 # 0=ITA2
+          "bytesize": 5,
+          "stopbits": 1.5,
           "loopback": false
         },
     
