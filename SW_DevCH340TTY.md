@@ -70,10 +70,10 @@ $ ./telex.py -W /dev/ttyUSB0
 | :--- | --- | --- | :--- |
 mode    | "TW39" | "TW39", "TWM", "V10", "EDS" |"TW39": current loop / Number Switch Dial<br>"TWM" : keypad Dial, "V10" : FS200/FS220 mode<br>"EDS" : ED1000 |
 portname|"/dev/ttyUSB0"|string|serial port used (COMx: in Windows)
-baudrate|50|50, 75, 100|Baud rate
-bytesize|5|5 … 8|# of Databits
-stopbits|1.5|1, 1.5, 2|# of stopbits
-coding|0|0,1,2,3|0:ITA2=CCITT2, 1:US, 2:MKT2, 3:ZUSE (see txCode.md)
+baudrate|50|45 - 100|baud rate
+bytesize|5|5, 6, 7, 8|number of databits
+stopbits|1.5|1, 1.5, 2|number of stopbits
+coding|0|0, 1, 2, 3|0:ITA2=CCITT2,&nbsp;  1:US,&nbsp;  2:MKT2,  &nbsp;3:ZUSE (see `txCode.md`)
 loopback|true|false / true|if true, sent characters are removed from receive buffer
 loc\_echo|false|false / true|if true, echo back all characters received from teleprinter
 inverse\_dtr|false|false / true|If true, use inverted signal
@@ -92,8 +92,8 @@ inverse\_rts|false|false / true|If true, use inverted signal
           "type": "CH340TTY",
           "enable": true,
           "portname": "COM5",          # Windows:"COMx" Linux:"/dev/ttyUSBx"
-          "baudrate": 50,              # 50, 75, 100, 110, 200
-          "mode": "EDS",               # modes: "TW39", "TWM", "V10", "EDS"
+          "baudrate": 50,              # 45 ... 100
+          "mode": "TW39",              # modes: "TW39", "TWM", "V10", "EDS"
           "coding": 0,                 # 0=ITA2
           "bytesize": 5,
           "stopbits": 1.5,
