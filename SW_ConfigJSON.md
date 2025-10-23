@@ -14,11 +14,30 @@ The order of the device sections as well as the order of the entries within a se
 >Invalid entries ( e.g. unknown parameters, mis-typed entries) are ignored without warning!
 
 >[!Note]
-> Remember to restart piTelex when the configuration file has been altered. piTelex reads the file only at startup.**
+> Remember to restart piTelex when the configuration file has been altered. **piTelex reads the file only at startup.**
 
 ### Devices section
 
-The file consists of a mandatory dictionary of devices which are under control of piTelex, followed by an (optional) global section containing some steering variables / settings. The device dictionary object has the name `devices{}`. 
+The file consists of a mandatory dictionary of devices which are under control of piTelex and a global section containing some steering variables / settings. The device dictionary object has the name `devices{}`; the global section encloses the devices section with "{" and "}". The structure of the file is therefore:
+
+```JSON
+{                                                      # Start of global section
+  "devices" : {                                        # Start of devices section
+     "firstdevice" : {                                 # Start of device 1
+        "entry" : value,
+        ...
+        "last" : "definition"                          # Last entry in a section has no comma at the end of the line!
+     },                                                # End of device 1   
+     ...           
+     "lastdevice" : {
+        ...
+     }                                                 # end of last device
+  },                                                   # End of devices section
+  "globaldef1" : value,
+  "globaldef2" : value,
+  "lastglobdef" : value
+}                                                      # End of global section and of file     
+``` 
 
 Each device definition herein is again a named JSON object; the device names can be chosen freely, e.g. `myFavouriteTeletype`or whatever name you prefer. It is however common practice to give the devices the names of the corresponding modules, as long as there is no conflict with other definitions.
 
@@ -113,7 +132,7 @@ Let's say we just want to connect a Teletype over GPIO pins of a Raspberry Pi an
         "Computerscreen": {
           "type": "screen",
           "enable": true
-        },`
+        },
         "Teleprinter": {
           "type": "RPiTTY",       # Module name
           "enable": true,         # switch it on
@@ -126,8 +145,8 @@ Let's say we just want to connect a Teletype over GPIO pins of a Raspberry Pi an
           "type": "log",         # logfile is available
           "enable": false,       # but disabled at the moment, maybe useful later...
           "filename": "test.log"
-        },
-      }
+        }
+      },
       # global directives
       "errorlog_path" : "local_errlog_dir"
     }
