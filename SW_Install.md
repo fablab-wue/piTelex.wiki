@@ -10,7 +10,7 @@ verified for  Debian 11 (**bullseye**), Debian 12 (**bookworm**), Debian 13 (**t
 >
 > The 32-bit version is apparently not affected and can be installed and used normally. For the 64-bit version, follow the workaround instructions in the above link.
 >
->A ready-to-run 32-bit trixie image with preinstalled piTelex can be downloaded from e.g. https://github.com/rwobrecht/piTelex-contrib/tree/main/soft (german language).
+>A ready-to-run 32-bit trixie image of Pi OS lite with preinstalled piTelex (latest release 2025-06) can be downloaded from e.g. https://github.com/rwobrecht/piTelex-contrib/tree/main/soft (german language).
 ---
 
 >[!IMPORTANT]
