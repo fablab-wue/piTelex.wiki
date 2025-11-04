@@ -4,14 +4,7 @@
 
 verified for  Debian 11 (**bullseye**), Debian 12 (**bookworm**), Debian 13 (**trixie**)  and the corresponding Raspberry Pi OS versions
 
->[!WARNING] 
->(Added 2025-11-04)<br>
->There are reports that the pigpio package is no longer available under trixie (see https://github.com/joan2937/pigpio/issues/632 , a workaround is also mentioned here).
->
-> The 32-bit version is apparently not affected and can be installed and used normally. For the 64-bit version, follow the workaround instructions in the above link.
->
->A ready-to-run 32-bit trixie image of Pi OS lite with preinstalled piTelex (latest release 2025-06) can be downloaded from e.g. https://github.com/rwobrecht/piTelex-contrib/tree/main/soft (german language).
----
+
 
 >[!IMPORTANT]
 >The instructions below assume that you have set the default user for piTelex to be 
@@ -87,6 +80,14 @@ See [here](SW_imager) for details.
 ### 4. Optional prerequisites
 
 #### a) RaspBerry Pi: only if GPIO lines will be used to control piTelex' hardware:
+>[!WARNING] 
+>There are reports that the pigpio package is no longer available under trixie (see https://github.com/joan2937/pigpio/issues/632).
+>
+> The 32-bit version is apparently not affected and can be installed and used normally. For the 64-bit version, please follow the workaround instructions in the above link.
+>
+>A ready-to-run 32-bit trixie image of Pi OS lite with preinstalled piTelex (latest release 2025-06) can be downloaded from e.g. https://github.com/rwobrecht/piTelex-contrib/tree/main/soft (german language).
+
+
 * Install GPIO libs 
 
   ```bash
