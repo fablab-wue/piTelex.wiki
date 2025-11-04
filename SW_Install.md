@@ -4,8 +4,17 @@
 
 verified for  Debian 11 (**bullseye**), Debian 12 (**bookworm**), Debian 13 (**trixie**)  and the corresponding Raspberry Pi OS versions
 
+>[!WARNING] 
+>(Added 2025-11-04)<br>
+>There are reports that the pigpio package is no longer available under trixie (see https://github.com/joan2937/pigpio/issues/632 , a workaround is also mentioned here).
+>
+> The 32-bit version is apparently not affected and can be installed and used normally. For the 64-bit version, follow the workaround instructions in the above link.
+>
+>A ready-to-run 32-bit trixie image with preinstalled piTelex can be downloaded from e.g. https://github.com/rwobrecht/piTelex-contrib/tree/main/soft (german language).
+---
+
 >[!IMPORTANT]
->These instructions assume that you have set the default user for `piTelex` to be 
+>The instructions below assume that you have set the default user for piTelex to be 
 >          `pi` 
 >and thus have also set the default home directory to 
 >          `/home/pi`. 
