@@ -88,7 +88,8 @@ See [here](SW_imager) for details.
 >[!WARNING] 
 >There are reports that the pigpio package is no longer available under trixie (see https://github.com/joan2937/pigpio/issues/632).
 >
-> The 32-bit version is apparently not affected and can be installed and used normally. For the 64-bit version, please follow the workaround instructions in the above link.
+> The 32-bit version is apparently not affected and can be installed and used normally.
+> _**For the 64-bit version, please follow the workaround instructions in the above link.**_
 >
 >A ready-to-run 32-bit trixie image of Pi OS lite with preinstalled piTelex (latest release 2025-06) can be downloaded from e.g. https://github.com/rwobrecht/piTelex-contrib/tree/main/soft (german language).
 
