@@ -2,7 +2,12 @@
 
 ## Debian based Linux systems including Raspberry Pi OS
 
-verified for  Debian 11 (**bullseye**), Debian 12 (**bookworm**), Debian 13 (**trixie**)  and the corresponding Raspberry Pi OS versions
+verified for  Debian 11 (**bullseye**), Debian 12 (**bookworm**), debian 13 (**trixie**) and the corresponding Raspberry Pi OS versions
+
+>[!CAUTION]
+>Up to now, the **64bit version of Raspberry Pi OS trixie** does **NOT** support the use of the GPIO lines out of the box!
+>Either use the 32bit version or go back to RPi OS 12 (**bookworm** based)
+>See [here](https://github.com/fablab-wue/piTelex/wiki/SW_Install/#a-raspberry-pi-only-if-gpio-lines-will-be-used-to-control-pitelex-hardware) for details.
 
 
 
