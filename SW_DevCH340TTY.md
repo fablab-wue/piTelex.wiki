@@ -5,8 +5,7 @@
 
 
 Using an adapter board (or adapter cable - for V.10) based on the chip CH340 the device is detected as normal (virtual) serial interface. In Windows the device is shown as `COMx:`. In Linux it is often shown as `/dev/ttyUSBx` (may vary depending on the OS version...). With the Python library "PySerial" all necessary settings can be done to handle 50 baud, 5 data-bits and 1.5 stop-bits. Also, the handshake pins RTS and DTR can be set by this library.
-
-TTL output signals of the CH340 PCB can drive some interface hardware for a TW39 / TWM / V.10 / EDS teleprinter. Examples can be found [here](Example_USB).
+The TTL output signals of the CH340 PCB can drive some interface hardware for a TW39 / TWM / V.10 / EDS teleprinter. Examples can be found [here](Example_USB).
 
 > [!CAUTION]
 >
@@ -68,7 +67,7 @@ $ ./telex.py -W /dev/ttyUSB0
 
 | Param | Default | type/range|Description |
 | :--- | --- | --- | :--- |
-mode    | "TW39" | "TW39", "TWM", "V10", "EDS" |"TW39": current loop / Number Switch Dial<br>"TWM" : keypad Dial, "V10" : FS200/FS220 mode<br>"EDS" : ED1000 |
+mode    | "TW39" | "TW39", "TWM", "V10", "EDS" |"TW39": current loop / Number Switch Dial<br>"TWM" : keypad Dial, "V10" : FS200/FS220 mode<br>"EDS" : ED1000<br>""(empty): disable hardware handshake |
 portname|"/dev/ttyUSB0"|string|serial port used (COMx: in Windows)
 baudrate|50|50, 75, 100|baud rate
 bytesize|5|5, 6, 7, 8|number of databits
@@ -79,6 +78,16 @@ loc\_echo|false|false / true|if true, echo back all characters received from tel
 inverse\_dtr|false|false / true|If true, use inverted signal
 inverse\_rts|false|false / true|If true, use inverted signal
 
+
+>[!TIP]
+>With `mode` set to any explicit value e.g TW39 or TWM, the module uses hardware handshake to control the TTY equipment connected to the matching interface hardware, to switch to WB mode, to A or Z mode.
+>
+>Leaving `mode`empty, i.e. defining `"mode": ""`, lets the module assume that there is no equipment with AT or ST button connected. The AT and ST buttons can then be emulated by special keystrokes at the teletype:
+>
+> | keystroke | button|
+> |-----------|-------|
+> | 5x Zi (Figs) | AT |
+> | 5x Bu (Ltrs) | ST |
 
 
 ## Example config file section:
