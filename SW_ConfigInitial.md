@@ -27,7 +27,7 @@ At startup, piTelex tries to read its configuration file (either the default one
 
    This calls `telex.py` with all values from `myconfig.json` (if it exists), adds or overwrites them with the specified features from the command line, and writes the resulting configuration back to `myconfig.json`.    To start from scratch, just give piTelex in `-c | --config` a nonexistent or empty file.
 
-   > [!TIP]
+  > [!TIP]
    >
    > You may even start without any telex hardware, just focusing on a mere "software telex" driven by the screen module.
    >
@@ -82,9 +82,9 @@ At startup, piTelex tries to read its configuration file (either the default one
 
    **With a fine tuned configuration file the cmdline args can be omitted in the future when calling `telex.py` -- unless you want to add or change a feature temporarily.** 
 
-   > [!Important]
-   > Remember to pass  the correct filename of your new configuration file to 'telex.py' (e.g. `./telex.py -c myconfig.json`) if you did not overwrite the default file `telex.json` in step 2 :-)
+  >[!Important]
+   >Remember to pass  the correct filename of your new configuration file to 'telex.py' (e.g. `./telex.py -c myconfig.json`) if you did not overwrite the default file `telex.json` in step 2 :-)
 
-   > [!NOTE]
+   >[!NOTE]
    >
-   > For a complete list of command line arguments see [Command Line Arguments](SW_ConfigCmdLine)
+   >For a complete list of command line arguments see [Command Line Arguments](SW_ConfigCmdLine)
