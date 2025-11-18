@@ -4,7 +4,7 @@ If you do not intend to run your piTelex station with a RaspBerry around the clo
 >[!IMPORTANT]
 > For using this functionality it is important to enable the "secure power off" feature of the Raspberry Pi on first startup.
 
-First, navigate to `/boot/config.txt`, then insert the code-lines below in section "[all]" right at the bottom of the document:
+First, navigate to `/firmware/config.txt`, then insert the code-lines below in section "[all]" right at the bottom of the document:
 ```
 # Shutdown-button
 dtoverlay=gpio-shutdown,gpio_pin=#
