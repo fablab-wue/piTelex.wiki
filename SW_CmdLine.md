@@ -1,5 +1,5 @@
 # Command line interface 
-piTelex provides a small funny command line interface which gives you access to the commands listed below. 
+piTelex provides a small funny internal command line interface which gives you access to the commands listed below. 
 
 ### Start the interface...
 
