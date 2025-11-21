@@ -37,7 +37,7 @@
 
 * __Local use__
   * [First test: Local mode](SW_LocalMode)
-  * [Command line interface](SW_CmdLine)
+  * [piTelex' internal command line interface](SW_CmdLine)
   * [Punch human readable tapes](SW_FontMode)
 * __i-Telex__
   * [Overview](ITelex_Overview)
