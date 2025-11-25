@@ -18,29 +18,31 @@ Furthermore, it is essential that the volume of the sound card is set to an appr
 
 For fine tuning, there is another helper script `recv_squelch` which allows for alignment of noise suppression.
 
-<!--TODO-->
+<!-- 
+TODO
 
-### <!--Using IIR-Filter-->
+### Using IIR-Filter
 
-<!--<img src="img/ED1000IIR.png" width="300px">-->
+<img src="img/ED1000IIR.png" width="300px">
 
- * <!--Slice samples in 5ms pieces-->
+ * Slice samples in 5ms pieces
 
- * <!--Filter each slice for 2250HZ and 3150Hz:-->
+ * Filter each slice for 2250HZ and 3150Hz:
 
-      <!--filter_bp = signal.iirfilter(4, [f/1.05, f*1.05], rs=40, btype='band',-->
-                   <!--analog=False, ftype='butter', fs=sample_f, output='sos')-->
+      filter_bp = signal.iirfilter(4, [f/1.05, f*1.05], rs=40, btype='band',
+                   analog=False, ftype='butter', fs=sample_f, output='sos')
 
- * <!--Get average of abs() per slice per frequency-->
+ * Get average of abs() per slice per frequency
 
- * <!--Compare values of both frequencies to get bit value (0/1)-->
+ * Compare values of both frequencies to get bit value (0/1)
 
- ### <!--Using FFT...-->
+ ### Using FFT...
 
-<!--See also [Frequency Shift Keying (FSK)](P_ED1000_FSK)-->
+See also [Frequency Shift Keying (FSK)](P_ED1000_FSK)
 
 
- <!--...-->
+...
+-->
 
 ### System
 
