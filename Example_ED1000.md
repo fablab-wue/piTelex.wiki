@@ -62,7 +62,7 @@ The argument -I is to start the i-Telex client and server at port 2342.  For mor
 
 Most ED1000 teletypes interpret no-carrier as 'space' if no connection is active.
 The FAG200 tests the line on power up and signals an error if no carrier is present.
-To send always a carrier (also at idle times) set the flag `zcarrier` in piTelex.json to `true`.
+To send always a carrier (also at idle times) set the flag `zcarrier` in telex.json to `true`.
 
 ```JSON
 {
