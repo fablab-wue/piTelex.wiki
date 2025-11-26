@@ -4,9 +4,9 @@
 
 ## Description
 
-This module is needed to connect to more modern teletypes which use the [ED1000 protocol](P_ED1000). It makes use of a sound card (either built in PC soundcard or some cheap usb cards available for about 10$ to set up the freqency driven connection to the ED100 printer.
+This module is needed to connect to more modern teletypes which use the [ED1000 protocol](P_ED1000). It makes use of a sound card (either built in PC soundcard or some cheap usb cards available for about 10$ to set up the frequency driven connection to the ED1000 printer.
 
-It is essential to identify the correct device index of your sound card. To find it out, there is a small helper script in the ED1000 subdirectory of piTelex. The output of
+It is essential to identify the correct device index of your sound card. This can be achieved by a small helper script in the ED1000 subdirectory of piTelex. The output of
 
 ```bash
 $ sudo python3 ~/piTelex/utils/ED1000/audiotest.py
@@ -14,7 +14,7 @@ $ sudo python3 ~/piTelex/utils/ED1000/audiotest.py
 
 should yield the ID of the soundcard. In the configuration file, enable the module ED1000 and set `devindex` to the ID of your sound card.
 
-Furthermore, it is essential that the volume of the sound card is set to an appropriate level (can be done under linux via `alsamixer`) as well as sufficient input sensitivity of the recording channel (also check wether the correct channel has been selected).
+Furthermore, it is essential that the volume of the sound card be set to an appropriate level (can be done under linux via `alsamixer`) as well as sufficient input sensitivity of the recording channel. Also check whether the correct channel has been selected.
 
 For fine tuning, there is another helper script `recv_squelch` which allows for alignment of noise suppression.
 
