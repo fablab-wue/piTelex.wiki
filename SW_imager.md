@@ -4,13 +4,13 @@ All Raspberries support 32-bit images. For piTelex, this is sufficient. Furtherm
 
 * ### Select the type of Raspberry Pi or "No filter":
 
-<img src="img/Imager_1_select-noPi.png" align="left">
+  <img src="img/Imager_1_select-noPi.png" align="left">
 
 * ### Select Other OS / Pi Os Lite 32bit
 
-<img src="img/Imager_2_select-OS-other.png" align="left">
+  <img src="img/Imager_2_select-OS-other.png" align="left">
 
-<img src="img/Imager_3_select-OS-lite.png" align="left">
+  <img src="img/Imager_3_select-OS-lite.png" align="left">
 
 * ### Select the target SD card and click "Next" to proceed to the Preferences
 
