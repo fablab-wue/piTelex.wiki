@@ -14,52 +14,52 @@ All Raspberries support 32-bit images. For piTelex, this is sufficient. Furtherm
 
 * ### Select the target SD card and click "Next" to proceed to the Preferences
 
-<img src="img/Imager_4_select-SDcard.png" align="left">
+  <img src="img/Imager_4_select-SDcard.png" align="left">
 
 * ## Configure the image
 
   * ### set hostname 
 
-<img src="img/Imager_5_config-hostname.png" align="left">
+    <img src="img/Imager_5_config-hostname.png" align="left">
 
 
   * ### configure timezone and keyboard locale
 
-<img src="img/Imager_6_config-locale.png" align="left">
+    <img src="img/Imager_6_config-locale.png" align="left">
 
   * ### set username (usually "pi") and password for login 
 
-<img src="img/Imager_7_config-userpwd.png" align="left">
+    <img src="img/Imager_7_config-userpwd.png" align="left">
 
   * ### configure WiFi (SSID and credentials, Country)
 
-<img src="img/Imager_8_config-wlan.png" align="left">
+    <img src="img/Imager_8_config-wlan.png" align="left">
 
 
   * ### activate the ssh server
 
-<img src="img/Imager_9_config-ssh.png" align="left">
+    <img src="img/Imager_9_config-ssh.png" align="left">
 
   * ### Deselect RPi-connect
 
-<img src="img/Imager_10_config-noRPi-connect.png" align="left">
+    <img src="img/Imager_10_config-noRPi-connect.png" align="left">
 
 
 * ### Write the customized image to SD card
 
-<img src="img/Imager_11_select-Write.png" align="left">
+  <img src="img/Imager_11_select-Write.png" align="left">
 
 * ### Confirm the write command
 
-<img src="img/Imager_12_WriteWarn.png" align="left">
+  <img src="img/Imager_12_WriteWarn.png" align="left">
 
 * ### Now the image will be written and verified
 
-<img src="img/Imager_13_Writing.png" align="left">
+  <img src="img/Imager_13_Writing.png" align="left">
 
-<img src="img/Imager_14_verifying.png" align="left">
+  <img src="img/Imager_14_verifying.png" align="left">
 
 * ### Done! Remove the µSD Card from the card reader. 
 
-<img src="img/Imager_15_done.png" align="left">
+  <img src="img/Imager_15_done.png" align="left">
 
