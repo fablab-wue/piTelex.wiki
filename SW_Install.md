@@ -146,14 +146,9 @@ See [here](SW_imager) for details.
 
 There are two methods to download and install the piTelex software.
 
-* **Release Archives** are statically packed and tested snaphots of the github repository. This ensures a definite software version which only contains the well known bugs :-)
-The archives are ZIP files and are named `<year>-<month>.zip`, e.g. `2025-02.zip` 
-
-* **Git** provides access to the development repositories of piTelex. Here you can obtain the very latest versions of piTelex, but on the other hand, there is a risk to download also the very latest bugs :-)
-
-Decide for yourself...
-
 #### a) Using a release archive
+Release archives are statically packed and tested snapshots of the github repository. This ensures a definite software version which only contains the well known bugs :-)
+The archives are ZIP files and are named `<year>-<month>.zip`, e.g. `2025-02.zip` 
 
 * As user `pi`, download the desired (probably the latest) release archive from https://github.com/fablab-wue/piTelex/releases and extract it in the home directory.  This will put the complete software tree in a directory `piTelex-<year>-<month>` in your home directory. Then rename `piTelex-year>-<month>` to `piTelex`, as piTelex assumes it's home in `$HOME/piTelex`. 
 
@@ -165,6 +160,8 @@ Decide for yourself...
   ```
 
 #### b) Using git
+Git provides access to the development repositories of piTelex. Here you can obtain the very latest versions of piTelex, but on the other hand, there is a risk to download also the very latest bugs :-)
+
 * First install git, then clone the repository as user `pi` into your home directory. If you want to download a branch other than the master branch, replace ‘master’ with the name of the desired branch.
   ```bash
   $ sudo apt -y install git
@@ -205,17 +202,16 @@ Decide for yourself...
   $ nano telex.json
   ```
   
-  > [!NOTE]
-  >
-  >  Nano is a common text editor in linux, but any other will do (emacs, vi, joe, ...).
+> [!NOTE]
+>
+>    Nano is a common text editor in linux, but any other will do (emacs, vi, joe, ...).
+ 
+> [!TIP]
+>   It is strongly recommended to read the section on [Configuration](SW_Config) of your system beforehand, for piTelex offers an overwhelming wealth of configuration options. Sit back and go for a cup of coffee... 
+>
+>   In the meantime you may stop piTelex with Ctrl-C (possibly twice) or by entering `<ESC>`exit`<Enter>` . 
   
-  > [!TIP]
-  >
-  > It is strongly recommended to read the section on [Configuration](SW_Config) of your system beforehand, for piTelex offers an overwhelming wealth of configuration options. Sit back and go for a cup of coffee... 
-  >
-  > In the meantime you may stop piTelex with Ctrl-C (possibly twice) or by entering `<ESC>`exit`<Enter>` . 
-  
-  If the trouble persists, consult the [Debugging section](SW_DebugLog) for further tips. 
+ If the trouble persists, consult the [Debugging section](SW_DebugLog) for further tips. 
   
 
 
@@ -238,11 +234,11 @@ Decide for yourself...
   pip install commentjson
   ```
 
-  * If using USB-Serial-Adapter (TW39, TWM and V.10) additionally install:
+* If using USB-Serial-Adapter (TW39, TWM and V.10) additionally install:
 
             pip install pyserial
 
-  * If using USB-Sound-Card (ED1000) additionally install:
+* If using USB-Sound-Card (ED1000) additionally install:
 
             pip install pyaudio numpy scipy
 
@@ -254,15 +250,11 @@ Decide for yourself...
 
 * Start program:
 
-      python telex.py <args>
-
-  > [!Note]
-  > Depending on your python environment/setup you have to use the programs `python3` and `pip3` instead.
-
+      python telex.py
 
   Ideally, your terminal will present you a freshly blanked screen and after some seconds a line like:
 
-     `-= TELEX (Rev. 001d 2025-05-20 13:36) =-`
+    `-= TELEX (Rev. 001d 2025-05-20 13:36) =-`
   
   and a cursor.
   If this happens: congratulations! Sit back and go for a cup of coffee... 
@@ -272,11 +264,11 @@ Decide for yourself...
   
   It is very likely that piTelex' initial standard configuration doesn't meet your environment. With luck, it is sufficient to select the correct mode by specifying [command line arguments](SW_ConfigCmdLine), but in most cases it will be necessary to edit the [configuration file](SW_ConfigJSON) to reflect your needs.
   
-  > [!TIP]
-  >
-  > It is strongly recommended to read the section on [Configuration](SW_Config) of your system beforehand, for piTelex offers an overwhelming wealth of configuration options. Sit back and go for a cup of coffee... 
-  >
-  > In the meantime you may stop piTelex with Ctrl-C (possibly twice) or by entering `<ESC>`exit`<Enter>` . 
+>   [!TIP]
+>
+>   It is strongly recommended to read the section on [Configuration](SW_Config) of your system beforehand, for piTelex offers an overwhelming wealth of configuration options. Sit back and go for a cup of coffee... 
+>
+>   In the meantime you may stop piTelex with Ctrl-C (possibly twice) or by entering `<ESC>`exit`<Enter>` . 
   
   If the trouble persists, consult the [Debugging section](SW_DebugLog) for further tips. 
   
