@@ -57,7 +57,7 @@
   * [Show INET Address in Console](SW_ShowNetAddr)
   * [Off-button for RPi](SW_OffButtonRPi)
   * [RPi undervoltage problems](SW_RPi_armboost)
-  * [Manual Type Simulator](SW_HandTypeSimulator)
+  * [Hand typing simulator](SW_HandTypeSimulator)
   * [Automatic translation of incoming messages](SW_DevBabelfish)
 
 
