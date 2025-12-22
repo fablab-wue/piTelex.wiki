@@ -1,4 +1,4 @@
-## Manual typing simulator
+## Hand typing simulator
 
 piTelex provides a simulator for hand typed text. When activated, it will insert random delays between "keystrokes". Activate it through the command  `<ESC> T`, e.g. in `screen`.  The simulator will then print "lorem ipsum" dummy text with pseudo random delay between the keystrokes until it is disabled. Another `<ESC> T` stops the simulator.
 
