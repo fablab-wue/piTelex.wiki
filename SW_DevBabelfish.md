@@ -1,9 +1,6 @@
 # Device Module "Babelfish"
 
 ## Module Information
-> [!IMPORTANT]
-> This package is still **experimental** and **only integrated into the Testing** branch.
-> Experience reports to the author (see below) are welcome!
 
 ### Dependencies
 
@@ -66,4 +63,4 @@ After receiving the telex, the machine starts up again and prints out the transl
 
 
 >[!NOTE]
->Contributed by Wolfram Henkel. Your enthusiastic thanks to telex 38718 are welcome.
+>Contributed by Wolfram Henkel. Your enthusiastic thanks  as well as experience reports to telex 38718 are welcome.
