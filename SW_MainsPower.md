@@ -24,7 +24,7 @@ The following options complete the control options for the power management:
 ### Software solution
 Some trade fairs or exhibitions impose strict safety requirements on the devices used and only allow standard-tested, certified devices in the mains voltage range. In these cases, the above solution cannot be used. A purely software-based solution can provide a remedy here:
 
-With device module [ShellCmd](https://github.com/fablab-wue/piTelex/wiki/SW_DevShellCmd) enabled and configured, piTelex can execute system commands when piTelex internal commands occur. In the following example, `TP0` (teleprinter power off) and `TP1` (teleprinter power on) are used to send switching commands via `curl` to a FritzBox router with connected DECT-controlled switchable sockets. (`TP0` and `TP1` are issued by piTelex internally when the power condition changes.)
+With device module [ShellCmd](https://github.com/fablab-wue/piTelex/wiki/SW_DevShellCmd) enabled and configured, piTelex can execute system commands when piTelex internal commands occur. In the following example, `TP0` (teleprinter power off) and `TP1` (teleprinter power on) are used to send switching commands via `curl` to a switchable socket. (`TP0` and `TP1` are issued by piTelex internally when the power condition changes.) All sockets with support for ["tasmota" firmware](https://tasmota.github.io/docs/) are suitable. A list of pre-flashed devices can be found [here](https://templates.blakadder.com/preflashed.html)
 
 ```JSON
 "shellcmd": {
@@ -36,7 +36,7 @@ With device module [ShellCmd](https://github.com/fablab-wue/piTelex/wiki/SW_DevS
       }
     }
 ```
-Other WLAN socket systems can be integrated in the same or similar way.
+**Reports of other successfully controlled sockets/systems are welcome :)**
 
 >[!CAUTION] 
 >Single-pole switching of the teletypewriter's power supply only provides protection against electrical hazards if “L” (for “live,” sometimes also marked as “P” for phase) is switched. The German Schuko plug system, for example, does not offer reverse polarity protection. In such systems, only **all-pole** switching sockets should be used in your own interest.
