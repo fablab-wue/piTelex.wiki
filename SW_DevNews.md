@@ -38,7 +38,7 @@ For use in conjunction with [rssFileWriter.py](SW_RSS-FileWriter), be careful to
 ```JSON
        "news": {
             "type": "news",
-            "enable": false,
+            "enable": true,
             "newspath": "/home/pi/piTelex/RSS-feed/news/"
           },      
 ```
