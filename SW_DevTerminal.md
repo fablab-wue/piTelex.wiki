@@ -1,7 +1,9 @@
 # SW_DevTerminal
 
 ### Description
-Allows to connect POS devices with serial interface. _Requires more text here ---> Jochen????_
+Allows to connect serial terminals (printers, displays,POS devices,...) with serial interface. 
+
+_Requires more text here ---> JKde ????_
 
 ### Requirements / Limitations
 Requires python module `serial`
@@ -11,13 +13,33 @@ Requires python module `serial`
 None
 
 ### Config file parameters
-TBD... see below        
+        
+| Parameter | Type/Range | Default | Comment                                                                         |
+| --------- | ---------- |-------- | ------------------------------------------------------------------------------- |
+| auto_CRLF | pos. integer| 0      | auto-linebreak after # chars|
+| baudrate  | pos. integer| 300    |must be within the range of supported values for the serial port|
+| bytesize  | pos. integer| 8      |must be within the range of supported values for the serial port|
+| dsrdtr    | boolean     | false  | select DSR/DSR hardware handshake|
+| parity    | string      | "N"| parity bit: "none", "mark", "space",...|
+| portname  | string     | "/dev/ttyUSB0" | serial port used|
+| replace_char| dictionary| empty  | replace characters before output|   
+| replace_esc| dictionary| empty  | replace ESC-Commands before output|   
+| RS485     | boolean     | false  | use RS485 protocol|
+| rtscts    | boolean     | false  | select RTS/CTS hardware handshake|
+| send_only | boolean     | false  | device cannot send input (Display, printer)|
+| show_BuZi | boolean     | false  | same as in screen|
+| show_capital | boolean     | false  |same as in screen|
+| show_ctrl | boolean     | true  |same as in screen|
+| show_info | boolean     | false  |same as in screen|
+| stopbits  | pos. integer| 1      | must be within the range of supported values for the serial port|
+| xonxoff   | boolean     | false  | select XON/XOFF software handshake|
+
 
 ### Example config file entries
 
 ```JSON
 # Terminal FULL EXAMPLE
-        # requirements: pyserial (atp install python3-serial)
+        # requirements: pyserial (apt install python3-serial)
         "Terminal FULL EXAMPLE": {
           "type": "terminal",
           "enable": false,
@@ -50,4 +72,4 @@ ay   cursor off   vert. scroll
         },
 ```
 
-More configuration examples are provided in the telex.json example files in your piTelex' installation directory.
+More configuration examples are provided in the telex.json example files in your piTelex' documentation subdirectory.
